@@ -2,7 +2,7 @@
 
 日本国内でバイオインフォマティクス（生命情報科学・生物情報科学）や計算生物学を研究する大学・高等専門学校・研究機関のリンク集です。研究室・研究グループごとに研究者名と研究テーマを掲載しています。進学先や共同研究先をお探しの際にご活用ください。
 
-掲載機関 47機関 ／ 研究室・研究グループ 122件 ／ 最終更新 2026-12-28
+掲載機関 47機関 ／ 研究室・研究グループ 131件 ／ 最終更新 2026-12-28
 
 [あ行](#あ行) ｜ [か行](#か行) ｜ [さ行](#さ行) ｜ [た行](#た行) ｜ [な行](#な行) ｜ [は行](#は行) ｜ [ま行](#ま行) ｜ [や行](#や行) ｜ [ら行](#ら行) ｜ [わ行](#わ行)
 
@@ -48,7 +48,16 @@
 
 ### 北里大学
 
-- [齋藤研究室](https://www.ytksailab.org/)（齋藤裕）｜機械学習、生体分子設計、タンパク質工学
+- [未来工学部 生物工学インフォマティクス研究室（齋藤研究室）](https://www.ytksailab.org/)（齋藤裕）｜機械学習、生体分子設計、タンパク質工学
+- [未来工学部 トランスオミクス研究室](https://www.kitasato-u.ac.jp/fr-eng/laboratory/to/)（河野信・原雄一郎）｜ゲノム、トランスクリプトーム、プロテオーム、メタボロームの統合解析
+- [未来工学部 人工知能研究室](https://www.kitasato-u.ac.jp/fr-eng/laboratory/ai/)（榊原康文・秋山真那斗）｜深層学習、生成AI、生命・医療データ解析
+- [未来工学部 生命情報デザイン研究室](https://www.kitasato-u.ac.jp/fr-eng/laboratory/ld/)（鎌田真由美）｜ゲノム医療、創薬、生命情報の可視化
+- [未来工学部 バイオイメージインフォマティクス研究室](https://www.kitasato-u.ac.jp/fr-eng/laboratory/bi/)（岡浩太郎・谷森達・新藤豊）｜蛍光イメージング、画像解析、神経情報学
+- [未来工学部 ソフトマターインフォマティクス研究室](https://www.kitasato-u.ac.jp/fr-eng/laboratory/si/)（渡辺豪）｜タンパク質・高分子の分子シミュレーション
+- [薬学部 生物分子設計学教室](https://www.kitasato-u.ac.jp/pharm/research/laboratory/laboratory-detail/content/?lab_pk=1671597426)（志鷹真由子・清田泰臣）｜タンパク質構造情報の解析、計算創薬
+- [薬学部 創薬物理化学教室](https://www.kitasato-u.ac.jp/pharm/research/laboratory/laboratory-detail/free/?lab_pk=1671597935&type=2)（田中信忠）｜X線結晶構造解析、分子シミュレーション、構造ベース創薬
+- [理学部 生命物理学講座](https://www.kitasato-u.ac.jp/sci/research/faculty/content/?lab_pk=1694482512)（小寺義男）｜質量分析、プロテオミクス、タンパク質間ネットワーク解析
+- [海洋生命科学部 生物化学研究室 吉武グループ](https://www.kitasato-u.ac.jp/mb/faculty/teacher/Yoshitake.html)（吉武和敏）｜環境DNA、ゲノム構築、生物分布データベース
 
 ### 九州工業大学
 
