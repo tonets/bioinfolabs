@@ -453,7 +453,7 @@
 
 - [情報科学研究科 大林研究室](https://www.bio.is.tohoku.ac.jp/)（大林武）｜遺伝子共発現ネットワーク、データベース開発
 - [情報科学研究科 木下・西研究室](https://www.sb.ecei.tohoku.ac.jp/lab/research/)（木下賢吾・西羽美）｜ゲノム配列、遺伝子発現、タンパク質機能解析
-- [東北メディカル・メガバンク機構 ゲノム医療情報学分野](https://ogishimalab.github.io/)（荻島創一）｜ゲノム医療、システム生物学、医療情報
+- [東北メディカル・メガバンク機構 ゲノム医科学情報学分野](https://www.igm.megabank.tohoku.ac.jp/)（荻島創一）｜ゲノム医療、システム生物学、医療情報
 - [東北メディカル・メガバンク機構 統合ゲノム予測医学分野](https://www.med.tohoku.ac.jp/lab/512/)（清水厚志）｜エピゲノム、DNAメチル化、生物学的年齢の推定
 - [医学系研究科 人工知能医科学分野](https://www.aims.med.tohoku.ac.jp/greeting/)（山本陽一朗）｜医療AI、空間オミクス・医用画像・臨床情報の統合解析
 - [医学系研究科附属創生応用医学研究センター 医学AI研究戦略コアセンター](https://www.art.med.tohoku.ac.jp/ai_platform/ap_cc_03.html)（田宮元）｜医療AI、ゲノム情報を用いた疾患発症リスク予測
