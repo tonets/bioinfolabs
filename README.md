@@ -2,7 +2,7 @@
 
 日本国内でバイオインフォマティクス（生命情報科学・生物情報科学）、計算生物学、医療AIを研究する大学・高等専門学校・研究機関のリンク集です。研究室・研究グループごとに研究者名と研究テーマを掲載しています。進学先や共同研究先をお探しの際にご活用ください。
 
-掲載機関 87機関 ／ 研究室・研究グループ 215件 ／ 最終更新 2026-12-29
+掲載機関 87機関 ／ 研究室・研究グループ 226件 ／ 最終更新 2026-12-29
 
 [あ行](#あ行) ｜ [か行](#か行) ｜ [さ行](#さ行) ｜ [た行](#た行) ｜ [な行](#な行) ｜ [は行](#は行) ｜ [ま行](#ま行) ｜ [や行](#や行) ｜ [ら行](#ら行) ｜ [わ行](#わ行)
 
@@ -166,8 +166,19 @@
 ### 国立がん研究センター
 
 - [研究所 ゲノム研究・支援部門](https://www.ncc.go.jp/jp/ri/department/genome_research_support/member/000/index.html)（上野敏秀）｜がんゲノム解析、バイオインフォマティクス
-- [がんゲノム情報管理センター ゲノム解析室](https://www.ncc.go.jp/jp/c_cat/division/020/index.html)（白石友一）｜がんゲノム解析基盤、ワークフロー開発
+- [研究所 ゲノム解析基盤開発分野](https://www.ncc.go.jp/jp/ri/division/genome_analysis_platform_development/040/20230419130432.html)・[がんゲノム情報管理センター ゲノム解析室](https://www.ncc.go.jp/jp/c_cat/division/020/index.html)（白石友一）｜がんゲノム解析基盤、ワークフロー開発
 - [研究所 医療AI研究開発分野](https://www.ncc.go.jp/jp/ri/division/molecular_modification_and_cancer_biology/member/20160118172144.html)（浜本隆二）｜医療AI、医用画像・オミクス解析、内視鏡診断支援
+- [研究所 生物情報学分野](https://www.ncch-accel.ncc.go.jp/jp/ri/division/bioinformatics/index.html)・[バイオインフォマティクス部門](https://www.ncc.go.jp/jp/ri/department/bioinformatics/index.html)（加藤護）｜がんゲノム解析、数理モデル、シミュレーション
+- [研究所 計算生命科学ユニット](https://www.ncc.go.jp/jp/ri/division/computational_life_science/index.html)（小嶋泰弘）｜深層学習、数理モデリング、腫瘍微小環境の時空間解析
+- [研究所 細胞情報学分野](https://pod.ncc.go.jp/jp/ri/division/genetics/member/Kohsaka.html)・[がんゲノム情報管理センター 情報統合室](https://www.ncc.go.jp/jp/c_cat/division/030/index.html)（高阪真路）｜がんゲノミクス、遺伝子変異の機能解析、がんゲノム医療の知識データベース（CKDB）構築
+- [研究所 がん進展研究分野](https://www.ncch-accel.ncc.go.jp/jp/ri/division/cancer_evolution/index.html)（吉田健一）｜正常組織・前がん病変・がんのゲノム解析、クローン進化
+- [研究所 分子腫瘍学分野](https://www.ncc.go.jp/jp/ri/division/molecular_oncology/member/20170425151752.html)（片岡圭亮）｜造血器腫瘍のゲノム解析、シングルセル解析
+- [研究所 免疫ゲノム解析部門](https://www.ncch-accel.ncc.go.jp/jp/ri/department_of_Immuno_genomic_medicine/index.html)（小山正平・小林民代）｜腫瘍微小環境の免疫解析、シングルセル遺伝子発現解析
+- [研究所 臨床ゲノム解析部門・先端医療開発センター ゲノムトランスレーショナルリサーチ分野（築地）](https://www.ncc.go.jp/jp/epoc/division/translational_genomics/tsukiji/members/20170827042202.html)（市川仁）｜臨床ゲノム検査、肉腫・白血病のバイオマーカー探索
+- [先端医療開発センター トランスレーショナルインフォマティクス分野（柏）](https://www.ncc.go.jp/jp/epoc/division/translational_informatics/kashiwa/index.html)（土原一哉・山下理宇・牧野嶋秀樹）｜医療AI、臨床・オミクスデータの統合解析、空間オミクス、がんと微生物叢
+- [がん対策研究所 データサイエンス研究部](https://www.ncc.go.jp/jp/icc/surveill-policy-eval/index.html)（片野田耕太）｜がんの罹患・死亡統計、記述疫学、がん対策のシミュレーション
+- [がん対策研究所 生物統計研究部](https://www.ncc.go.jp/jp/icc/biostat/index.html)（口羽文）｜バイオマーカー評価、複数のデータソースを統合する統計手法の開発
+- [東病院 データサイエンス部](https://www.ncc.go.jp/jp/ncce/division/drug_diagnostic_development/data_science/index.html)（三角俊裕）｜がん臨床試験データの共有基盤、リアルワールドデータ解析、生物統計
 
 ### 国立循環器病研究センター
 
