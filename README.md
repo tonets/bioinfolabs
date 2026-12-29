@@ -6,11 +6,43 @@
 
 [日本地図から研究室を探す](https://tonets.github.io/bioinfolabs/)
 
-都道府県や機関種別で絞り込めます。研究者名・機関名・研究テーマをスペースで区切ると、すべての語に一致する研究室を表示します（例：[東大 シングルセル](https://tonets.github.io/bioinfolabs/?q=東大%20シングルセル)）。検索後のURLを共有すると、同じ条件で地図を開けます。
+都道府県・機関種別・掲載機関で絞り込めます。掲載機関を選ぶと、その機関の見出しにある研究室だけが表示されます。連携先も含めて探す場合は検索欄に機関名を入力してください。研究者名・機関名・研究テーマをスペースで区切ると、すべての語に一致する研究室を表示します（例：[東大 シングルセル](https://tonets.github.io/bioinfolabs/?q=東大%20シングルセル)）。検索後のURLを共有すると、同じ条件で地図を開けます。
 
-分野から探す　[ゲノム](https://tonets.github.io/bioinfolabs/?q=ゲノム) ｜ [GWAS](https://tonets.github.io/bioinfolabs/?q=GWAS) ｜ [シングルセル](https://tonets.github.io/bioinfolabs/?q=シングルセル) ｜ [オミクス](https://tonets.github.io/bioinfolabs/?q=オミクス) ｜ [タンパク質](https://tonets.github.io/bioinfolabs/?q=タンパク質) ｜ [RNA](https://tonets.github.io/bioinfolabs/?q=RNA) ｜ [創薬](https://tonets.github.io/bioinfolabs/?q=創薬) ｜ [医療AI](https://tonets.github.io/bioinfolabs/?q=医療AI) ｜ [理論生物学](https://tonets.github.io/bioinfolabs/?q=理論生物学) ｜ [システム生物学](https://tonets.github.io/bioinfolabs/?q=システム生物学)
+| 分野・手法 | 検索キーワード |
+| --- | --- |
+| ゲノム・遺伝 | [ゲノム](https://tonets.github.io/bioinfolabs/?q=ゲノム) ・ [GWAS](https://tonets.github.io/bioinfolabs/?q=GWAS) ・ [メタゲノム](https://tonets.github.io/bioinfolabs/?q=メタゲノム) ・ [進化](https://tonets.github.io/bioinfolabs/?q=進化) |
+| 分子・細胞 | [RNA](https://tonets.github.io/bioinfolabs/?q=RNA) ・ [タンパク質](https://tonets.github.io/bioinfolabs/?q=タンパク質) ・ [シングルセル](https://tonets.github.io/bioinfolabs/?q=シングルセル) ・ [オミクス](https://tonets.github.io/bioinfolabs/?q=オミクス) |
+| 構造・創薬 | [構造](https://tonets.github.io/bioinfolabs/?q=構造) ・ [分子動力学](https://tonets.github.io/bioinfolabs/?q=分子動力学) ・ [創薬](https://tonets.github.io/bioinfolabs/?q=創薬) |
+| 理論・システム | [理論生物学](https://tonets.github.io/bioinfolabs/?q=理論生物学) ・ [システム生物学](https://tonets.github.io/bioinfolabs/?q=システム生物学) |
+| 医学・疾患 | [医療AI](https://tonets.github.io/bioinfolabs/?q=医療AI) ・ [がん](https://tonets.github.io/bioinfolabs/?q=がん) ・ [免疫](https://tonets.github.io/bioinfolabs/?q=免疫) |
+| 情報解析 | [機械学習](https://tonets.github.io/bioinfolabs/?q=機械学習) ・ [画像](https://tonets.github.io/bioinfolabs/?q=画像) ・ [データベース](https://tonets.github.io/bioinfolabs/?q=データベース) |
 
-[あ行](#あ行) ｜ [か行](#か行) ｜ [さ行](#さ行) ｜ [た行](#た行) ｜ [な行](#な行) ｜ [は行](#は行) ｜ [ま行](#ま行) ｜ [や行](#や行) ｜ [ら行](#ら行) ｜ [わ行](#わ行)
+<details>
+<summary>掲載機関から地図を開く（五十音順）</summary>
+
+〔あ行〕 [愛知県がんセンター](https://tonets.github.io/bioinfolabs/?org=愛知県がんセンター) ・ [青山学院大学](https://tonets.github.io/bioinfolabs/?org=青山学院大学) ・ [秋田大学](https://tonets.github.io/bioinfolabs/?org=秋田大学) ・ [旭川医科大学](https://tonets.github.io/bioinfolabs/?org=旭川医科大学) ・ [茨城大学](https://tonets.github.io/bioinfolabs/?org=茨城大学) ・ [医薬基盤・健康・栄養研究所](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人医薬基盤・健康・栄養研究所) ・ [岩手医科大学](https://tonets.github.io/bioinfolabs/?org=岩手医科大学) ・ [岩手生物工学研究センター](https://tonets.github.io/bioinfolabs/?org=公益財団法人岩手生物工学研究センター) ・ [岩手大学](https://tonets.github.io/bioinfolabs/?org=岩手大学) ・ [宇都宮大学](https://tonets.github.io/bioinfolabs/?org=宇都宮大学) ・ [愛媛大学](https://tonets.github.io/bioinfolabs/?org=愛媛大学) ・ [大分大学](https://tonets.github.io/bioinfolabs/?org=大分大学) ・ [大阪公立大学](https://tonets.github.io/bioinfolabs/?org=大阪公立大学) ・ [大阪大学](https://tonets.github.io/bioinfolabs/?org=大阪大学) ・ [岡山大学](https://tonets.github.io/bioinfolabs/?org=岡山大学) ・ [沖縄科学技術大学院大学](https://tonets.github.io/bioinfolabs/?org=沖縄科学技術大学院大学) ・ [沖縄工業高等専門学校](https://tonets.github.io/bioinfolabs/?org=沖縄工業高等専門学校) ・ [帯広畜産大学](https://tonets.github.io/bioinfolabs/?org=帯広畜産大学)
+
+〔か行〕 [海洋研究開発機構](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人海洋研究開発機構) ・ [香川大学](https://tonets.github.io/bioinfolabs/?org=香川大学) ・ [鹿児島大学](https://tonets.github.io/bioinfolabs/?org=鹿児島大学) ・ [かずさDNA研究所](https://tonets.github.io/bioinfolabs/?org=公益財団法人かずさDNA研究所) ・ [神奈川県立がんセンター](https://tonets.github.io/bioinfolabs/?org=神奈川県立がんセンター) ・ [神奈川県立保健福祉大学](https://tonets.github.io/bioinfolabs/?org=神奈川県立保健福祉大学) ・ [金沢大学](https://tonets.github.io/bioinfolabs/?org=金沢大学) ・ [がん研究会](https://tonets.github.io/bioinfolabs/?org=公益財団法人がん研究会) ・ [関西大学](https://tonets.github.io/bioinfolabs/?org=関西大学) ・ [関西学院大学](https://tonets.github.io/bioinfolabs/?org=関西学院大学) ・ [基礎生物学研究所](https://tonets.github.io/bioinfolabs/?org=大学共同利用機関法人自然科学研究機構%20基礎生物学研究所) ・ [北里大学](https://tonets.github.io/bioinfolabs/?org=北里大学) ・ [北見工業大学](https://tonets.github.io/bioinfolabs/?org=北見工業大学) ・ [岐阜大学](https://tonets.github.io/bioinfolabs/?org=岐阜大学) ・ [九州工業大学](https://tonets.github.io/bioinfolabs/?org=九州工業大学) ・ [九州大学](https://tonets.github.io/bioinfolabs/?org=九州大学) ・ [京都工芸繊維大学](https://tonets.github.io/bioinfolabs/?org=京都工芸繊維大学) ・ [京都大学](https://tonets.github.io/bioinfolabs/?org=京都大学) ・ [京都府立大学](https://tonets.github.io/bioinfolabs/?org=京都府立大学) ・ [近畿大学](https://tonets.github.io/bioinfolabs/?org=近畿大学) ・ [熊本大学](https://tonets.github.io/bioinfolabs/?org=熊本大学) ・ [久留米大学](https://tonets.github.io/bioinfolabs/?org=久留米大学) ・ [群馬大学](https://tonets.github.io/bioinfolabs/?org=群馬大学) ・ [慶應義塾大学](https://tonets.github.io/bioinfolabs/?org=慶應義塾大学) ・ [高知大学](https://tonets.github.io/bioinfolabs/?org=高知大学) ・ [神戸大学](https://tonets.github.io/bioinfolabs/?org=神戸大学) ・ [国立遺伝学研究所](https://tonets.github.io/bioinfolabs/?org=大学共同利用機関法人情報・システム研究機構%20国立遺伝学研究所) ・ [国立医薬品食品衛生研究所](https://tonets.github.io/bioinfolabs/?org=国立医薬品食品衛生研究所) ・ [国立環境研究所](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人国立環境研究所) ・ [国立がん研究センター](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人国立がん研究センター) ・ [国立健康危機管理研究機構（JIHS）](https://tonets.github.io/bioinfolabs/?org=国立健康危機管理研究機構（JIHS）) ・ [国立循環器病研究センター](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人国立循環器病研究センター) ・ [国立情報学研究所](https://tonets.github.io/bioinfolabs/?org=大学共同利用機関法人情報・システム研究機構%20国立情報学研究所) ・ [国立成育医療研究センター](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人国立成育医療研究センター) ・ [国立精神・神経医療研究センター](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人国立精神・神経医療研究センター) ・ [国立長寿医療研究センター](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人国立長寿医療研究センター)
+
+〔さ行〕 [埼玉大学](https://tonets.github.io/bioinfolabs/?org=埼玉大学) ・ [佐賀大学](https://tonets.github.io/bioinfolabs/?org=佐賀大学) ・ [札幌医科大学](https://tonets.github.io/bioinfolabs/?org=札幌医科大学) ・ [産業技術総合研究所](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人産業技術総合研究所) ・ [滋賀医科大学](https://tonets.github.io/bioinfolabs/?org=滋賀医科大学) ・ [静岡県立静岡がんセンター](https://tonets.github.io/bioinfolabs/?org=静岡県立静岡がんセンター) ・ [静岡大学](https://tonets.github.io/bioinfolabs/?org=静岡大学) ・ [実中研](https://tonets.github.io/bioinfolabs/?org=公益財団法人実中研（旧称：公益財団法人実験動物中央研究所）) ・ [島根大学](https://tonets.github.io/bioinfolabs/?org=島根大学) ・ [順天堂大学](https://tonets.github.io/bioinfolabs/?org=順天堂大学) ・ [城西大学](https://tonets.github.io/bioinfolabs/?org=城西大学) ・ [信州大学](https://tonets.github.io/bioinfolabs/?org=信州大学) ・ [森林研究・整備機構 森林総合研究所](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人森林研究・整備機構%20森林総合研究所) ・ [水産研究・教育機構 水産資源研究所](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人水産研究・教育機構%20水産資源研究所) ・ [生理学研究所](https://tonets.github.io/bioinfolabs/?org=大学共同利用機関法人自然科学研究機構%20生理学研究所) ・ [摂南大学](https://tonets.github.io/bioinfolabs/?org=摂南大学) ・ [創価大学](https://tonets.github.io/bioinfolabs/?org=創価大学)
+
+〔た行〕 [千葉工業大学](https://tonets.github.io/bioinfolabs/?org=千葉工業大学) ・ [千葉大学](https://tonets.github.io/bioinfolabs/?org=千葉大学) ・ [中央大学](https://tonets.github.io/bioinfolabs/?org=中央大学) ・ [筑波大学](https://tonets.github.io/bioinfolabs/?org=筑波大学) ・ [データサイエンス共同利用基盤施設](https://tonets.github.io/bioinfolabs/?org=大学共同利用機関法人情報・システム研究機構%20データサイエンス共同利用基盤施設) ・ [東海大学](https://tonets.github.io/bioinfolabs/?org=東海大学) ・ [東京医科大学](https://tonets.github.io/bioinfolabs/?org=東京医科大学) ・ [東京科学大学](https://tonets.github.io/bioinfolabs/?org=東京科学大学) ・ [東京大学](https://tonets.github.io/bioinfolabs/?org=東京大学) ・ [東京電機大学](https://tonets.github.io/bioinfolabs/?org=東京電機大学) ・ [東京都医学総合研究所](https://tonets.github.io/bioinfolabs/?org=公益財団法人東京都医学総合研究所) ・ [東京都立大学](https://tonets.github.io/bioinfolabs/?org=東京都立大学) ・ [東京農業大学](https://tonets.github.io/bioinfolabs/?org=東京農業大学) ・ [東京農工大学](https://tonets.github.io/bioinfolabs/?org=東京農工大学) ・ [東京薬科大学](https://tonets.github.io/bioinfolabs/?org=東京薬科大学) ・ [東京理科大学](https://tonets.github.io/bioinfolabs/?org=東京理科大学) ・ [統計数理研究所](https://tonets.github.io/bioinfolabs/?org=大学共同利用機関法人情報・システム研究機構%20統計数理研究所) ・ [東邦大学](https://tonets.github.io/bioinfolabs/?org=東邦大学) ・ [東北医科薬科大学](https://tonets.github.io/bioinfolabs/?org=東北医科薬科大学) ・ [東北大学](https://tonets.github.io/bioinfolabs/?org=東北大学) ・ [徳島大学](https://tonets.github.io/bioinfolabs/?org=徳島大学) ・ [鳥取大学](https://tonets.github.io/bioinfolabs/?org=鳥取大学) ・ [富山大学](https://tonets.github.io/bioinfolabs/?org=富山大学) ・ [豊橋技術科学大学](https://tonets.github.io/bioinfolabs/?org=豊橋技術科学大学)
+
+〔な行〕 [長崎大学](https://tonets.github.io/bioinfolabs/?org=長崎大学) ・ [長浜バイオ大学](https://tonets.github.io/bioinfolabs/?org=長浜バイオ大学) ・ [名古屋工業大学](https://tonets.github.io/bioinfolabs/?org=名古屋工業大学) ・ [名古屋大学](https://tonets.github.io/bioinfolabs/?org=名古屋大学) ・ [ナノ医療イノベーションセンター（iCONM）](https://tonets.github.io/bioinfolabs/?org=公益財団法人川崎市産業振興財団%20ナノ医療イノベーションセンター（iCONM）) ・ [奈良先端科学技術大学院大学](https://tonets.github.io/bioinfolabs/?org=奈良先端科学技術大学院大学) ・ [新潟大学](https://tonets.github.io/bioinfolabs/?org=新潟大学) ・ [日本大学](https://tonets.github.io/bioinfolabs/?org=日本大学) ・ [農業・食品産業技術総合研究機構（農研機構）](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人農業・食品産業技術総合研究機構（農研機構）)
+
+〔は行〕 [浜松医科大学](https://tonets.github.io/bioinfolabs/?org=浜松医科大学) ・ [兵庫県立大学](https://tonets.github.io/bioinfolabs/?org=兵庫県立大学) ・ [弘前大学](https://tonets.github.io/bioinfolabs/?org=弘前大学) ・ [広島大学](https://tonets.github.io/bioinfolabs/?org=広島大学) ・ [福井大学](https://tonets.github.io/bioinfolabs/?org=福井大学) ・ [藤田医科大学](https://tonets.github.io/bioinfolabs/?org=藤田医科大学) ・ [物質・材料研究機構（NIMS）](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人物質・材料研究機構（NIMS）) ・ [分子科学研究所](https://tonets.github.io/bioinfolabs/?org=大学共同利用機関法人自然科学研究機構%20分子科学研究所) ・ [放射線影響研究所](https://tonets.github.io/bioinfolabs/?org=公益財団法人放射線影響研究所) ・ [北陸先端科学技術大学院大学](https://tonets.github.io/bioinfolabs/?org=北陸先端科学技術大学院大学) ・ [星薬科大学](https://tonets.github.io/bioinfolabs/?org=星薬科大学) ・ [北海道大学](https://tonets.github.io/bioinfolabs/?org=北海道大学)
+
+〔ま行〕 [三重大学](https://tonets.github.io/bioinfolabs/?org=三重大学) ・ [宮崎大学](https://tonets.github.io/bioinfolabs/?org=宮崎大学) ・ [室蘭工業大学](https://tonets.github.io/bioinfolabs/?org=室蘭工業大学) ・ [明治大学](https://tonets.github.io/bioinfolabs/?org=明治大学) ・ [明治薬科大学](https://tonets.github.io/bioinfolabs/?org=明治薬科大学) ・ [名城大学](https://tonets.github.io/bioinfolabs/?org=名城大学)
+
+〔や行〕 [山形大学](https://tonets.github.io/bioinfolabs/?org=山形大学) ・ [山口大学](https://tonets.github.io/bioinfolabs/?org=山口大学) ・ [山梨大学](https://tonets.github.io/bioinfolabs/?org=山梨大学) ・ [横浜市立大学](https://tonets.github.io/bioinfolabs/?org=横浜市立大学) ・ [横浜薬科大学](https://tonets.github.io/bioinfolabs/?org=横浜薬科大学)
+
+〔ら行〕 [理化学研究所](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人理化学研究所) ・ [立命館大学](https://tonets.github.io/bioinfolabs/?org=立命館大学) ・ [琉球大学](https://tonets.github.io/bioinfolabs/?org=琉球大学) ・ [龍谷大学](https://tonets.github.io/bioinfolabs/?org=龍谷大学) ・ [量子科学技術研究開発機構](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人量子科学技術研究開発機構)
+
+〔わ行〕 [早稲田大学](https://tonets.github.io/bioinfolabs/?org=早稲田大学)
+
+</details>
+
+五十音順の一覧　[あ行](#あ行) ｜ [か行](#か行) ｜ [さ行](#さ行) ｜ [た行](#た行) ｜ [な行](#な行) ｜ [は行](#は行) ｜ [ま行](#ま行) ｜ [や行](#や行) ｜ [ら行](#ら行) ｜ [わ行](#わ行)
 
 大学・高等専門学校は学校名、研究機関は法人名や上位機構名を除いた名称の五十音順です。各項目は原則として「部局名 研究室名（研究者名）｜主な研究テーマ」の順に記載しています。
 
@@ -797,7 +829,7 @@
 - [計算科学研究センター AI創薬連携基盤ユニット](https://www.r-ccs.riken.jp/research/ddpd/aiddcu/index.html)（奥野恭史）｜創薬AI、分子シミュレーション、HPC・AI統合基盤
 - [計算科学研究センター 創薬化学AIアプリケーションユニット](https://www.r-ccs.riken.jp/research/ddpd/mcaaiu/index.html)（池田和由）｜インシリコスクリーニング、AIによるリード最適化
 - [計算科学研究センター 分子デザイン計算知能ユニット](https://www.r-ccs.riken.jp/research/ddpd/mdciu/index.html)（池口満徳）｜分子シミュレーション、機械学習、創薬分子設計
-- [科学研究基盤モデル開発プログラム オミクス計算モデル開発チーム（Omics AI Research Team）](https://bit.riken.jp/member/)（二階堂愛）｜シングルセル解析、オミクス、AI
+- [科学研究基盤モデル開発プログラム オミクス計算モデル開発チーム（Omics AI Research Team）](https://bit.riken.jp/member/)・[拠点：和光・神戸](https://bit.riken.jp/ja/join/)（二階堂愛）｜シングルセル解析、オミクス、AI
 - [生命医科学研究センター システム遺伝学チーム](https://www.riken.jp/research/labs/ims/sys_genet/index.html)（岡田随象）｜ヒトゲノム、免疫、統計遺伝学
 - [生命医科学研究センター ヒト免疫遺伝研究チーム](https://www.riken.jp/research/labs/ims/respir_aller_dis/index.html)（石垣和慶）｜免疫疾患のゲノムワイド関連解析（GWAS）、免疫遺伝学
 - [生命医科学研究センター 基盤技術開発研究チーム](https://www.riken.jp/research/labs/ims/genotyping_dev/index.html)（桃沢幸秀）｜ゲノム解析、疾患関連バリアント
@@ -873,6 +905,8 @@
 
 - [部局名 研究室名](公式ページのURL)（研究者名）｜研究テーマ1、研究テーマ2
 ```
+
+新しい機関を追加する場合は、冒頭の「掲載機関から地図を開く」にもリンクを追加してください。
 
 地図の研究室情報はこのREADMEから読み込まれます。新規掲載や移転の際は、キャンパス名と所在地もお知らせください。地図の位置は [index.html](index.html) の `locations` で機関名と先頭の研究者名に対応付けています。同じ研究者が複数の拠点を持つ場合は、研究者名の後に `|` と部局名を含む研究室名を付けて区別できます。位置が未登録の研究室も一覧と検索結果に表示されます。
 
