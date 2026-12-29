@@ -2,7 +2,7 @@
 
 日本国内でバイオインフォマティクス（生命情報科学・生物情報科学）、計算生物学、医療AIを研究する大学・高等専門学校・研究機関のリンク集です。研究室・研究グループごとに研究者名と研究テーマを掲載しています。進学先や共同研究先をお探しの際にご活用ください。
 
-掲載機関 114機関 ／ 研究室・研究グループ 283件 ／ 最終更新 2026-12-29
+掲載機関 114機関 ／ 研究室・研究グループ 293件 ／ 最終更新 2026-12-29
 
 [あ行](#あ行) ｜ [か行](#か行) ｜ [さ行](#さ行) ｜ [た行](#た行) ｜ [な行](#な行) ｜ [は行](#は行) ｜ [ま行](#ま行) ｜ [や行](#や行) ｜ [ら行](#ら行) ｜ [わ行](#わ行)
 
@@ -502,9 +502,19 @@
 
 - [文理学部 構造バイオインフォマティクス研究室](https://dept.chs.nihon-u.ac.jp/biosciences/staff/dkuroda/)（黒田大祐）｜抗体・T細胞受容体の構造解析、免疫ゲノム、機械学習
 
-### 国立研究開発法人農業・食品産業技術総合研究機構
+### 国立研究開発法人農業・食品産業技術総合研究機構（農研機構）
 
-- [高度分析研究センター ゲノム情報大規模解析グループ](https://www.naro.go.jp/laboratory/naac/introduction/chart/03/index.html)（川原善浩・矢野亮一）｜ゲノム、トランスクリプトーム、オミクス解析基盤
+- [高度分析研究センター ゲノム情報大規模解析グループ](https://www.naro.go.jp/laboratory/naac/introduction/chart/03/index.html)（川原善浩・矢野亮一・熊谷真彦・矢崎裕規）｜ゲノム・トランスクリプトーム解析、オミクスデータベース・可視化ツール開発
+- [高度分析研究センター 生理活性物質分析グループ](https://www.naro.go.jp/laboratory/naac/introduction/chart/05/index.html)（中川博之）｜メタボローム解析、質量分析イメージング、MRI画像解析
+- [農業情報研究センター 分析・探索グループ](https://www.naro.go.jp/laboratory/rcait/introduction/chart/0403/index.html)（藤岡宏樹・小谷野仁・孫建強）｜遺伝子情報に基づく作物の表現型予測、AI・データベースの活用
+- [農業情報研究センター 予測・制御グループ](https://www.naro.go.jp/laboratory/rcait/introduction/chart/0402/index.html)（森岡涼子）｜機械学習による農業データ解析、作物の3次元モデル、生物と作物の共生モデル
+- [作物研究部門 スマート育種システムグループ](https://www.naro.go.jp/laboratory/nics/introduction/chart/0501/index.html)（加賀秋人）｜ゲノム・形質データを活用した育種支援システム（NAROBSS）の開発
+- [作物研究部門 スマート育種支援室](https://www.naro.go.jp/laboratory/nics/introduction/chart/02/index.html)（田中剛・福岡修一）｜育種データの統合管理、NAROBSSの運用、育種計画の設計・検証支援
+- [作物研究部門 有用遺伝子機能評価グループ](https://www.naro.go.jp/laboratory/nics/introduction/chart/0503/index.html)（堀清純・田中伸裕）｜イネのゲノム・形質データ解析、有用遺伝子の探索と機能評価
+- [作物研究部門 作物性能設計グループ](https://www.naro.go.jp/laboratory/nics/introduction/chart/0504/)（平賀勧・髙木恭子）｜ダイズの遺伝子情報と形質データの統合解析、収量・品質関連遺伝子の探索
+- [果樹茶業研究部門 果樹茶育種基盤グループ](https://www.naro.go.jp/laboratory/nifts/introduction/chart/0203/index.html)（後藤新悟）｜果樹・茶のゲノムワイド関連解析（GWAS）、ゲノミックセレクション、ゲノムデータベース構築
+- [畜産研究部門 肉用家畜育種グループ](https://www.naro.go.jp/laboratory/nilgs/introduction/chart/0301/index.html)（荒川愛作・岡村俊宏）｜肉牛・豚の遺伝子・代謝物解析、飼料効率に基づく選抜手法の開発
+- [遺伝資源研究センター 植物資源グループ](https://www.naro.go.jp/laboratory/ngrc/introduction/chart/03/index.html)（松井勝弘・内藤健）｜植物遺伝資源の多様性解析、イネ科・マメ科植物の形質関連遺伝子の探索
 
 ## は行
 
