@@ -8,7 +8,7 @@
 
 [あ行](#あ行) ｜ [か行](#か行) ｜ [さ行](#さ行) ｜ [た行](#た行) ｜ [な行](#な行) ｜ [は行](#は行) ｜ [ま行](#ま行) ｜ [や行](#や行) ｜ [ら行](#ら行) ｜ [わ行](#わ行)
 
-大学・高等専門学校は学校名、研究機関は法人名や上位機構名を除いた名称の五十音順です。大学では原則として、学部・研究科・附置研究所などの部局名を研究室名の前に記載しています。学部を置かない沖縄科学技術大学院大学では、研究ユニット名などを掲載しています。
+大学・高等専門学校は学校名、研究機関は法人名や上位機構名を除いた名称の五十音順です。大学では学部・研究科・附置研究所など、研究機関では研究所・センター・研究部門などの所属を原則として研究室名の前に記載しています。学部を置かない沖縄科学技術大学院大学では、研究ユニット名などを掲載しています。
 
 研究分野から探すには、ブラウザのページ内検索（Ctrl+F / ⌘F）で「RNA」「メタゲノム」「タンパク質」「創薬」「医療AI」などのキーワードを検索してください。
 
@@ -27,7 +27,7 @@
 
 ### 秋田大学
 
-- [理工学部 環境数物科学科](https://emme.riko.akita-u.ac.jp/staff/)（Szilard Zsolt Fazekas）｜語の組合せ論、形式言語理論のバイオインフォマティクスへの応用
+- [総合環境理工学部 環境数物科学科 数理科学・地球環境学コース](https://emme.riko.akita-u.ac.jp/staff/)（Szilard Zsolt Fazekas）｜語の組合せ論、形式言語理論のバイオインフォマティクスへの応用
 
 ### 旭川医科大学
 
@@ -35,12 +35,12 @@
 
 ### 茨城大学
 
-- [農学部 食生命科学科](https://researchers.ibaraki.ac.jp/search/detail.html?lang=ja&st=researcher&systemId=bcc0cc35a0bd4e3d520e17560c007669)（西澤智康）｜土壌微生物群集の多様性解析、遺伝子配列解析
+- [農学部 食生命科学科 地圏生態化学研究室](https://geo.agr.ibaraki.ac.jp/)（西澤智康）｜土壌微生物群集の多様性解析、遺伝子配列解析
 
 ### 国立研究開発法人医薬基盤・健康・栄養研究所
 
-- [バイオインフォマティクスプロジェクト](https://www.nibn.go.jp/activities/bioinformatics.html)（夏目やよい）｜疾患ネットワーク、創薬標的の探索
-- [インシリコデザインプロジェクト](https://www.nibn.go.jp/activities/In-silico-design.html)（李秀栄・陳怡安）｜タンパク質の構造解析、計算創薬
+- [AI健康・医薬研究センター バイオインフォマティクスプロジェクト](https://www.nibn.go.jp/activities/bioinformatics.html)（夏目やよい）｜疾患ネットワーク、創薬標的の探索
+- [AI健康・医薬研究センター インシリコデザインプロジェクト](https://www.nibn.go.jp/activities/In-silico-design.html)（李秀栄・陳怡安）｜タンパク質の構造解析、計算創薬
 
 ### 公益財団法人岩手生物工学研究センター
 
@@ -132,9 +132,9 @@
 
 ### 公益財団法人かずさDNA研究所
 
-- [AIゲノム情報学研究室](https://www.kazusa.or.jp/laboratories/advanced-department/ai-genome-lab/)（朴聖俊）｜AIによるゲノム・エピゲノム解析、マルチオミクス統合解析
-- [植物ゲノム生物学研究室](https://www.kazusa.or.jp/laboratories/advanced-department/plant-genome-lab/)（白澤健太）｜植物比較ゲノム、ゲノム解読、植物ゲノムデータベース開発
-- [生体分子解析グループ](https://www.kazusa.or.jp/laboratories/genome-dept/biomolecule-group/)（池田和貴）｜メタボロミクス、リピドミクス、質量分析データ解析プログラム開発
+- [先端研究開発部 AIゲノム情報学研究室](https://www.kazusa.or.jp/laboratories/advanced-department/ai-genome-lab/)（朴聖俊）｜AIによるゲノム・エピゲノム解析、マルチオミクス統合解析
+- [先端研究開発部 植物ゲノム生物学研究室](https://www.kazusa.or.jp/laboratories/advanced-department/plant-genome-lab/)（白澤健太）｜植物比較ゲノム、ゲノム解読、植物ゲノムデータベース開発
+- [ゲノム事業推進部 生体分子解析グループ](https://www.kazusa.or.jp/laboratories/genome-dept/biomolecule-group/)（池田和貴）｜メタボロミクス、リピドミクス、質量分析データ解析プログラム開発
 
 ### 神奈川県立がんセンター
 
@@ -283,7 +283,7 @@
 - [研究所 ゲノム研究・支援部門](https://www.ncc.go.jp/jp/ri/department/genome_research_support/member/000/index.html)（上野敏秀）｜がんゲノム解析、バイオインフォマティクス
 - [研究所 ゲノム解析基盤開発分野](https://www.ncc.go.jp/jp/ri/division/genome_analysis_platform_development/040/20230419130432.html)・[がんゲノム情報管理センター ゲノム解析室](https://www.ncc.go.jp/jp/c_cat/division/020/index.html)（白石友一）｜がんゲノム解析基盤、ワークフロー開発
 - [研究所 医療AI研究開発分野](https://www.ncc.go.jp/jp/ri/division/molecular_modification_and_cancer_biology/member/20160118172144.html)（浜本隆二）｜医療AI、医用画像・オミクス解析、内視鏡診断支援
-- [研究所 生物情報学分野](https://www.ncch-accel.ncc.go.jp/jp/ri/division/bioinformatics/index.html)・[バイオインフォマティクス部門](https://www.ncc.go.jp/jp/ri/department/bioinformatics/index.html)（加藤護）｜がんゲノム解析、数理モデル、シミュレーション
+- [研究所 生物情報学分野](https://www.ncch-accel.ncc.go.jp/jp/ri/division/bioinformatics/index.html)・[研究所 バイオインフォマティクス部門](https://www.ncc.go.jp/jp/ri/department/bioinformatics/index.html)（加藤護）｜がんゲノム解析、数理モデル、シミュレーション
 - [研究所 計算生命科学ユニット](https://www.ncc.go.jp/jp/ri/division/computational_life_science/index.html)（小嶋泰弘）｜深層学習、数理モデリング、腫瘍微小環境の時空間解析
 - [研究所 細胞情報学分野](https://pod.ncc.go.jp/jp/ri/division/genetics/member/Kohsaka.html)・[がんゲノム情報管理センター 情報統合室](https://www.ncc.go.jp/jp/c_cat/division/030/index.html)（高阪真路）｜がんゲノミクス、遺伝子変異の機能解析、がんゲノム医療の知識データベース（CKDB）構築
 - [研究所 がん進展研究分野](https://www.ncch-accel.ncc.go.jp/jp/ri/division/cancer_evolution/index.html)（吉田健一）｜正常組織・前がん病変・がんのゲノム解析、クローン進化
@@ -301,7 +301,7 @@
 
 ### 国立研究開発法人国立循環器病研究センター
 
-- [病態ゲノム医学部](https://www.ncvc.go.jp/res/divisions/epidemiology/staff/)（髙橋篤）｜循環器疾患、ゲノム・オミクス解析
+- [研究所 病態ゲノム医学部](https://www.ncvc.go.jp/res/divisions/epidemiology/staff/)（髙橋篤）｜循環器疾患、ゲノム・オミクス解析
 
 ### 大学共同利用機関法人情報・システム研究機構 国立情報学研究所
 
@@ -309,8 +309,8 @@
 
 ### 国立研究開発法人国立成育医療研究センター
 
-- [ゲノム医療研究部](https://www.ncchd.go.jp/scholar/research/section/genome/)（要匡）｜希少疾患、ゲノム解析、原因遺伝子の探索
-- [小児生理学研究部](https://www.ncchd.go.jp/scholar/research/section/seirigaku/)（森雅樹）｜小児難病、発達と疾患の分子機構
+- [研究所 ゲノム医療研究部](https://www.ncchd.go.jp/scholar/research/section/genome/)（要匡）｜希少疾患、ゲノム解析、原因遺伝子の探索
+- [研究所 小児生理学研究部](https://www.ncchd.go.jp/scholar/research/section/seirigaku/)（森雅樹）｜小児難病、発達と疾患の分子機構
 
 ### 国立研究開発法人国立精神・神経医療研究センター
 
@@ -318,7 +318,7 @@
 
 ### 国立研究開発法人国立長寿医療研究センター
 
-- [バイオインフォマティクス研究部](https://www.ncgg.go.jp/ri/lab/mgc/department/bioinfo/home.html)（重水大智）｜ヒトゲノム、バリアント検出、疾患バイオマーカー
+- [研究所 メディカルゲノムセンター バイオインフォマティクス研究部](https://www.ncgg.go.jp/ri/lab/mgc/department/bioinfo/home.html)（重水大智）｜ヒトゲノム、バリアント検出、疾患バイオマーカー
 
 ## さ行
 
@@ -336,11 +336,11 @@
 
 ### 国立研究開発法人産業技術総合研究所
 
-- [生物データサイエンス研究グループ](https://unit.aist.go.jp/dlsbt/life_researcher/IMAI_Kenichiro.html)（今井賢一郎）｜薬剤結合部位の予測、修飾RNA、医療データ解析
-- [インテリジェントバイオインフォマティクス研究チーム](https://www.airc.aist.go.jp/ibrt/)（富井健太郎）｜生体分子の機能予測、計算生物学
-- [バイオ情報工学研究チーム](https://bprc.aist.go.jp/bier)（平野悠）｜オミクス、細胞のモデル化、バイオものづくり
-- [微生物システム創発研究チーム](https://unit.aist.go.jp/dlsbt/life_researcher/NISHIKAWA_Yohei.html)（西川洋平）｜微生物のシングルセルゲノム解析、環境ゲノム
-- [分子細胞マルチオミクス研究グループ](https://unit.aist.go.jp/cmb5/ja/group/1-9Group.html)（佐藤隆）｜糖鎖プロファイリング、グライコプロテオーム
+- [細胞分子工学研究部門 生物データサイエンス研究グループ](https://unit.aist.go.jp/dlsbt/life_researcher/IMAI_Kenichiro.html)（今井賢一郎）｜薬剤結合部位の予測、修飾RNA、医療データ解析
+- [人工知能研究センター インテリジェントバイオインフォマティクス研究チーム](https://www.airc.aist.go.jp/ibrt/)（富井健太郎）｜生体分子の機能予測、計算生物学
+- [バイオものづくり研究センター バイオ情報工学研究チーム](https://bprc.aist.go.jp/bier)（平野悠）｜オミクス、細胞のモデル化、バイオものづくり
+- [バイオものづくり研究センター 微生物システム創発研究チーム](https://unit.aist.go.jp/dlsbt/life_researcher/NISHIKAWA_Yohei.html)（西川洋平）｜微生物のシングルセルゲノム解析、環境ゲノム
+- [細胞分子工学研究部門 分子細胞マルチオミクス研究グループ](https://unit.aist.go.jp/cmb5/ja/group/1-9Group.html)（佐藤隆）｜糖鎖プロファイリング、グライコプロテオーム
 
 ### 滋賀医科大学
 
@@ -357,7 +357,7 @@
 
 ### 公益財団法人実中研（旧称：公益財団法人実験動物中央研究所）
 
-- [行動動態学研究室](https://ciem.or.jp/activities/marmoset/ethological_dynamics.html)（圦本晃海）｜AIによるマーモセットの個体識別・行動解析（FulMAI）、睡眠解析
+- [生体機能制御科学研究部 行動動態学研究室](https://ciem.or.jp/activities/marmoset/ethological_dynamics.html)（圦本晃海）｜AIによるマーモセットの個体識別・行動解析（FulMAI）、睡眠解析
 - [バイオイメージングセンター 画像解析研究室](https://ciem.or.jp/activities/imaging/imaging.html)（小牧裕司）｜脳形態解析、機能的MRI、マウス・マーモセットの脳画像テンプレートの構築
 - [バイオイメージングセンター 代謝システム研究室](https://ciem.or.jp/activities/imaging/metabolicsystems.html)（入江奈緒子）｜初期発生・生殖細胞分化における代謝とエピジェネティクスの網羅的解析
 
@@ -372,10 +372,6 @@
 ### 城西大学
 
 - [理学部 計算生命分子科学研究室](https://www.josai.ac.jp/science/chemistry_dep/laboratory/computational/)（伊藤暁）｜タンパク質の分子シミュレーション、疾患機構の解析
-
-### 大学共同利用機関法人情報・システム研究機構
-
-- [バイオ生成AI研究開発センター RNA情報解析グループ](https://asailab.cb.k.u-tokyo.ac.jp/home)（浅井潔・寺井悟朗・小野幸輝）｜RNAの構造・相互作用予測、配列解析（複数機関の共同グループ）
 
 ### 信州大学
 
@@ -421,9 +417,13 @@
 ### 筑波大学
 
 - [医学医療系 ケミカルバイオロジー・IT創薬研究室](https://www.md.tsukuba.ac.jp/basic-med/cheminfo/home.html)（広川貴次）｜インシリコ創薬、ケモインフォマティクス
-- [医学医療系 遺伝統計学](https://trios.tsukuba.ac.jp/ja/researcher/0000005338)（曽根原究人）｜統計遺伝学、ゲノム構造多型、疾患ゲノム解析
+- [医学医療系 遺伝統計学研究室](https://www.md.tsukuba.ac.jp/basic-med/statgen/)（曽根原究人）｜統計遺伝学、ゲノム構造多型、疾患ゲノム解析
 - [医学医療系 医学数理情報学研究室](https://www.md.tsukuba.ac.jp/basic-med/mathinfo/global/theme.html)（讃岐勝・久米慶太郎）｜医療AI、臨床データ解析、電子カルテへの実装と評価
 - [つくば機能植物イノベーション研究センター 遺伝子実験センター 生物多様性情報学分野](https://gene.t-pirc.tsukuba.ac.jp/research/ytow/)（伊藤希）｜生物多様性データベース、分類情報の統合
+
+### 大学共同利用機関法人情報・システム研究機構 データサイエンス共同利用基盤施設
+
+- [バイオ生成AI研究開発センター RNA情報解析グループ](https://asailab.cb.k.u-tokyo.ac.jp/home)（浅井潔・寺井悟朗・小野幸輝）｜RNAの構造・相互作用予測、配列解析（複数機関の共同グループ）
 
 ### 東海大学
 
@@ -473,7 +473,7 @@
 - [医学系研究科 遺伝情報学教室](https://www.genome.m.u-tokyo.ac.jp/access_contact.html)（岡田随象）｜遺伝統計学、ヒトゲノム、免疫
 - [医学系研究科 医療AI・デジタルツイン開発学講座](https://ai-health.m.u-tokyo.ac.jp/)（大江和彦・美代賢吾・篠原恵美子）｜医療AI、電子カルテの自然言語処理、医学知識の構造化
 - [薬学系研究科 高次生命情報学教室](https://www.u-tokyo.ac.jp/focus/ja/people/k0001_06045.html)（河口理紗）｜マルチオミクス、機械学習、細胞分化
-- [医科学研究所 健康医療インテリジェンス分野](https://www.ims.u-tokyo.ac.jp/imsut/jp/lab/hgclink/page_00072.html)・[シークエンスデータ情報処理分野](https://www.ims.u-tokyo.ac.jp/imsut/jp/lab/hgclink/section05.html)（井元清哉）｜ヒトゲノム、マルチオミクス、医療データ解析、全ゲノム解析、シングルセル解析、高性能計算
+- [医科学研究所 健康医療インテリジェンス分野](https://www.ims.u-tokyo.ac.jp/imsut/jp/lab/hgclink/page_00072.html)・[医科学研究所 シークエンスデータ情報処理分野](https://www.ims.u-tokyo.ac.jp/imsut/jp/lab/hgclink/section05.html)（井元清哉）｜ヒトゲノム、マルチオミクス、医療データ解析、全ゲノム解析、シングルセル解析、高性能計算
 - [医科学研究所 機能解析イン・シリコ分野](https://fais.hgc.jp/)（中井謙太）｜ゲノム機能解析、遺伝子発現制御
 - [医科学研究所 医療データ情報学分野](https://shibuyalab.hgc.jp/index-j.html)（渋谷哲朗）｜配列アルゴリズム、臨床ゲノム解析
 - [定量生命科学研究所 中戸研究室](https://nakatolab.iqb.u-tokyo.ac.jp/)（中戸隆一郎）｜エピゲノム、ゲノム立体構造、シングルセル解析
@@ -484,7 +484,7 @@
 
 ### 公益財団法人東京都医学総合研究所
 
-- [幹細胞制御プロジェクト](https://www.igakuken.or.jp/project/detail/stemcellreg.html)（指田吾郎）｜クローン造血の時系列解析、血液がんのゲノム変異
+- [臨床医科学研究分野 幹細胞制御プロジェクト](https://www.igakuken.or.jp/project/detail/stemcellreg.html)（指田吾郎）｜クローン造血の時系列解析、血液がんのゲノム変異
 - [ゲノム医学研究センター](https://www.igakuken.or.jp/genome-center/)（川路英哉）｜ゲノム機能解析、トランスクリプトーム
 
 ### 東京農業大学
@@ -516,7 +516,7 @@
 
 ### 東北医科薬科大学
 
-- [薬学部 医薬情報科学](https://www.tohoku-mpu.ac.jp/pharmacy/lab/lp_e01/)（村井ユリ子・川上準子）｜医薬情報解析、数理モデリング、生体シミュレーション
+- [薬学部 医薬情報科学教室](https://www.tohoku-mpu.ac.jp/pharmacy/lab/lp_e01/)（村井ユリ子・川上準子）｜医薬情報解析、数理モデリング、生体シミュレーション
 
 ### 東北大学
 
@@ -538,7 +538,7 @@
 
 ### 鳥取大学
 
-- [農学部附属菌類きのこ遺伝資源研究センター](https://muses.muses.tottori-u.ac.jp/about/staff/teacher-leas.php?id=1)（會見忠則）｜きのこのゲノム解析、子実体形成に関わる遺伝子探索
+- [農学部附属菌類きのこ遺伝資源研究センター 有用きのこ生産研究部門](https://muses.muses.tottori-u.ac.jp/about/staff/teacher-leas.php?id=1)（會見忠則）｜きのこのゲノム解析、子実体形成に関わる遺伝子探索
 
 ### 富山大学
 
@@ -676,7 +676,7 @@
 
 ### 室蘭工業大学
 
-- [理工学部 システム理化学科 数理情報システムコース](https://u.muroran-it.ac.jp/cmsi/teachers/)（岡田吉史）｜医療情報学、バイオインフォマティクス
+- [理工学部 システム理化学科 数理情報システムコース システム情報学ユニット](https://u.muroran-it.ac.jp/cmsi/teachers/)（岡田吉史）｜医療情報学、バイオインフォマティクス
 
 ### 明治大学
 
@@ -699,7 +699,7 @@
 
 ### 山口大学
 
-- [医学部 システムバイオインフォマティクス](https://www.yamaguchi-u.ac.jp/med/chair/basic_10/)（浅井義之）｜システム生物学、医用AI、個別化医療
+- [医学部 システムバイオインフォマティクス講座](https://www.yamaguchi-u.ac.jp/med/chair/basic_10/)（浅井義之）｜システム生物学、医用AI、個別化医療
 
 ### 山梨大学
 
@@ -718,7 +718,7 @@
 
 ### 国立研究開発法人理化学研究所
 
-- [岩崎RNAシステム生化学研究室](https://www.riken.jp/research/labs/chief/rna_sys_biochem/index.html)（岩崎信太郎）｜リボソームプロファイリング、翻訳制御の網羅的解析
+- [主任研究員研究室 岩崎RNAシステム生化学研究室](https://www.riken.jp/research/labs/chief/rna_sys_biochem/index.html)（岩崎信太郎）｜リボソームプロファイリング、翻訳制御の網羅的解析
 - [生命機能科学研究センター AI生物学研究チーム](https://www.bdr.riken.jp/ja/research/labs/ozaki-h/index.html)（尾崎遼）｜AI生物学、実験自動化、シングルセル解析（[筑波大学連携大学院](https://www.cgss.edu.tsukuba.ac.jp/introduction/member/)）
 - [生命機能科学研究センター 発生動態研究チーム](https://www.riken.jp/research/labs/bdr/dev_dyn/)（大浪修一）｜発生の定量解析、数理モデル、シミュレーション
 - [生命機能科学研究センター フィジカルバイオロジー研究チーム](https://www.riken.jp/research/labs/bdr/phys_biol/index.html)（柴田達夫）｜細胞動態、数理モデル、生物物理
@@ -779,7 +779,7 @@
 
 ### 国立研究開発法人量子科学技術研究開発機構
 
-- [生体分子シミュレーションチーム](https://www.qst.go.jp/site/iqls/46262.html)（櫻庭俊・石田恒・河野秀俊）｜生体分子シミュレーション、タンパク質設計
+- [量子生命科学研究所 生体分子シミュレーションチーム](https://www.qst.go.jp/site/iqls/46262.html)（櫻庭俊・石田恒・河野秀俊）｜生体分子シミュレーション、タンパク質設計
 
 ## わ行
 
@@ -802,7 +802,7 @@
 
 [Issue](https://github.com/tonets/bioinfolabs/issues/new) を作成する際は、機関名、部局名、研究室名、ご依頼の内容と、その内容を確認できる公式ページのURLをご記入ください。README.md を直接編集した Pull Request も歓迎します。
 
-大学の場合は、研究室名の前に学部・研究科・附置研究所などの部局名を入れ、半角スペースで区切ってください。
+所属部局がある場合は、研究室名の前に部局名を入れ、半角スペースで区切ってください。複数の階層を記載する場合は、上位の組織から順に並べてください。
 
 ```markdown
 ### 機関名
