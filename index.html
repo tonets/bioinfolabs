@@ -22,13 +22,15 @@ header,.bar,.line,footer,.brand,.actions,.filters{display:flex;align-items:cente
 .pin{touch-action:none;user-select:none}.pin span{pointer-events:none}
 #tiles{opacity:.92}#tiles img{opacity:1}
 @media(max-width:850px){.zoomTools{flex-direction:column-reverse}#scaleBar{writing-mode:vertical-lr;direction:rtl;width:32px;height:86px}}
+#org{width:clamp(180px,22vw,340px);text-overflow:ellipsis}
+@media(max-width:850px){.filters{display:grid;grid-template-columns:1fr 1fr auto}#org{grid-row:1;grid-column:1/-1;width:100%}.filters select{width:100%}}
 </style>
 </head>
 <body>
 <header><div class="brand"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 6C7 24 33 16 33 34M33 6C33 24 7 16 7 34" fill="none" stroke="#214d8c" stroke-width="3"/><path d="M9 10H31M13 15H27M13 25H27M9 30H31" stroke="#5a80b1" stroke-width="1.6"/><circle cx="7" cy="6" r="3" fill="#214d8c"/><circle cx="33" cy="34" r="3" fill="#214d8c"/></svg><div><small>Bioinfo Labs Japan</small><h1>国内バイオインフォラボマップ</h1></div></div><a href="https://github.com/tonets/bioinfolabs" target="_blank" rel="noopener">GitHub ↗</a></header>
 <main><div class="bar">
 <div class="search"><svg width="20" height="20" viewBox="0 0 24 24" stroke="#536d90" fill="none" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" id="query" placeholder="機関名・キャンパス・研究者名・研究テーマで検索" aria-label="研究室を検索"></div>
-<div class="filters"><select id="pref" aria-label="都道府県"><option value="">全都道府県</option></select><select id="kind" aria-label="機関種別"><option value="">全機関</option><option>大学・高専</option><option>研究機関</option></select><button id="reset">リセット</button></div></div>
+<div class="filters"><select id="pref" aria-label="都道府県"><option value="">全都道府県</option></select><select id="kind" aria-label="機関種別"><option value="">全種別</option><option>大学・高専</option><option>研究機関</option></select><select id="org" aria-label="掲載機関"><option value="">すべての掲載機関</option></select><button id="reset">リセット</button></div></div>
 <div class="layout">
 <section id="map" aria-label="研究拠点の地図"><div id="surface"><canvas></canvas><div id="tiles"></div></div><div id="pins"></div>
 <div class="actions"><button id="home">全国</button><div class="zoomTools"><button id="minus" aria-label="縮小">−</button><input type="range" id="scaleBar" aria-label="地図の拡大率" min="0" max="15" step="any"><button id="plus" aria-label="拡大">＋</button></div></div>
@@ -230,7 +232,7 @@ const locations=[
 ["国立研究開発法人理化学研究所","清田純|数理創造研究センター 医科学深層学習チーム","東京都","東京地区（日本橋）",35.682,139.774],
 ["国立研究開発法人理化学研究所","岩崎信太郎,古澤力","埼玉県","和光地区",35.779,139.613],
 ["国立研究開発法人理化学研究所","杉田有治,尾崎遼,大浪修一,柴田達夫,高橋恒一","兵庫県","神戸地区",34.655,135.218],
-["国立研究開発法人理化学研究所","二階堂愛","埼玉県","?和光地区",35.779,139.613],
+["国立研究開発法人理化学研究所","二階堂愛","埼玉県","和光地区",35.779,139.613],
 ["国立研究開発法人理化学研究所","岡田随象,桃沢幸秀,石垣和慶,村川泰裕,中川英刀,Piero Carninci,須田亙,有田正規","神奈川県","横浜地区",35.485,139.682],
 ["国立研究開発法人理化学研究所","浜本隆二","東京都","築地キャンパス",35.665,139.767],
 ["国立研究開発法人理化学研究所","津田宏治","千葉県","東京大学・柏キャンパス",35.902,139.936],
@@ -239,7 +241,7 @@ const locations=[
 ["国立研究開発法人理化学研究所","田宮元","宮城県","?仙台地区",38.254,140.836],
 ["立命館大学","遠里由佳子","大阪府","大阪いばらきキャンパス",34.81,135.562],
 ["立命館大学","伊藤將弘,高橋卓也,天野晃,冨樫祐一,姫野友紀子,中山良平","滋賀県","びわこ・くさつキャンパス",34.98,135.964],
-["琉球大学","新里尚也","沖縄県","?千原キャンパス",26.248,127.766],
+["琉球大学","新里尚也","沖縄県","千原キャンパス",26.248,127.766],
 ["琉球大学","今村美菜子,鈴木健夫,木村亮介","沖縄県","西普天間キャンパス",26.288,127.77],
 ["龍谷大学","鈴木太朗","滋賀県","びわ湖大津キャンパス",34.966,135.939],
 ["国立研究開発法人量子科学技術研究開発機構","櫻庭俊","千葉県","千葉地区（稲毛区穴川）",35.635,140.102],
@@ -463,9 +465,9 @@ function render(){
  list.scrollTop=0
 }
 function search(){
- const words=$('query').value.trim().split(/\s+/).map(searchNorm).map(w=>aliases.get(w)||w),p=$('pref').value,k=$('kind').value;
- results=labs.filter(r=>(!k||k===r.kind||(k==='大学・高専'&&r.universityPartner))&&(!p||(r.site?.pref||'位置未登録')===p)&&words.every(w=>r.text.includes(w)));
- selected=null;render();fit(words[0]||p||k?results:[],words[0]||p||k?270:0)
+ const words=$('query').value.trim().split(/\s+/).map(searchNorm).map(w=>aliases.get(w)||w),p=$('pref').value,k=$('kind').value,o=$('org').value;
+ results=labs.filter(r=>(!o||r.org===o)&&(!k||k===r.kind||(k==='大学・高専'&&r.universityPartner))&&(!p||(r.site?.pref||'位置未登録')===p)&&words.every(w=>r.text.includes(w)));
+ selected=null;render();fit(words[0]||p||k||o?results:[],words[0]||p||k||o?270:0)
 }
 const params=new URLSearchParams(location.search);
 $('query').value=params.get('q')||'';
@@ -475,15 +477,15 @@ function applyFilters(){
  search();
  if(!/^https?:$/.test(location.protocol))return;
  const url=new URL(location.href);
- for(const [name,id] of [['q','query'],['pref','pref'],['kind','kind']]){
+ for(const [name,id] of [['q','query'],['pref','pref'],['kind','kind'],['org','org']]){
   const value=$(id).value.trim();
   if(value)url.searchParams.set(name,value);else url.searchParams.delete(name)
  }
  if(url.href!==location.href)history.replaceState(null,'',url)
 }
 $('query').oninput=()=>{clearTimeout(typing);typing=setTimeout(applyFilters,300)};
-$('kind').onchange=$('pref').onchange=applyFilters;
-$('reset').onclick=()=>{$('query').value=$('kind').value=$('pref').value='';applyFilters()};
+$('org').onchange=$('kind').onchange=$('pref').onchange=applyFilters;
+$('reset').onclick=()=>{$('query').value=$('kind').value=$('org').value=$('pref').value='';applyFilters()};
 $('scope').onclick=()=>{selected=null;render();draw()};
 $('home').onclick=()=>{selected=null;render();fit([],300)};
 $('plus').onclick=()=>zoom(.5);$('minus').onclick=()=>zoom(-.5);
@@ -551,7 +553,23 @@ async function load(){
  if(!res.ok)continue;
  const md=await res.text();labs=parse(md);
  for(const p of [...prefectures,'位置未登録'])if(labs.some(r=>(r.site?.pref||'位置未登録')===p))$('pref').add(new Option(p,p));
- for(const id of ['pref','kind']){
+ const counts=new Map();
+ for(const {org} of labs)counts.set(org,(counts.get(org)||0)+1);
+ let group;
+ for(const line of md.split(/\r?\n/)){
+  if(line.startsWith('## 掲載基準'))break;
+  if(/^## .行$/.test(line)){
+   group=document.createElement('optgroup');
+   group.label=line.slice(3);
+   $('org').append(group)
+  }
+  if(!line.startsWith('### '))continue;
+  const org=line.slice(4).trim();
+  if(!counts.has(org))continue;
+  const label=org.replace(/^(大学共同利用機関法人\S+ |公益財団法人川崎市産業振興財団 |公益財団法人|国立研究開発法人)/,'').replace(/（旧称：.*$/,'');
+  (group||$('org')).append(new Option(label+'（'+counts.get(org)+'件）',org))
+ }
+ for(const id of ['pref','kind','org']){
   const value=params.get(id);
   if(value&&Array.from($(id).options).some(o=>o.value===value))$(id).value=value
  }
