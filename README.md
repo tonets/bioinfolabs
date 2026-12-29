@@ -2,7 +2,7 @@
 
 日本国内でバイオインフォマティクス（生命情報科学・生物情報科学）、計算生物学、医療AIを研究する大学・高等専門学校・研究機関のリンク集です。研究室・研究グループごとに研究者名と研究テーマを掲載しています。進学先や共同研究先をお探しの際にご活用ください。
 
-掲載機関 87機関 ／ 研究室・研究グループ 226件 ／ 最終更新 2026-12-29
+掲載機関 91機関 ／ 研究室・研究グループ 237件 ／ 最終更新 2026-12-29
 
 [あ行](#あ行) ｜ [か行](#か行) ｜ [さ行](#さ行) ｜ [た行](#た行) ｜ [な行](#な行) ｜ [は行](#は行) ｜ [ま行](#ま行) ｜ [や行](#や行) ｜ [ら行](#ら行) ｜ [わ行](#わ行)
 
@@ -74,6 +74,11 @@
 ### 金沢大学
 
 - [バイオインフォマティクス研究室](https://ridb.kanazawa-u.ac.jp/public/detail.php?andor=AND&id=2076&keyword=%E4%BD%90%E8%97%A4%E3%80%80%E8%B3%A2%E4%BA%8C&page=1&search=1&tgt1=1&tgt2=&tgt3=&tgt4=)（佐藤賢二）｜DNA配列解析、機械学習
+
+### 神奈川県立保健福祉大学
+
+- [ヘルスイノベーション研究科 一原研究室](https://www.kuhs.ac.jp/department/professors/detail.html?id=207)（一原直昭）｜医療データへの機械学習の応用、欠損値処理、因果推論
+- [ヘルスイノベーション研究科 徳野研究室](https://www.kuhs.ac.jp/shi/laboratory/details_01792.html)（徳野慎一）｜音声バイオマーカー、乳幼児の泣き声と睡眠データの解析
 
 ### 関西大学
 
@@ -156,6 +161,14 @@
 
 - [生物化学研究室 林グループ](https://www.lab.kobe-u.ac.jp/ans-biologicalchemistry/research_13.html)（林大輝）｜脂質関連タンパク質の機能解析、分子動力学シミュレーション
 
+### 国立医薬品食品衛生研究所
+
+- [安全性予測評価部](https://www.nihs.go.jp/dra/research.html)（増村健一）｜インシリコ毒性予測、定量的構造活性相関（QSAR）、毒性データベースの構築
+- [医薬安全科学部 第一室](https://www.nihs.go.jp/mss/organization/first_section.html)（荒川憲昭）｜リアルワールドデータ解析、薬剤疫学、副作用の検出手法の開発
+- [医薬安全科学部 第二室](https://www.nihs.go.jp/mss/organization/second_section.html)（齊藤公亮）｜メタボローム解析、副作用バイオマーカー探索
+- [医薬安全科学部 第三室](https://www.nihs.go.jp/mss/organization/third_section.html)（田中庸一）｜薬理ゲノミクス、重症薬疹に関連するHLA型の解析
+- [医薬安全科学部 第四室](https://www.nihs.go.jp/mss/organization/fourth_section.html)（加納和彦）｜副作用報告データの解析基盤、医薬品の安全性評価手法の開発
+
 ### 国立遺伝学研究所
 
 - [ゲノム進化研究室](https://www.nig.ac.jp/researchers/laboratories/Kurokawa/)（黒川顕）｜微生物ゲノム、メタゲノム、MicrobeDB.jp
@@ -214,6 +227,12 @@
 ### 静岡大学
 
 - [情報学部 狩野研究室](https://kanolab.net/index.ja.html)（狩野芳伸）｜医療AI、電子カルテ・病理所見の自然言語処理、診療対話の解析
+
+### 実中研
+
+- [行動動態学研究室](https://ciem.or.jp/activities/marmoset/ethological_dynamics.html)（圦本晃海）｜AIによるマーモセットの個体識別・行動解析（FulMAI）、睡眠解析
+- [バイオイメージングセンター 画像解析研究室](https://ciem.or.jp/activities/imaging/imaging.html)（小牧裕司）｜脳形態解析、機能的MRI、マウス・マーモセットの脳画像テンプレートの構築
+- [バイオイメージングセンター 代謝システム研究室](https://ciem.or.jp/activities/imaging/metabolicsystems.html)（入江奈緒子）｜初期発生・生殖細胞分化における代謝とエピジェネティクスの網羅的解析
 
 ### 島根大学
 
@@ -380,6 +399,10 @@
 - [情報学研究科 森研究室](https://tamatebako.i.nagoya-u.ac.jp/4247/)（森健策）｜医療AI、多次元医用画像処理、内視鏡手術支援
 - [医学系研究科 統合画像情報解析寄附講座](https://www.med.nagoya-u.ac.jp/medical_J/laboratory/endowed-chair/integrated-image/)（長縄慎二・南本亮吾・太田康宣）｜医療AI、機能画像・形態画像の統合解析
 
+### ナノ医療イノベーションセンター（iCONM）
+
+- [川崎市産業振興財団 一木ラボ](https://iconm.kawasaki-net.ne.jp/ichiki-lab/research/)（一木隆範）｜生体高分子の機能データの定量解析、進化分子工学、細胞外小胞の特性解析
+
 ### 奈良先端科学技術大学院大学
 
 - [生体分子情報学研究室（産業技術総合研究所との連携）](https://isw3.naist.jp/Research/cl-mbi-ja.html)（富井健太郎・川田健太郎）｜タンパク質、分子間相互作用
@@ -540,5 +563,6 @@
 
 ## 関連リンク
 
+- [キングスカイフロント（川崎市殿町）の立地機関一覧](https://www.king-skyfront.jp/institution/)には、iCONM、実中研、国立医薬品食品衛生研究所、神奈川県立保健福祉大学大学院などが掲載されています。
 - [日本バイオインフォマティクス学会の研究室検索](https://www.jsbi.org/about/search/)を掲載候補の調査に利用しました。所属変更や重複登録を考慮し、各機関の公式情報に基づいて整理しました。
 - 本リストの構成は、[akirakanaoka](https://github.com/akirakanaoka) 氏の[情報セキュリティ関連の大学研究室Webサイトをまとめてみた](https://github.com/akirakanaoka/seclablist)を参考にしました。
