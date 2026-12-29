@@ -2,7 +2,7 @@
 
 国内の大学・高等専門学校・研究機関で、バイオインフォマティクス（生命情報科学・生物情報科学）、計算生物学、医療AIに取り組む研究室のリンク集です。各項目には研究者名と主な研究テーマを記載しています。進学先や共同研究先を探す際にご活用ください。
 
-掲載機関 116機関 ／ 研究室・研究グループ 330件 ／ 最終更新 2026-12-29
+掲載機関 124機関 ／ 研究室・研究グループ 346件 ／ 最終更新 2026-12-29
 
 [日本地図から研究室を探す](https://tonets.github.io/bioinfolabs/) — キャンパスや研究拠点ごとに、研究者名や研究テーマで絞り込めます。
 
@@ -15,6 +15,11 @@
 [掲載基準](#掲載基準) ｜ [追加と訂正](#追加と訂正) ｜ [関連リンク](#関連リンク)
 
 ## あ行
+
+### 愛知県がんセンター
+
+- [研究所 システム解析学分野](https://cancer-c.pref.aichi.jp/research-institute/cancer-systems-biology/)（山口類）｜がんのマルチオミクス解析、深層学習、個別化医療
+- [研究所 異分野融合研究開発分野](https://cancer-c.pref.aichi.jp/research-institute/interdisciplinary-integration/)（山西芳裕）｜AI創薬、バイオインフォマティクス、ケモインフォマティクス
 
 ### 青山学院大学
 
@@ -131,6 +136,10 @@
 
 - [融合研究域 融合科学系 バイオインフォマティクス研究室](https://ridb.kanazawa-u.ac.jp/public/detail.php?andor=AND&id=2076&keyword=%E4%BD%90%E8%97%A4%E3%80%80%E8%B3%A2%E4%BA%8C&page=1&search=1&tgt1=1&tgt2=&tgt3=&tgt4=)（佐藤賢二）｜DNA配列解析、機械学習
 
+### 神奈川県立がんセンター
+
+- [臨床研究所 形態情報解析室](https://kcch.kanagawa-pho.jp/kccri/core-center/morphological.html)（佐藤慎哉）｜デジタル病理画像解析、再発・予後予測、治療効果予測
+
 ### 神奈川県立保健福祉大学
 
 - [ヘルスイノベーション研究科 一原研究室](https://www.kuhs.ac.jp/department/professors/detail.html?id=207)（一原直昭）｜医療データへの機械学習の応用、欠損値処理、因果推論
@@ -143,6 +152,10 @@
 ### 関西学院大学
 
 - [生命環境学部 ゲノム情報科学研究室（藤研究室）](https://www.kwansei.ac.jp/s_bes/teacher/h_toh.html)（藤博幸）｜分子進化、配列・立体構造解析、タンパク質機能予測
+
+### 公益財団法人がん研究会
+
+- [がんプレシジョン医療研究センター がんゲノミクス研究部](https://www.jfcr.or.jp/genome/department/genomics/index.html)（森誠一）｜がんゲノム・エピゲノム解析、臨床病理情報を統合したデータベース構築
 
 ### 大学共同利用機関法人自然科学研究機構 基礎生物学研究所
 
@@ -272,9 +285,17 @@
 - [がん対策研究所 生物統計研究部](https://www.ncc.go.jp/jp/icc/biostat/index.html)（口羽文）｜バイオマーカー評価、複数のデータソースを統合する統計手法の開発
 - [東病院 データサイエンス部](https://www.ncc.go.jp/jp/ncce/division/drug_diagnostic_development/data_science/index.html)（三角俊裕）｜がん臨床試験データの共有基盤、リアルワールドデータ解析、生物統計
 
+### 国立健康危機管理研究機構（JIHS）
+
+- [国立国際医療研究所 生命情報科学研究部](https://www.ri.jihs.go.jp/department/lab/13/abstract.html)（竹内史比古）｜多層オミックス解析、心血管代謝性疾患の病態予測、統計モデル開発
+
 ### 国立研究開発法人国立循環器病研究センター
 
 - [病態ゲノム医学部](https://www.ncvc.go.jp/res/divisions/epidemiology/staff/)（髙橋篤）｜循環器疾患、ゲノム・オミクス解析
+
+### 大学共同利用機関法人情報・システム研究機構 国立情報学研究所
+
+- [医療ビッグデータ研究センター](https://research.nii.ac.jp/rc4mb/)（森健策・原田達也・佐藤真一）｜医療AI、医用画像解析、医療ビッグデータのクラウド基盤
 
 ### 国立研究開発法人国立成育医療研究センター
 
@@ -316,6 +337,10 @@
 - [医学部 病理学講座 人体病理学部門](https://www.shiga-med.ac.jp/~hqpatho1/research.html)（仲山貴永・景山裕介）｜医療AI、デジタル病理画像解析、消化管疾患の分子解析
 - [医学部 生理学講座 統合臓器生理学部門](https://ben.shiga-med.ac.jp/~hqphysi1/index.html)（等誠司）｜神経発生・精神神経疾患のゲノム・エピゲノム解析
 
+### 静岡県立静岡がんセンター
+
+- [研究所 ゲノム解析研究部](https://www.scchr.jp/researchinstitute/dept_intro/%E3%82%B2%E3%83%8E%E3%83%A0%E8%A7%A3%E6%9E%90%E7%A0%94%E7%A9%B6%E9%83%A8.html)（畠山慶一）｜がん種横断ゲノム解析、マルチオミクスと臨床情報の統合、変異シグネチャー解析
+
 ### 静岡大学
 
 - [情報学部 狩野研究室](https://kanolab.net/index.ja.html)（狩野芳伸）｜医療AI、電子カルテ・病理所見の自然言語処理、診療対話の解析
@@ -345,6 +370,10 @@
 ### 信州大学
 
 - [農学部 機能分子設計学研究室](https://www.shinshu-u.ac.jp/faculty/agriculture/staff/l-function/post-7.php)（梅澤公二）｜タンパク質の構造探索、分子間相互作用、分子シミュレーション
+
+### 大学共同利用機関法人自然科学研究機構 生理学研究所
+
+- [神経ダイナミクス研究部門（北城研究室）](https://www.nips.ac.jp/nd/)（北城圭一）｜脳波データ解析、神経ダイナミクスの数理モデル、データ同化
 
 ### 摂南大学
 
@@ -380,6 +409,11 @@
 
 - [医学部 情報生物医学研究室](https://bmi.med.u-tokai.ac.jp/)（今西規・中川草・松前ひろみ）｜ヒトゲノム解析、遺伝子型と表現型の関連データベース
 - [医学部 後藤信一研究室](https://www.gotolab.cbri.jp/)（後藤信一・中山正光）｜医療AI、心電図・心エコー解析、循環器疾患のリスク予測
+
+### 大学共同利用機関法人情報・システム研究機構 統計数理研究所
+
+- [学際統計数理研究系 生物・医学・環境科学研究グループ](https://www.ism.ac.jp/ism_info_j/theme_j.html)（足立淳・松井茂之・野間久史）｜分子系統樹推定、ゲノム構造の比較解析、分子データによる疾患予測、精密医療の統計手法
+- [マテリアルズインフォマティクス研究推進センター](https://mi.ism.ac.jp/member/)（吉田亮）｜バイオインフォマティクス、機械学習、マテリアルズインフォマティクス
 
 ### 東京医科大学
 
@@ -686,6 +720,12 @@
 - [生命医科学研究センター 医療データ深層学習特別チーム](https://www.riken.jp/research/labs/ims/pmsp/med-data-dl-sp/index.html)（清田純）｜医療時系列データ、深層生成モデル、健康状態の予測
 - [数理創造研究センター 医科学深層学習チーム](https://www.riken.jp/research/labs/ithems/ams/ms-dl/index.html)（清田純）｜医科学における深層学習の理論、時系列予測、強化学習
 - [革新知能統合研究センター 遺伝統計学チーム](https://www.riken.jp/research/labs/aip/domain/stat_genet/index.html)（田宮元）｜ゲノムリスク予測、機械学習
+- [革新知能統合研究センター AI医用工学チーム](https://www.riken.jp/research/labs/aip/domain/ai_med_eng/index.html)（浜本隆二）｜医療AI、オミックス解析、がんの診断支援・創薬
+- [革新知能統合研究センター 分子情報科学チーム](https://www.riken.jp/research/labs/aip/domain/mol_inf/index.html)（津田宏治）｜AIによるタンパク質・分子設計、ベイズ最適化、実験計画法
+- [革新知能統合研究センター 生命空間医科学チーム](https://www.riken.jp/research/labs/aip/domain/bio_spat/index.html)（山本陽一朗）｜医療データの空間的統合解析、数理モデル、医療AI
+- [脳神経科学研究センター 学習理論・社会脳研究チーム](https://www.riken.jp/research/labs/cbs/integr_theor_neurosci/index.html)（中原裕之）｜意思決定・学習の計算モデル、社会知性、計算神経科学
+- [脳神経科学研究センター 数理脳科学研究チーム](https://www.riken.jp/research/labs/cbs/neur_comput_adapt/index.html)（豊泉太郎）｜神経回路の適応と学習、数理モデル、情報理論
+- [脳神経科学研究センター 脳型知能理論研究ユニット](https://www.riken.jp/research/labs/cbs/brain_intell_theor/index.html)（磯村拓哉）｜脳の生成モデル、神経回路の推論、シナプス可塑性
 - [環境資源科学研究センター メタボローム情報研究チーム](https://www.riken.jp/research/labs/csrs/metabolom_inf/)（有田正規）｜メタボローム、代謝ネットワーク
 
 ### 立命館大学
