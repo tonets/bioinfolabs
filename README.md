@@ -2,7 +2,7 @@
 
 国内の大学・高等専門学校・研究機関で、バイオインフォマティクス（生命情報科学・生物情報科学）、計算生物学、医療AIに取り組む研究室のリンク集です。進学先や共同研究先を探す際にご活用ください。
 
-掲載機関 133機関 ／ 研究室・研究グループ 412件 ／ 最終更新 2026-12-29
+掲載機関 133機関 ／ 研究室・研究グループ 417件 ／ 最終更新 2026-12-29
 
 [日本地図から研究室を探す](https://tonets.github.io/bioinfolabs/)
 
@@ -82,12 +82,17 @@
 - [微生物病研究所 ゲノム進化医科学グループ](https://www.biken.osaka-u.ac.jp/laboratories/detail/70)（中谷洋一郎）｜ゲノム進化、医学ゲノミクス
 - [微生物病研究所 ウイルス情報科学グループ](https://www.biken.osaka-u.ac.jp/laboratories/detail/74)（伊東潤平）｜ウイルス情報科学
 - [微生物病研究所 RNA情報学グループ](https://www.biken.osaka-u.ac.jp/laboratories/detail/71)（山﨑将太朗）｜RNA情報学
-- [微生物病研究所 ゲノム情報解析分野（Standley研究室）](https://www.biken.osaka-u.ac.jp/laboratories/detail/18)（Daron M. Standley・Songling Li）｜多重配列アラインメント、免疫受容体の構造モデリング
+- [微生物病研究所 ゲノム情報解析分野（Standley研究室）](https://www.biken.osaka-u.ac.jp/laboratories/detail/18)・[免疫学フロンティア研究センター（IFReC） 免疫システム学](https://www.ifrec.osaka-u.ac.jp/jpn/laboratory/daron_standley/)（Daron M. Standley・Songling Li）｜多重配列アラインメント、免疫レパトア解析、免疫受容体の構造モデリング
 - [微生物病研究所 感染症メタゲノム研究分野（中村研究室）](https://www.biken.osaka-u.ac.jp/laboratories/detail/19)（中村昇太）｜感染症ゲノム解析、メタゲノム解析
 - [微生物病研究所 システム生命医科学分野（神元研究室）](https://www.biken.osaka-u.ac.jp/laboratories/detail/72)（神元健児）｜シングルセルオミクス、遺伝子制御ネットワーク、細胞状態の予測
 - [微生物病研究所 バイオインフォマティクスセンター ゲノム解析室](https://www.biken.osaka-u.ac.jp/laboratories/detail/50)（山﨑晶・元岡大祐・後藤直久）｜次世代シーケンス、ゲノム解析支援
 - [ヒューマン・メタバース疾患研究拠点（PRIMe） 谷内江研究室](https://yachie-lab.org/?lang=JA)（谷内江望・森秀人）｜DNAイベント記録、シングルセル解析、合成生物学
-- [情報科学研究科 バイオ情報計測学講座](https://www.ist.osaka-u.ac.jp/japanese/researcher/detail.php?id=167)（松田史生）｜メタボロミクス、代謝フラックス解析
+- [免疫学フロンティア研究センター（IFReC） ヒト免疫学（単一細胞ゲノミクス）奥崎研究室](https://scg.ifrec.osaka-u.ac.jp/index.html)（奥崎大介）｜シングルセル解析、ヒト免疫応答の解析、環状RNAの同定
+- [情報科学研究科 バイオ情報工学専攻 ゲノム情報工学講座（瀬尾研究室）](https://www-gie.ist.osaka-u.ac.jp/index.html)・[関連：痛みのデジタルヘルスサイエンス共同研究講座](https://www-pdhs.ist.osaka-u.ac.jp/)（瀬尾茂人・松本悠希・繁田浩功・松田秀雄［招へい教授］）｜シングルセル・空間トランスクリプトーム解析、細胞動画像解析、生体信号処理、医療データマイニング
+- [情報科学研究科 バイオ情報工学専攻 代謝情報工学講座（清水研究室）](https://metabolic-engineering.jp/)（清水浩・戸谷吉博）｜代謝フラックス解析、代謝ネットワークのモデル化、代謝経路設計
+- [情報科学研究科 バイオ情報工学専攻 バイオ情報計測学講座（松田史生研究室）](https://www.ist.osaka-u.ac.jp/japanese/researcher/detail.php?id=167)（松田史生）｜メタボロミクス、代謝フラックス解析
+- [工学研究科 生物工学専攻 生物プロセスシステム工学領域](https://www.eng.osaka-u.ac.jp/department/348/)（紀ノ岡正博・金美海）｜幹細胞の培養プロセスのモデル化・最適化、細胞製造の品質評価
+- [生命機能研究科 ナノ生体科学講座 1分子生物学研究室（上田研究室）](https://www.fbs.osaka-u.ac.jp/ja/research_group/detail/2)（上田昌宏）｜1分子イメージングの自動解析、細胞内シグナル伝達の数理モデル
 - [医学系研究科 人工知能画像診断学共同研究講座](https://www.ai-radiol.med.osaka-u.ac.jp/)（堀雅敏・鈴木裕紀）｜医療AI、画像診断支援、医用画像データベース
 - [医学系研究科 精神医学教室 生物学的精神医学研究室](https://www.med.osaka-u.ac.jp/pub/psy/laboratories/lab05/)（橋本亮太・山森英長・藤本美智子）｜統合失調症などの中間表現型とゲノムの解析、認知ゲノム研究データベース
 
