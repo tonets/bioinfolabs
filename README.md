@@ -136,10 +136,6 @@
 - [植物ゲノム生物学研究室](https://www.kazusa.or.jp/laboratories/advanced-department/plant-genome-lab/)（白澤健太）｜植物比較ゲノム、ゲノム解読、植物ゲノムデータベース開発
 - [生体分子解析グループ](https://www.kazusa.or.jp/laboratories/genome-dept/biomolecule-group/)（池田和貴）｜メタボロミクス、リピドミクス、質量分析データ解析プログラム開発
 
-### 金沢大学
-
-- [融合研究域 融合科学系 バイオインフォマティクス研究室](https://ridb.kanazawa-u.ac.jp/public/detail.php?andor=AND&id=2076&keyword=%E4%BD%90%E8%97%A4%E3%80%80%E8%B3%A2%E4%BA%8C&page=1&search=1&tgt1=1&tgt2=&tgt3=&tgt4=)（佐藤賢二）｜DNA配列解析、機械学習
-
 ### 神奈川県立がんセンター
 
 - [臨床研究所 形態情報解析室](https://kcch.kanagawa-pho.jp/kccri/core-center/morphological.html)（佐藤慎哉）｜デジタル病理画像解析、再発・予後予測、治療効果予測
@@ -149,6 +145,14 @@
 - [ヘルスイノベーション研究科 一原研究室](https://www.kuhs.ac.jp/department/professors/detail.html?id=207)（一原直昭）｜医療データへの機械学習の応用、欠損値処理、因果推論
 - [ヘルスイノベーション研究科 徳野研究室](https://www.kuhs.ac.jp/shi/laboratory/details_01792.html)（徳野慎一）｜音声バイオマーカー、乳幼児の泣き声と睡眠データの解析
 
+### 金沢大学
+
+- [融合研究域 融合科学系 バイオインフォマティクス研究室](https://ridb.kanazawa-u.ac.jp/public/detail.php?andor=AND&id=2076&keyword=%E4%BD%90%E8%97%A4%E3%80%80%E8%B3%A2%E4%BA%8C&page=1&search=1&tgt1=1&tgt2=&tgt3=&tgt4=)（佐藤賢二）｜DNA配列解析、機械学習
+
+### 公益財団法人がん研究会
+
+- [がんプレシジョン医療研究センター がんゲノミクス研究部](https://www.jfcr.or.jp/genome/department/genomics/index.html)（森誠一）｜がんゲノム・エピゲノム解析、臨床病理情報を統合したデータベース構築
+
 ### 関西大学
 
 - [総合情報学部 竹中研究室](https://www.kansai-u.ac.jp/ordist/staff/data/id050910.html?tab=2)（竹中要一）｜メタゲノム解析、機械学習、創薬データ解析
@@ -156,10 +160,6 @@
 ### 関西学院大学
 
 - [生命環境学部 ゲノム情報科学研究室（藤研究室）](https://www.kwansei.ac.jp/s_bes/teacher/h_toh.html)（藤博幸）｜分子進化、配列・立体構造解析、タンパク質機能予測
-
-### 公益財団法人がん研究会
-
-- [がんプレシジョン医療研究センター がんゲノミクス研究部](https://www.jfcr.or.jp/genome/department/genomics/index.html)（森誠一）｜がんゲノム・エピゲノム解析、臨床病理情報を統合したデータベース構築
 
 ### 大学共同利用機関法人自然科学研究機構 基礎生物学研究所
 
@@ -248,14 +248,6 @@
 
 - [農学研究科 生物化学研究室 林グループ](https://www.lab.kobe-u.ac.jp/ans-biologicalchemistry/research_13.html)（林大輝）｜脂質関連タンパク質の機能解析、分子動力学シミュレーション
 
-### 国立医薬品食品衛生研究所
-
-- [安全性予測評価部](https://www.nihs.go.jp/dra/research.html)（増村健一）｜インシリコ毒性予測、定量的構造活性相関（QSAR）、毒性データベースの構築
-- [医薬安全科学部 第一室](https://www.nihs.go.jp/mss/organization/first_section.html)（荒川憲昭）｜リアルワールドデータ解析、薬剤疫学、副作用の検出手法の開発
-- [医薬安全科学部 第二室](https://www.nihs.go.jp/mss/organization/second_section.html)（齊藤公亮）｜メタボローム解析、副作用バイオマーカー探索
-- [医薬安全科学部 第三室](https://www.nihs.go.jp/mss/organization/third_section.html)（田中庸一）｜薬理ゲノミクス、重症薬疹に関連するHLA型の解析
-- [医薬安全科学部 第四室](https://www.nihs.go.jp/mss/organization/fourth_section.html)（加納和彦）｜副作用報告データの解析基盤、医薬品の安全性評価手法の開発
-
 ### 大学共同利用機関法人情報・システム研究機構 国立遺伝学研究所
 
 - [情報研究系 ゲノム進化研究室](https://www.nig.ac.jp/researchers/laboratories/Kurokawa/)（黒川顕）｜微生物ゲノム、メタゲノム、MicrobeDB.jp
@@ -271,6 +263,14 @@
 - [新分野創造研究系 植物進化研究室](https://www.nig.ac.jp/researchers/laboratories/fukushima/)（福島健児）｜食虫植物の形質進化、比較ゲノム解析
 - [新分野創造研究系 理論生態進化研究室](https://www.nig.ac.jp/researchers/laboratories/yamamichi/)（山道真人）｜生態進化動態、数理モデル、メタ解析
 - [バイオデータ研究拠点 ライフサイエンス統合データベース部門（DBCLS）](https://dbcls.rois.ac.jp/)（五斗進）｜データベース統合、セマンティックウェブ、オープンサイエンス
+
+### 国立医薬品食品衛生研究所
+
+- [安全性予測評価部](https://www.nihs.go.jp/dra/research.html)（増村健一）｜インシリコ毒性予測、定量的構造活性相関（QSAR）、毒性データベースの構築
+- [医薬安全科学部 第一室](https://www.nihs.go.jp/mss/organization/first_section.html)（荒川憲昭）｜リアルワールドデータ解析、薬剤疫学、副作用の検出手法の開発
+- [医薬安全科学部 第二室](https://www.nihs.go.jp/mss/organization/second_section.html)（齊藤公亮）｜メタボローム解析、副作用バイオマーカー探索
+- [医薬安全科学部 第三室](https://www.nihs.go.jp/mss/organization/third_section.html)（田中庸一）｜薬理ゲノミクス、重症薬疹に関連するHLA型の解析
+- [医薬安全科学部 第四室](https://www.nihs.go.jp/mss/organization/fourth_section.html)（加納和彦）｜副作用報告データの解析基盤、医薬品の安全性評価手法の開発
 
 ### 国立研究開発法人国立環境研究所
 
@@ -430,11 +430,6 @@
 - [医学部 情報生物医学研究室](https://bmi.med.u-tokai.ac.jp/)（今西規・中川草・松前ひろみ）｜ヒトゲノム解析、遺伝子型と表現型の関連データベース
 - [医学部 後藤信一研究室](https://www.gotolab.cbri.jp/)（後藤信一・中山正光）｜医療AI、心電図・心エコー解析、循環器疾患のリスク予測
 
-### 大学共同利用機関法人情報・システム研究機構 統計数理研究所
-
-- [学際統計数理研究系 生物・医学・環境科学研究グループ](https://www.ism.ac.jp/ism_info_j/theme_j.html)（足立淳・松井茂之・野間久史）｜分子系統樹推定、ゲノム構造の比較解析、分子データによる疾患予測、精密医療の統計手法
-- [マテリアルズインフォマティクス研究推進センター](https://mi.ism.ac.jp/member/)（吉田亮）｜バイオインフォマティクス、機械学習、マテリアルズインフォマティクス
-
 ### 東京医科大学
 
 - [医学部 分子病理学分野](https://www.tokyo-med.ac.jp/med/course/12.html)（黒田雅彦）｜医療AI、病理画像による診断支援、がんの再発予測
@@ -510,6 +505,11 @@
 - [薬学部 宮崎研究室](https://www.tus.ac.jp/ridai/doc/ji/RIJIA01Detail.php?diu=43b5&hp=1&kin=lab)（宮崎智）｜創薬情報科学、遺伝子構造、分子進化
 - [理学部第一部 化学科 森研究室](https://www.rs.tus.ac.jp/t.mori/research.htm)（森貴治）｜生体分子の構造動態、分子動力学シミュレーション
 
+### 大学共同利用機関法人情報・システム研究機構 統計数理研究所
+
+- [学際統計数理研究系 生物・医学・環境科学研究グループ](https://www.ism.ac.jp/ism_info_j/theme_j.html)（足立淳・松井茂之・野間久史）｜分子系統樹推定、ゲノム構造の比較解析、分子データによる疾患予測、精密医療の統計手法
+- [マテリアルズインフォマティクス研究推進センター](https://mi.ism.ac.jp/member/)（吉田亮）｜バイオインフォマティクス、機械学習、マテリアルズインフォマティクス
+
 ### 東邦大学
 
 - [理学部 システムバイオインフォマティクス研究室](https://www.toho-u.ac.jp/sci/lab/Sci-Inf-lab-13.html)（ホセ・ナチェル）｜生体ネットワーク解析、タンパク質間相互作用
@@ -540,13 +540,13 @@
 
 - [農学部附属菌類きのこ遺伝資源研究センター](https://muses.muses.tottori-u.ac.jp/about/staff/teacher-leas.php?id=1)（會見忠則）｜きのこのゲノム解析、子実体形成に関わる遺伝子探索
 
-### 豊橋技術科学大学
-
-- [情報・知能工学系 計算化学研究室](https://cs.tut.ac.jp/lab/%E8%A8%88%E7%AE%97%E5%8C%96%E5%AD%A6%E7%A0%94%E7%A9%B6%E5%AE%A4/)（後藤仁志）｜分子設計、分子シミュレーション・可視化ソフトウェア開発
-
 ### 富山大学
 
 - [附属病院 データ科学・AI研究推進センター](https://www.hosp.u-toyama.ac.jp/medical/datascience/)（山本善裕・高岡裕・染谷芳明）｜医療AI、医用画像解析、数理医学、計算創薬
+
+### 豊橋技術科学大学
+
+- [情報・知能工学系 計算化学研究室](https://cs.tut.ac.jp/lab/%E8%A8%88%E7%AE%97%E5%8C%96%E5%AD%A6%E7%A0%94%E7%A9%B6%E5%AE%A4/)（後藤仁志）｜分子設計、分子シミュレーション・可視化ソフトウェア開発
 
 ## な行
 
