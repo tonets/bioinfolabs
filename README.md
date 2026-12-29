@@ -2,7 +2,7 @@
 
 国内の大学・高等専門学校・研究機関で、バイオインフォマティクス（生命情報科学・生物情報科学）、計算生物学、医療AIに取り組む研究室のリンク集です。各項目には研究者名と主な研究テーマを記載しています。進学先や共同研究先を探す際にご活用ください。
 
-掲載機関 114機関 ／ 研究室・研究グループ 299件 ／ 最終更新 2026-12-29
+掲載機関 114機関 ／ 研究室・研究グループ 316件 ／ 最終更新 2026-12-29
 
 [日本地図から研究室を探す](https://tonets.github.io/bioinfolabs/) — キャンパスや研究拠点ごとに、研究者名や研究テーマで絞り込めます。
 
@@ -639,17 +639,34 @@
 - [生命機能科学研究センター AI生物学研究チーム](https://www.bdr.riken.jp/ja/research/labs/ozaki-h/index.html)（尾崎遼）｜AI生物学、実験自動化、シングルセル解析（[筑波大学連携大学院](https://www.cgss.edu.tsukuba.ac.jp/introduction/member/)）
 - [生命機能科学研究センター 発生動態研究チーム](https://www.riken.jp/research/labs/bdr/dev_dyn/)（大浪修一）｜発生の定量解析、数理モデル、シミュレーション
 - [生命機能科学研究センター フィジカルバイオロジー研究チーム](https://www.riken.jp/research/labs/bdr/phys_biol/index.html)（柴田達夫）｜細胞動態、数理モデル、生物物理
+- [生命機能科学研究センター バイオコンピューティング研究チーム](https://www.riken.jp/research/labs/bdr/biochem_sim/index.html)（高橋恒一）｜細胞シミュレーション、E-Cell、機械学習
+- [生命機能科学研究センター 計算分子設計研究チーム](https://www.bdr.riken.jp/ja/research/labs/taiji-m/index.html)（泰地真弘人）｜分子動力学シミュレーション、タンパク質の構造と機能の予測
+- [生命機能科学研究センター 創薬先端計算科学基盤ユニット](https://www.bdr.riken.jp/ja/research/labs/dmp-taiji-m/index.html)（泰地真弘人）｜インシリコ創薬、タンパク質と低分子の結合親和性予測
+- [生命機能科学研究センター 制御分子設計研究チーム](https://www.bdr.riken.jp/ja/research/labs/honma-t/index.html)（本間光貴）｜創薬AI、分子シミュレーション、FMOデータベース
+- [生命機能科学研究センター マルチモーダルAI基盤技術研究チーム](https://www.riken.jp/research/labs/bdr/multimodal-ai-framework/index.html)（小島諒介）｜生命科学データの統合、マルチモーダルAI
+- [生命機能科学研究センター 細胞システム動態予測研究チーム](https://www.bdr.riken.jp/ja/research/labs/shiroguchi-k/index.html)（城口克之）｜シングルセル解析、バイオイメージング、機械学習
+- [生命機能科学研究センター 発生幾何研究チーム](https://www.bdr.riken.jp/ja/research/labs/morishita-y/index.html)（森下喜弘）｜形態形成の数理モデル、組織変形の定量解析
+- [計算科学研究センター 粒子系生物物理研究チーム](https://www.riken.jp/research/labs/r-ccs/comput_biophys/index.html)（杉田有治）｜分子動力学、膜タンパク質、粗視化モデル
+- [計算科学研究センター 計算構造生物学研究チーム](https://www.r-ccs.riken.jp/research/labs/csbrt/index.html)（Florence Tama）｜生体分子複合体の構造モデリング、構造動態解析
+- [計算科学研究センター バイオメディカル計算知能ユニット](https://www.r-ccs.riken.jp/research/ddpd/bciu/index.html)（奥野恭史）｜生体分子の構造・機能予測、疾患ネットワーク解析、創薬標的の推定
+- [計算科学研究センター AI創薬連携基盤ユニット](https://www.r-ccs.riken.jp/research/ddpd/aiddcu/index.html)（奥野恭史）｜創薬AI、分子シミュレーション、HPC・AI統合基盤
+- [計算科学研究センター 創薬化学AIアプリケーションユニット](https://www.r-ccs.riken.jp/research/ddpd/mcaaiu/index.html)（池田和由）｜インシリコスクリーニング、AIによるリード最適化
+- [計算科学研究センター 分子デザイン計算知能ユニット](https://www.r-ccs.riken.jp/research/ddpd/mdciu/index.html)（池口満徳）｜分子シミュレーション、機械学習、創薬分子設計
 - [科学研究基盤モデル開発プログラム オミクス計算モデル開発チーム（Omics AI Research Team）](https://bit.riken.jp/member/)（二階堂愛）｜シングルセル解析、オミクス、AI
-- [粒子系生物物理研究チーム](https://www.riken.jp/research/labs/r-ccs/comput_biophys/index.html)（杉田有治）｜分子動力学、膜タンパク質、粗視化モデル
 - [生命医科学研究センター システム遺伝学チーム](https://www.riken.jp/research/labs/ims/sys_genet/index.html)（岡田随象）｜ヒトゲノム、免疫、統計遺伝学
 - [生命医科学研究センター 基盤技術開発研究チーム](https://www.riken.jp/research/labs/ims/genotyping_dev/index.html)（桃沢幸秀）｜ゲノム解析、疾患関連バリアント
 - [生命医科学研究センター 遺伝子構造制御研究チーム](https://www.riken.jp/research/labs/ims/gene-struct/)（村川泰裕）｜シングルセル解析、遺伝子発現制御
 - [生命医科学研究センター がんゲノム研究チーム](https://www.riken.jp/research/labs/ims/genome_seq_anl/index.html)（中川英刀）｜がんゲノム、体細胞変異
 - [生命医科学研究センター トランスクリプトーム研究チーム](https://www.riken.jp/research/labs/ims/transcript_tech/)（Piero Carninci）｜転写開始点、プロモーター、エンハンサー
 - [生命医科学研究センター 共生微生物叢研究チーム](https://www.riken.jp/research/labs/ims/symb_microbiome/index.html)（須田亙）｜腸内細菌叢、メタゲノム
+- [生命医科学研究センター AI駆動実験医学研究チーム](https://www.riken.jp/research/labs/ims/ai-exp-med/)（清田純）｜強化学習、世界モデル、生命医科学実験の自動化
+- [生命医科学研究センター 生命医科学大容量データ技術研究チーム](https://www.riken.jp/research/labs/ims/large_scale_data/index.html)（粕川雄也）｜大規模シーケンスデータ解析、データセットの比較・検索
+- [生命医科学研究センター 開放系情報科学特別チーム](https://www.riken.jp/research/labs/ims/pmsp/open-sys-inf-sci-sp/index.html)（桜田一洋）｜生体機能の変化の数理モデル、老化、予防医療
+- [生命医科学研究センター 医療データ数理推論特別チーム](https://www.riken.jp/research/labs/ims/pmsp/med-data-math-reason-sp/index.html)（川上英良）｜センサーデータ解析、健康状態・疾患の予測
+- [生命医科学研究センター 医療データ深層学習特別チーム](https://www.riken.jp/research/labs/ims/pmsp/med-data-dl-sp/index.html)（清田純）｜医療時系列データ、深層生成モデル、健康状態の予測
+- [数理創造研究センター 医科学深層学習チーム](https://www.riken.jp/research/labs/ithems/ams/ms-dl/index.html)（清田純）｜医科学における深層学習の理論、時系列予測、強化学習
 - [革新知能統合研究センター 遺伝統計学チーム](https://www.riken.jp/research/labs/aip/domain/stat_genet/index.html)（田宮元）｜ゲノムリスク予測、機械学習
 - [環境資源科学研究センター メタボローム情報研究チーム](https://www.riken.jp/research/labs/csrs/metabolom_inf/)（有田正規）｜メタボローム、代謝ネットワーク
-- [バイオコンピューティング研究チーム](https://www.riken.jp/research/labs/bdr/biochem_sim/index.html)（高橋恒一）｜細胞シミュレーション、E-Cell、機械学習
 
 ### 立命館大学
 
@@ -704,7 +721,7 @@
 - [部局名 研究室名](公式ページのURL)（研究者名）｜研究テーマ1、研究テーマ2
 ```
 
-地図の研究室情報はこのREADMEから読み込まれます。新規掲載や移転の際は、キャンパス名と所在地もお知らせください。地図の位置は [index.html](index.html) の `locations` で機関名と先頭の研究者名に対応付けています。位置が未登録の研究室も一覧と検索結果に表示されます。
+地図の研究室情報はこのREADMEから読み込まれます。新規掲載や移転の際は、キャンパス名と所在地もお知らせください。地図の位置は [index.html](index.html) の `locations` で機関名と先頭の研究者名に対応付けています。同じ研究者が複数の拠点を持つ場合は、研究者名の後に `|` と部局名を含む研究室名を付けて区別できます。位置が未登録の研究室も一覧と検索結果に表示されます。
 
 ## 関連リンク
 
