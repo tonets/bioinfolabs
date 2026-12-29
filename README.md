@@ -2,7 +2,7 @@
 
 国内の大学・高等専門学校・研究機関で、バイオインフォマティクス（生命情報科学・生物情報科学）、計算生物学、医療AIに取り組む研究室のリンク集です。各項目には研究者名と主な研究テーマを記載しています。進学先や共同研究先を探す際にご活用ください。
 
-掲載機関 124機関 ／ 研究室・研究グループ 346件 ／ 最終更新 2026-12-29
+掲載機関 129機関 ／ 研究室・研究グループ 360件 ／ 最終更新 2026-12-29
 
 [日本地図から研究室を探す](https://tonets.github.io/bioinfolabs/) — キャンパスや研究拠点ごとに、研究者名や研究テーマで絞り込めます。
 
@@ -41,6 +41,10 @@
 
 - [バイオインフォマティクスプロジェクト](https://www.nibn.go.jp/activities/bioinformatics.html)（夏目やよい）｜疾患ネットワーク、創薬標的の探索
 - [インシリコデザインプロジェクト](https://www.nibn.go.jp/activities/In-silico-design.html)（李秀栄・陳怡安）｜タンパク質の構造解析、計算創薬
+
+### 公益財団法人岩手生物工学研究センター
+
+- [ゲノム育種研究部](https://genome.ibrc.or.jp/)（阿部陽・竹田匠・清水元樹・杉村悠作）｜農林水産物のゲノム解読、MutMap、量的形質遺伝子座（QTL）の探索
 
 ### 岩手大学
 
@@ -116,7 +120,7 @@
 
 ### 国立研究開発法人海洋研究開発機構
 
-- [海洋バイオリソース展開・応用研究プログラム](https://www.jamstec.go.jp/souran/detail.html?lang=ja&systemId=3bd4f48d517820a4)（西村陽介）｜海洋微生物、メタゲノム、分子系統解析
+- [生命地球科学研究部門 海洋バイオリソース展開・応用研究プログラム](https://www.jamstec.go.jp/souran/detail.html?lang=ja&systemId=3bd4f48d517820a4)（西村陽介・平岡聡史）｜海洋微生物、メタゲノム・メタエピゲノム解析、分子系統解析
 
 ### 香川大学
 
@@ -268,6 +272,12 @@
 - [新分野創造研究系 理論生態進化研究室](https://www.nig.ac.jp/researchers/laboratories/yamamichi/)（山道真人）｜生態進化動態、数理モデル、メタ解析
 - [バイオデータ研究拠点 ライフサイエンス統合データベース部門（DBCLS）](https://dbcls.rois.ac.jp/)（五斗進）｜データベース統合、セマンティックウェブ、オープンサイエンス
 
+### 国立研究開発法人国立環境研究所
+
+- [生物多様性領域 環境遺伝情報研究推進室](https://www.nies.go.jp/biology/aboutus/staff.html)（今藤夏子）｜環境DNA解析、DNAバーコード情報の整備、遺伝的多様性の評価
+- [生物多様性領域 生物多様性評価・予測研究室](https://www.nies.go.jp/biology/aboutus/staff.html)（角谷拓・石濱史子・深澤圭太・深谷肇一）｜種分布・個体数の統計モデリング、空間生態学、保全遺伝学
+- [生物多様性領域 生物多様性保全計画研究室](https://www.nies.go.jp/biology/aboutus/staff.html)（吉田勝彦・岡本遼太郎）｜生態系のシミュレーション、機械学習による生態系観測
+
 ### 国立研究開発法人国立がん研究センター
 
 - [研究所 ゲノム研究・支援部門](https://www.ncc.go.jp/jp/ri/department/genome_research_support/member/000/index.html)（上野敏秀）｜がんゲノム解析、バイオインフォマティクス
@@ -370,6 +380,16 @@
 ### 信州大学
 
 - [農学部 機能分子設計学研究室](https://www.shinshu-u.ac.jp/faculty/agriculture/staff/l-function/post-7.php)（梅澤公二）｜タンパク質の構造探索、分子間相互作用、分子シミュレーション
+
+### 国立研究開発法人森林研究・整備機構 森林総合研究所
+
+- [樹木分子遺伝研究領域 針葉樹ゲノム担当チーム](https://www.ffpri.go.jp/research/1forestry/03mol-gene/index.html)（上野真義）｜針葉樹のゲノム・トランスクリプトーム解析、遺伝的多様性
+- [樹木分子遺伝研究領域 樹木遺伝研究室](https://www.ffpri.go.jp/research/1forestry/03mol-gene/index.html)（内山憲太郎・伊津野彩子）｜樹木の集団ゲノミクス、アソシエーション解析、環境適応
+
+### 国立研究開発法人水産研究・教育機構 水産資源研究所
+
+- [水産資源研究センター 生命情報解析部 ゲノム情報解析グループ](https://www.fra.go.jp/shigen/soshiki/center/bioimformatics_and_biosciences_division.html)（秋田鉄也）｜魚介類の集団ゲノム解析、家系推定、水産資源評価
+- [水産資源研究センター 生命情報解析部 分子機能グループ](https://www.fra.go.jp/shigen/soshiki/center/bioimformatics_and_biosciences_division.html)（本郷悠貴）｜珪藻の比較ゲノム解析、微細藻類の進化と環境適応
 
 ### 大学共同利用機関法人自然科学研究機構 生理学研究所
 
@@ -504,6 +524,10 @@
 - [情報科学研究科 木下・西研究室](https://www.sb.ecei.tohoku.ac.jp/lab/research/)（木下賢吾・西羽美）｜ゲノム配列、遺伝子発現、タンパク質機能解析
 - [東北メディカル・メガバンク機構 ゲノム医科学情報学分野](https://www.igm.megabank.tohoku.ac.jp/)（荻島創一）｜ゲノム医療、システム生物学、医療情報
 - [東北メディカル・メガバンク機構 統合ゲノム予測医学分野](https://www.med.tohoku.ac.jp/lab/512/)（清水厚志）｜エピゲノム、DNAメチル化、生物学的年齢の推定
+- [東北メディカル・メガバンク機構 ゲノム遺伝統計学分野](https://www.megabank.tohoku.ac.jp/tommo/member/member05)（田宮元）｜ゲノムワイド関連解析、全ゲノム配列に基づく疾患リスク予測
+- [東北メディカル・メガバンク機構 生体分子解析分野・オミックスデータ室](https://www.megabank.tohoku.ac.jp/tommo/member/syoukai15)（小柴生造・菱沼英史）｜プロテオーム・メタボローム解析、オミックスデータベース構築
+- [東北メディカル・メガバンク機構 バイオバンク情報連携推進分野・情報利活用戦略室](https://www.megabank.tohoku.ac.jp/tommo/member/syoukai39)（元池育子・青木裕一）｜バイオバンク情報の統合・可視化、データ共有基盤
+- [東北メディカル・メガバンク機構 アレイデータ室](https://www.megabank.tohoku.ac.jp/tommo/member/syoukai24)（櫻井美佳）｜ジャポニカアレイを用いた日本人集団のゲノムデータ基盤整備
 - [医学系研究科 人工知能医科学分野](https://www.aims.med.tohoku.ac.jp/greeting/)（山本陽一朗）｜医療AI、空間オミクス・医用画像・臨床情報の統合解析
 - [医学系研究科附属創生応用医学研究センター 医学AI研究戦略コアセンター](https://www.art.med.tohoku.ac.jp/ai_platform/ap_cc_03.html)（田宮元）｜医療AI、ゲノム情報を用いた疾患発症リスク予測
 - [医学系研究科附属創生応用医学研究センター 医用画像コアセンター](https://www.art.med.tohoku.ac.jp/ai_applied/aa_cc_01.html)（植田琢也）｜医療AI、医用画像と臨床情報の統合、乳腺疾患の画像診断
@@ -617,6 +641,11 @@
 
 - [計算科学研究センター・計算分子科学研究部門 岡崎グループ](https://www.ims.ac.jp/research/assoc/okazaki.html)（岡崎圭一・大貫隼）｜生体分子マシン、分子動力学シミュレーション、AIによるタンパク質構造変化予測
 - [計算分子科学研究部門 奥村グループ（生命創成探究センター 生命分子動態シミュレーション研究グループ）](https://www.ims.ac.jp/research/assoc/okumura.html)（奥村久士）｜タンパク質の折りたたみ・凝集、分子動力学シミュレーション
+
+### 公益財団法人放射線影響研究所
+
+- [分子生物科学部（バイオインフォマティクス）](https://www.rerf.or.jp/about/organization/chart/staff/yu-chen/)（劉祐誠）｜シングルセル・マルチオミクス解析、T細胞受容体レパトア解析、免疫老化
+- [分子生物科学部 分子遺伝学研究室](https://www.rerf.or.jp/about/organization/chart/staff/uchimura/)（内村有邦）｜全ゲノム配列を用いた生殖系列の突然変異解析、放射線の遺伝影響
 
 ### 北陸先端科学技術大学院大学
 
