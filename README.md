@@ -2,7 +2,7 @@
 
 国内の大学・高等専門学校・研究機関で、バイオインフォマティクス（生命情報科学・生物情報科学）、計算生物学、医療AIに取り組む研究室のリンク集です。各項目には研究者名と主な研究テーマを記載しています。進学先や共同研究先を探す際にご活用ください。
 
-掲載機関 130機関 ／ 研究室・研究グループ 376件 ／ 最終更新 2026-12-29
+掲載機関 131機関 ／ 研究室・研究グループ 391件 ／ 最終更新 2026-12-29
 
 [日本地図から研究室を探す](https://tonets.github.io/bioinfolabs/) — キャンパスや研究拠点ごとに、研究者名や研究テーマで絞り込めます。
 
@@ -20,6 +20,7 @@
 
 - [研究所 システム解析学分野](https://cancer-c.pref.aichi.jp/research-institute/cancer-systems-biology/)（山口類）｜がんのマルチオミクス解析、深層学習、個別化医療
 - [研究所 異分野融合研究開発分野](https://cancer-c.pref.aichi.jp/research-institute/interdisciplinary-integration/)（山西芳裕）｜AI創薬、バイオインフォマティクス、ケモインフォマティクス
+- [研究所 がん予防研究分野](https://cancer-c.pref.aichi.jp/research-institute/epidemiology-and-prevention/)（松尾恵太郎）｜がんの分子疫学、遺伝要因と生活習慣を組み合わせた発症リスク評価
 
 ### 青山学院大学
 
@@ -41,6 +42,10 @@
 
 - [AI健康・医薬研究センター バイオインフォマティクスプロジェクト](https://www.nibn.go.jp/activities/bioinformatics.html)（夏目やよい）｜疾患ネットワーク、創薬標的の探索
 - [AI健康・医薬研究センター インシリコデザインプロジェクト](https://www.nibn.go.jp/activities/In-silico-design.html)（李秀栄・陳怡安）｜タンパク質の構造解析、計算創薬
+
+### 岩手医科大学
+
+- [医歯薬総合研究所 基盤的研究部門 疾患エピゲノムPJ](https://imu-ishiyakusoken.iwate-med.ac.jp/department-page3.html)（須藤洋一）｜ゲノム疫学、ゲノムワイド関連解析（GWAS）、ポリジェニックスコア（PGS）
 
 ### 公益財団法人岩手生物工学研究センター
 
@@ -81,6 +86,7 @@
 - [ヒューマン・メタバース疾患研究拠点（PRIMe） 谷内江研究室](https://yachie-lab.org/?lang=JA)（谷内江望・森秀人）｜DNAイベント記録、シングルセル解析、合成生物学
 - [情報科学研究科 バイオ情報計測学講座](https://www.ist.osaka-u.ac.jp/japanese/researcher/detail.php?id=167)（松田史生）｜メタボロミクス、代謝フラックス解析
 - [医学系研究科 人工知能画像診断学共同研究講座](https://www.ai-radiol.med.osaka-u.ac.jp/)（堀雅敏・鈴木裕紀）｜医療AI、画像診断支援、医用画像データベース
+- [医学系研究科 精神医学教室 生物学的精神医学研究室](https://www.med.osaka-u.ac.jp/pub/psy/laboratories/lab05/)（橋本亮太・山森英長・藤本美智子）｜統合失調症などの中間表現型とゲノムの解析、認知ゲノム研究データベース
 
 ### 岡山大学
 
@@ -148,6 +154,7 @@
 ### 金沢大学
 
 - [融合研究域 融合科学系 バイオインフォマティクス研究室](https://ridb.kanazawa-u.ac.jp/public/detail.php?andor=AND&id=2076&keyword=%E4%BD%90%E8%97%A4%E3%80%80%E8%B3%A2%E4%BA%8C&page=1&search=1&tgt1=1&tgt2=&tgt3=&tgt4=)（佐藤賢二）｜DNA配列解析、機械学習
+- [医薬保健研究域 医学系 革新ゲノム情報学分野](https://iyakukagaku.w3.kanazawa-u.ac.jp/news/content/course1-18/)（田嶋敦・岩淵禎弘）｜人類遺伝学、ゲノム多様性と疾患・形質の関連、オミクス統合解析
 
 ### 公益財団法人がん研究会
 
@@ -218,6 +225,7 @@
 - [医生物学研究所 バイオメカニクス分野](https://www.infront.kyoto-u.ac.jp/laboratory/labo25/)（安達泰治・牧功一郎）｜形態形成の数理モデリング、骨リモデリングのシミュレーション
 - [医学研究科附属ゲノム医学センター 統計遺伝学分野](https://www.med.kyoto-u.ac.jp/research/field/doctoral_course/r-233)（中込滋樹）｜古代人と現代人の集団ゲノム解析、遺伝的多様性と疾患リスク
 - [医学研究科 腫瘍生物学講座](https://patho-tumor-bio.med.kyoto-u.ac.jp/soft.html)（小川誠司）｜がんゲノム解析、ゲノムコピー数解析ソフトウェアの開発
+- [医学研究科 臨床系医療科学講座 臨床ゲノム解析学分野](https://matsuo-lab.hs.med.kyoto-u.ac.jp/research.html)（松尾英将）｜急性骨髄性白血病を中心とする血液腫瘍のゲノム解析、臨床データとの統合
 
 ### 京都府立大学
 
@@ -322,6 +330,7 @@
 ### 国立研究開発法人国立精神・神経医療研究センター
 
 - [メディカル・ゲノムセンター ゲノム診療開発部](https://mgc.ncnp.go.jp/laboratory.php)（西野一三）｜ゲノム・遺伝子解析、ゲノムデータ管理
+- [精神保健研究所 精神疾患病態研究部](https://byoutai.ncnp.go.jp/doc_d/)（橋本亮太）｜統合失調症の症例対照研究、認知機能などの中間表現型のゲノム解析
 
 ### 国立研究開発法人国立長寿医療研究センター
 
@@ -436,6 +445,7 @@
 
 - [医学部 情報生物医学研究室](https://bmi.med.u-tokai.ac.jp/)（今西規・中川草・松前ひろみ）｜ヒトゲノム解析、遺伝子型と表現型の関連データベース
 - [医学部 後藤信一研究室](https://www.gotolab.cbri.jp/)（後藤信一・中山正光）｜医療AI、心電図・心エコー解析、循環器疾患のリスク予測
+- [医学部 ゲノム医科学研究室（椎名研究室）](https://mls.med.u-tokai.ac.jp/shiina/)（椎名隆）｜人類遺伝学、HLA多型と疾患の関連解析、MHC領域の比較ゲノム解析
 
 ### 東京医科大学
 
@@ -469,6 +479,8 @@
 - [新領域創成科学研究科 メディカル情報生命専攻 瀧川研究室](https://takigawa-lab.tokyo/)（瀧川一学）｜統計的機械学習、分子間相互作用、非平衡ダイナミクス
 - [新領域創成科学研究科 メディカル情報生命専攻 加藤研究室](https://www.cbms.k.u-tokyo.ac.jp/labs/Kazutaka-Katoh%20/)（加藤和貴）｜多重配列アラインメント、分子進化
 - [新領域創成科学研究科 メディカル情報生命専攻 鎌谷研究室（複雑形質ゲノム解析分野）](https://www.cbms.k.u-tokyo.ac.jp/labs/kamatani.yoichiro/)（鎌谷洋一郎）｜複雑形質のゲノムワイド関連解析（GWAS）、ポリジェニックリスクスコア
+- [新領域創成科学研究科附属生命データサイエンスセンター メディカルオミクス解析分野](https://www.cbms.k.u-tokyo.ac.jp/labs/asuzuki/)（鈴木絢子）｜肺がんのロングリードゲノム解析、構造異常の検出、がんの多層オミクス解析
+- [新領域創成科学研究科 メディカル情報生命専攻 松田・谷川研究室（クリニカルシークエンス分野）](https://www.cbms.k.u-tokyo.ac.jp/labs/kmatsuda/)（松田浩一・谷川千津）｜希少がんのゲノム解析、疾患感受性遺伝子の探索、バイオバンク
 - [新領域創成科学研究科 メディカル情報生命専攻 富井研究室](https://www.cbms.k.u-tokyo.ac.jp/labs/k-tomii/)（富井健太郎）｜タンパク質の構造・機能予測、計算生物学
 - [新領域創成科学研究科 メディカル情報生命専攻 齋藤研究室](https://www.cbms.k.u-tokyo.ac.jp/labs/yutaka.saito/)（齋藤裕）｜機械学習、タンパク質設計
 - [新領域創成科学研究科 メディカル情報生命専攻 山下研究室](https://www.cbms.k.u-tokyo.ac.jp/labs/riuyamas/)（山下理宇）｜がんゲノム解析、医療AI
@@ -542,6 +554,7 @@
 - [医学系研究科附属創生応用医学研究センター 医用画像コアセンター](https://www.art.med.tohoku.ac.jp/ai_applied/aa_cc_01.html)（植田琢也）｜医療AI、医用画像と臨床情報の統合、乳腺疾患の画像診断
 - [東北メディカル・メガバンク機構 バイオマーカー探索分野](https://www.med.tohoku.ac.jp/lab/979/)（布施昇男）｜全ゲノム・エクソーム解析、疾患や薬剤感受性に関連する遺伝子の探索
 - [東北メディカル・メガバンク機構 地域口腔健康科学分野](https://www.med.tohoku.ac.jp/lab/558/)（清水律子）｜口腔メタゲノム解析、口腔疾患のゲノムワイド関連解析（GWAS）
+- [医学系研究科 環境遺伝医学総合研究センター 分子疫学分野](https://www.med.tohoku.ac.jp/lab/610/)（栗山進一・小原拓・大類真嗣）｜ゲノム・オミクス情報を用いた遺伝要因と環境要因の相互作用の解析
 
 ### 徳島大学
 
@@ -564,6 +577,7 @@
 ### 長崎大学
 
 - [情報データ科学部 バイオインフォマティクス研究室](https://sites.google.com/view/matsumotolab)（松本拡高）｜ゲノム生物学、シングルセル解析、機械学習
+- [原爆後障害医療研究所 人類遺伝学研究分野](https://www.genken.nagasaki-u.ac.jp/dhge/research/index.html)（吉浦孝一郎）｜遺伝性疾患の原因変異の同定、ゲノム・エピゲノム解析
 
 ### 長浜バイオ大学
 
@@ -584,6 +598,9 @@
 - [情報学研究科 森研究室](https://tamatebako.i.nagoya-u.ac.jp/4247/)（森健策）｜医療AI、多次元医用画像処理、内視鏡手術支援
 - [医学系研究科 統合画像情報解析寄附講座](https://www.med.nagoya-u.ac.jp/medical_J/laboratory/endowed-chair/integrated-image/)（長縄慎二・南本亮吾・太田康宣）｜医療AI、機能画像・形態画像の統合解析
 - [医学系研究科 がんシステム情報学（愛知県がんセンター）](https://www.med.nagoya-u.ac.jp/medical_J/laboratory/basic-med/can-epi-an-pre/cancer-informatics/)（山口類）｜体細胞変異検出、TCR・BCRレパトア解析
+- [医学系研究科 がん分析疫学（愛知県がんセンター）](https://www.med.nagoya-u.ac.jp/medical_J/laboratory/basic-med/can-epi-an-pre/cancer-epidemiology/)（松尾恵太郎）｜がんの分子疫学、マルチオミクスと疫学データの統合解析
+- [医学系研究科 総合保健学専攻 実社会情報健康医療学講座](https://www.pubhealthinfo.com/research.html)（中杤昌弘）｜疾患・体質のゲノムワイド関連解析（GWAS）、医療ビッグデータを用いた発症予測
+- [医学系研究科 精神医学教室 ゲノム研究チーム](https://www.med.nagoya-u.ac.jp/medical_J/laboratory/clinical-med/clinical-neurosciences/psychiatry/)（池田匡志）｜精神疾患のゲノムワイド関連解析（GWAS）、全ゲノム解析、薬理ゲノム学
 
 ### 公益財団法人川崎市産業振興財団 ナノ医療イノベーションセンター（iCONM）
 
@@ -648,6 +665,8 @@
 - [医学部 情報生命科学講座 中野研究室](https://sites.google.com/view/fhu-nakano-lab/)（中野高志）｜計算論的神経科学、強化学習の神経機構の数理モデリング
 - [医学部 情報生命科学講座 国田研究室](https://sites.google.com/view/fhu-cb/)（国田勝行）｜細胞のシステム生物学、細胞の運命決定・移動の数理モデル
 - [研究推進本部 生物統計室 バイオインフォマティクスユニット](https://www.fujita-hu.ac.jp/rpsh/center/center21.html)（嘉田晃子［生物統計室長］）｜多層オミックス解析、バイオマーカー探索、AI・分子モデリングによる創薬支援
+- [精神・神経病態解明センター ゲノム解析部門](https://www.fujita-hu.ac.jp/icbs/department/dept03.html)（岩田仲生・池田匡志・大河内智）｜統合失調症・双極症の遺伝的リスク解析、薬剤反応性の予測
+- [精神・神経病態解明センター 精神神経統計解析・AI部門](https://www.fujita-hu.ac.jp/icbs/department/dept18.html)（寺尾知可史）｜精神疾患の多層データの統計解析、複雑形質の遺伝解析
 
 ### 国立研究開発法人物質・材料研究機構（NIMS）
 
