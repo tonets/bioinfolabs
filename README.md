@@ -2,7 +2,7 @@
 
 国内の大学・高等専門学校・研究機関で、バイオインフォマティクス（生命情報科学・生物情報科学）、計算生物学、医療AIに取り組む研究室のリンク集です。各項目には研究者名と主な研究テーマを記載しています。進学先や共同研究先を探す際にご活用ください。
 
-掲載機関 114機関 ／ 研究室・研究グループ 316件 ／ 最終更新 2026-12-29
+掲載機関 116機関 ／ 研究室・研究グループ 330件 ／ 最終更新 2026-12-29
 
 [日本地図から研究室を探す](https://tonets.github.io/bioinfolabs/) — キャンパスや研究拠点ごとに、研究者名や研究テーマで絞り込めます。
 
@@ -144,6 +144,12 @@
 
 - [生命環境学部 ゲノム情報科学研究室（藤研究室）](https://www.kwansei.ac.jp/s_bes/teacher/h_toh.html)（藤博幸）｜分子進化、配列・立体構造解析、タンパク質機能予測
 
+### 大学共同利用機関法人自然科学研究機構 基礎生物学研究所
+
+- [ゲノム情報研究室](https://www.nibb.ac.jp/sections/laboratory/uchiyama/)・[超階層生物学センター データ統合解析室](https://www.nibb.ac.jp/sections/tsb_center/data_integration/)（内山郁夫）｜微生物比較ゲノムデータベース（MBGD）、オーソログ推定、ゲノム進化
+- [進化ゲノミクス研究室](https://www.nibb.ac.jp/sections/laboratory/shigenobu/)・[超階層生物学センター トランスオミクス解析室](https://www.nibb.ac.jp/sections/tsb_center/trans_omics/)（重信秀治）｜昆虫のゲノム進化、共生ゲノム学、比較ゲノム解析
+- [神経生理学研究室](https://www.nibb.ac.jp/sections/laboratory/watanabe_e/)・[超階層生物学センター AI解析室](https://www.nibb.ac.jp/sections/tsb_center/ai/)（渡辺英治）｜視覚認知、深層学習による錯視の再現、生物画像解析
+
 ### 北里大学
 
 - [未来工学部 生物工学インフォマティクス研究室（齋藤研究室）](https://www.ytksailab.org/)（齋藤裕）｜機械学習、生体分子設計、タンパク質工学
@@ -235,9 +241,18 @@
 
 ### 大学共同利用機関法人情報・システム研究機構 国立遺伝学研究所
 
-- [ゲノム進化研究室](https://www.nig.ac.jp/researchers/laboratories/Kurokawa/)（黒川顕）｜微生物ゲノム、メタゲノム、MicrobeDB.jp
-- [ゲノム多様性研究室](https://www.nig.ac.jp/researchers/laboratories/mori/)（森宙史）｜古代DNA、比較ゲノム、メタゲノム
-- [生命ネットワーク研究室](https://www.nig.ac.jp/researchers/laboratories/Arita/)（有田正規）｜代謝ネットワーク、メタボロミクス
+- [情報研究系 ゲノム進化研究室](https://www.nig.ac.jp/researchers/laboratories/Kurokawa/)（黒川顕）｜微生物ゲノム、メタゲノム、MicrobeDB.jp
+- [情報研究系 ゲノム多様性研究室](https://www.nig.ac.jp/researchers/laboratories/mori/)（森宙史）｜古代DNA、比較ゲノム、メタゲノム
+- [情報研究系 生命ネットワーク研究室](https://www.nig.ac.jp/researchers/laboratories/Arita/)（有田正規）｜代謝ネットワーク、メタボロミクス
+- [情報研究系 ヒト集団ゲノム研究室](https://www.nig.ac.jp/researchers/laboratories/kawai/)（河合洋介）｜ヒト全ゲノム解析、バリアント検出、集団ゲノム学
+- [情報研究系 系統情報研究室](https://www.nig.ac.jp/researchers/laboratories/kawamoto/)（川本祥子）｜バイオリソースデータベース、系統情報の統合
+- [情報研究系 大量遺伝情報研究室（中村研究室）](https://www.nig.ac.jp/researchers/laboratories/nakamura/)（中村保一）｜大規模塩基配列解析、ゲノムデータベース、解析の自動化
+- [ゲノム・進化研究系 進化遺伝研究室](https://www.nig.ac.jp/researchers/laboratories/akashi/)（明石裕）｜ゲノム進化、自然選択、集団遺伝学
+- [ゲノム・進化研究系 遺伝情報分析研究室](https://www.nig.ac.jp/researchers/laboratories/ikeo/)（池尾一穂）｜比較ゲノム、遺伝子発現解析、分子系統解析、メタゲノム
+- [ゲノム・進化研究系 分子生命史研究室](https://www.nig.ac.jp/researchers/laboratories/kuraku/)（工樂樹洋）｜脊椎動物のゲノム進化、分子系統解析
+- [ゲノム・進化研究系 比較ゲノム解析研究室](https://www.nig.ac.jp/researchers/laboratories/toyoda/)（豊田敦）｜ゲノムアセンブリ、比較ゲノム、マイクロバイオーム
+- [新分野創造研究系 植物進化研究室](https://www.nig.ac.jp/researchers/laboratories/fukushima/)（福島健児）｜食虫植物の形質進化、比較ゲノム解析
+- [新分野創造研究系 理論生態進化研究室](https://www.nig.ac.jp/researchers/laboratories/yamamichi/)（山道真人）｜生態進化動態、数理モデル、メタ解析
 - [バイオデータ研究拠点 ライフサイエンス統合データベース部門（DBCLS）](https://dbcls.rois.ac.jp/)（五斗進）｜データベース統合、セマンティックウェブ、オープンサイエンス
 
 ### 国立研究開発法人国立がん研究センター
@@ -563,6 +578,11 @@
 - [医学部 情報生命科学講座 中野研究室](https://sites.google.com/view/fhu-nakano-lab/)（中野高志）｜計算論的神経科学、強化学習の神経機構の数理モデリング
 - [医学部 情報生命科学講座 国田研究室](https://sites.google.com/view/fhu-cb/)（国田勝行）｜細胞のシステム生物学、細胞の運命決定・移動の数理モデル
 - [研究推進本部 生物統計室 バイオインフォマティクスユニット](https://www.fujita-hu.ac.jp/rpsh/center/center21.html)（嘉田晃子［生物統計室長］）｜多層オミックス解析、バイオマーカー探索、AI・分子モデリングによる創薬支援
+
+### 大学共同利用機関法人自然科学研究機構 分子科学研究所
+
+- [計算科学研究センター・計算分子科学研究部門 岡崎グループ](https://www.ims.ac.jp/research/assoc/okazaki.html)（岡崎圭一・大貫隼）｜生体分子マシン、分子動力学シミュレーション、AIによるタンパク質構造変化予測
+- [計算分子科学研究部門 奥村グループ（生命創成探究センター 生命分子動態シミュレーション研究グループ）](https://www.ims.ac.jp/research/assoc/okumura.html)（奥村久士）｜タンパク質の折りたたみ・凝集、分子動力学シミュレーション
 
 ### 北陸先端科学技術大学院大学
 
