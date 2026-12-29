@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国内バイオインフォラボマップ | Bioinfo Labs Japan</title>
+<meta name="description" content="日本全国のバイオインフォマティクス、計算生物学、医療AIの研究室を、キャンパス・研究者名・研究テーマから探せます。">
+<style>
+*{box-sizing:border-box}body{margin:0;color:#122f42;background:#f5f7f8;font:14px/1.6 system-ui,"Yu Gothic",sans-serif}button,input,select{font:inherit;color:inherit}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}button,select{cursor:pointer}button{border:0;background:white}button:hover{background:#e2f5f2}button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #e78235;outline-offset:1px}
+header,.bar,.line,footer,.brand,.actions,.filters{display:flex;align-items:center;gap:12px}header,.line,footer{justify-content:space-between}header{padding:16px 3vw;background:#102f43;color:white}h1,h2,p{margin:0}h1{font-size:clamp(16px,1.6vw,22px);letter-spacing:.03em}header small{display:block;color:#80e3ce;font:600 10px system-ui;letter-spacing:.2em}header a{border:1px solid #ffffff50;padding:6px 12px;border-radius:8px;font-size:13px}main,footer{max-width:1900px;margin:auto;padding:18px 3vw 0}.bar{margin-bottom:16px}.search{position:relative;flex:1}.search svg{position:absolute;left:15px;top:13px}input,select,.bar button{border:1px solid #cddbe0;background:white;border-radius:9px;padding:10px 14px;height:46px}input{width:100%;padding-left:45px;font-size:16px}.bar button{color:#106960;font-weight:600}.layout{display:grid;grid-template-columns:1.33fr 1fr;gap:18px;height:calc(100dvh - 217px);min-height:530px}
+#map,.panel{border:1px solid #d3dfe3;border-radius:15px;position:relative;overflow:hidden;background:white}#map{background:#deedf3;isolation:isolate}
+#surface,#pins,#tiles,canvas{position:absolute;inset:0;width:100%;height:100%}#surface{touch-action:none;cursor:grab}#surface:active{cursor:grabbing}#tiles img{position:absolute;pointer-events:none;opacity:.9}#pins{pointer-events:none}.pin{position:absolute;transform:translate(-50%,-50%);border-radius:50%;width:var(--s);height:var(--s);padding:0;background:#007a74;color:white;font:bold 13px system-ui;font-variant-numeric:tabular-nums;border:2px solid white;box-shadow:0 1px 5px #15455655,0 0 0 4px #057f7719;pointer-events:auto}.pin.large{background:#143f59}.pin:hover,.pin:focus,.pin.active{background:#c95620;z-index:2}.pin.approx{border-style:dashed}.pin span{position:absolute;display:none;bottom:calc(100% + 6px);left:50%;transform:translateX(-50%);background:#102f43;border-radius:7px;white-space:nowrap;padding:7px 10px;color:white;font-size:12px}.pin:hover span,.pin:focus-visible span{display:block}
+.actions{position:absolute;right:12px;top:12px;gap:5px}.actions button,#legend{padding:7px 12px;border-radius:9px;box-shadow:0 2px 8px #28465321;font-weight:600}.actions button{font-size:18px;min-width:40px;height:40px}.actions button:first-child{font-size:13px}#legend{position:absolute;bottom:28px;right:10px;background:#fffffff2;font-size:12px;pointer-events:none}#legend i{display:inline-block;background:#007a74;width:10px;height:10px;border-radius:100%;margin-right:6px}.credit{position:absolute;bottom:0;right:0;background:#ffffffd9;color:#436171;font-size:10px;padding:2px 8px}
+.panel{display:flex;flex-direction:column}.summary{padding:17px 20px 13px;border-bottom:1px solid #dce5e7}h2{font-size:17px}#count{font-size:13px;color:#076d65;font-weight:bold}#scope{display:none;background:#def4ef;color:#065951;border-radius:7px;margin-top:10px;padding:6px 10px;text-align:left}#list{overflow:auto;scrollbar-width:thin;flex:1}article{padding:15px 20px 17px;border-bottom:1px solid #dfebef}article:hover{background:#f8fbfb}article a{display:block;font-size:15px;font-weight:650;color:#163d53}article a:after{content:" ↗";color:#0b8277;font-size:13px}.org{font-weight:650;color:#04766d;font-size:13px}.location{display:inline-flex;align-items:center;gap:4px;color:#095e5c;background:#e8f5f1;padding:4px 8px;border-radius:6px;font-size:12px;max-width:100%;margin-top:9px;text-align:left}.location:hover{background:#c9e9e1}.who{margin:5px 0 2px;font-weight:550;font-size:13px}.topics{font-size:13px;color:#526778}.unknown,.empty{color:#715230;padding:12px 0}.empty{padding:24px}footer{font-size:12px;color:#526778;padding-top:10px;padding-bottom:10px;flex-wrap:wrap;gap:4px}footer a{color:#076d65;text-decoration:underline}
+@media(max-width:850px){header{padding:12px 14px}.brand{gap:8px}.brand svg{width:29px}header a{padding:5px 8px;font-size:12px}main{padding:12px}.bar{display:block;margin-bottom:10px}.filters{margin-top:8px;gap:6px}.filters>*{flex:1;min-width:0;padding:7px;height:39px;font-size:13px}.filters button{flex:none;height:39px;padding:6px 10px}.layout{display:flex;flex-direction:column;height:auto;min-height:0;gap:12px}#map{height:42svh;min-height:310px}.panel{height:auto}#list{overflow:visible}.actions{top:8px;right:8px;flex-direction:column}.actions button{height:34px;min-width:34px;padding:3px 7px}#legend{font-size:10px;padding:4px 6px;bottom:24px}.summary,article{padding:12px 14px}footer{padding:0 14px 20px}h1{letter-spacing:0}.credit{font-size:9px}}
+</style>
+</head>
+<body>
+<header><div class="brand"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 6C7 24 33 16 33 34M33 6C33 24 7 16 7 34" fill="none" stroke="#75ead4" stroke-width="3"/><path d="M9 10H31M13 15H27M13 25H27M9 30H31" stroke="white" stroke-width="1.6"/><circle cx="7" cy="6" r="3" fill="white"/><circle cx="33" cy="34" r="3" fill="white"/></svg><div><small>BIOINFO LABS JAPAN</small><h1>国内バイオインフォラボマップ</h1></div></div><a href="https://github.com/tonets/bioinfolabs" target="_blank" rel="noopener">GitHub ↗</a></header>
+<main><div class="bar">
+<div class="search"><svg width="20" height="20" viewBox="0 0 24 24" stroke="#527482" fill="none" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" id="query" placeholder="機関名・キャンパス・研究者名・研究テーマで検索" aria-label="研究室を検索"></div>
+<div class="filters"><select id="pref" aria-label="都道府県"><option value="">全都道府県</option></select><select id="kind" aria-label="機関種別"><option value="">全機関</option><option>大学・高専</option><option>研究機関</option></select><button id="reset">リセット</button></div></div>
+<div class="layout">
+<section id="map" aria-label="研究拠点の地図"><div id="surface"><canvas></canvas><div id="tiles"></div></div><div id="pins"></div>
+<div class="actions"><button id="home">全国</button><button id="plus" aria-label="拡大">＋</button><button id="minus" aria-label="縮小">−</button></div>
+<div id="legend"><i></i>数字は掲載件数・選択で絞り込み</div>
+<div class="credit"><a href="https://github.com/dataofjapan/land" target="_blank" rel="noopener">地球地図日本（加工）</a> · <a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener">地理院タイル</a></div>
+</section>
+<section class="panel"><div class="summary"><div class="line"><h2>研究室一覧</h2><span id="count" aria-live="polite"></span></div><button id="scope"></button></div><div id="list">読み込み中…</div></section>
+</div></main>
+<footer><span id="date"></span><span>位置はキャンパス・拠点付近の目安です。件数は連携先との重複を含みます。 <a href="https://github.com/tonets/bioinfolabs/issues/new" target="_blank" rel="noopener">追加・訂正</a></span></footer>
+<script>
+'use strict';
+// [機関名, 研究者名（各行の先頭の名前）, 都道府県, 拠点名（? は推定）, 緯度, 経度]
+// 未登録の組み合わせは「位置未登録」として一覧に残す。
+const locations=[
+["青山学院大学","諏訪牧子","神奈川県","相模原キャンパス",35.567,139.402],
+["秋田大学","Szilard Zsolt Fazekas","秋田県","手形キャンパス",39.728,140.135],
+["旭川医科大学","沖崎貴琢","北海道","旭川市・緑が丘",43.73,142.386],
+["茨城大学","西澤智康","茨城県","阿見キャンパス",36.036,140.214],
+["国立研究開発法人医薬基盤・健康・栄養研究所","夏目やよい,李秀栄","大阪府","彩都・茨木市",34.856,135.525],
+["岩手大学","鄒敏","岩手県","上田キャンパス",39.716,141.136],
+["宇都宮大学","深沢嘉紀","栃木県","峰キャンパス",36.549,139.912],
+["愛媛大学","湯川将之","愛媛県","重信キャンパス",33.803,132.879],
+["大分大学","松本昂","大分県","挾間キャンパス",33.206,131.557],
+["大阪公立大学","植松智","大阪府","阿倍野キャンパス",34.646,135.512],
+["大阪公立大学","森次圭","大阪府","中百舌鳥キャンパス",34.545,135.505],
+["大阪大学","栗栖源嗣,水口賢司,中谷洋一郎,伊東潤平,山﨑将太朗,Daron M. Standley,中村昇太,神元健児,山﨑晶,谷内江望,松田史生,堀雅敏","大阪府","吹田キャンパス",34.821,135.524],
+["岡山大学","門田有希","岡山県","津島キャンパス",34.688,133.922],
+["岡山大学","森田瑞樹","岡山県","鹿田キャンパス",34.651,133.92],
+["沖縄科学技術大学院大学","トマ,ソローシ,ニコラス,ダニエル,佐藤矩行,スバンテ,ヒョードル,サクニクテ トレド パティノ,龍見史恵,エヴァン,ローレン,シモーネ,ジェラルド,グレッグ,銅谷賢治,深井朋樹,エリック,サム","沖縄県","恩納村・谷茶",26.462,127.832],
+["沖縄工業高等専門学校","池松真也","沖縄県","名護市・辺野古",26.524,128.032],
+["帯広畜産大学","茅野光範","北海道","帯広市・稲田町",42.87,143.172],
+["国立研究開発法人海洋研究開発機構","西村陽介","神奈川県","?横須賀本部",35.32,139.65],
+["香川大学","秋光和也","香川県","三木町農学部キャンパス",34.275,134.125],
+["鹿児島大学","中岡博史","鹿児島県","桜ヶ丘キャンパス",31.545,130.524],
+["公益財団法人かずさDNA研究所","朴聖俊,白澤健太,池田和貴","千葉県","木更津市・かずさ鎌足",35.332,139.988],
+["金沢大学","佐藤賢二","石川県","角間キャンパス",36.546,136.71],
+["神奈川県立保健福祉大学","一原直昭,徳野慎一","神奈川県","川崎（殿町）キャンパス",35.541,139.759],
+["関西大学","竹中要一","大阪府","高槻キャンパス",34.882,135.574],
+["関西学院大学","藤博幸","兵庫県","神戸三田キャンパス",34.913,135.154],
+["北里大学","齋藤裕,河野信,榊原康文,鎌田真由美,岡浩太郎,渡辺豪,小寺義男,吉武和敏","神奈川県","相模原キャンパス",35.538,139.394],
+["北里大学","志鷹真由子,田中信忠","東京都","白金キャンパス",35.643,139.726],
+["北見工業大学","近藤寛子","北海道","北見市・公園町",43.824,143.904],
+["岐阜大学","原武史","岐阜県","柳戸キャンパス",35.465,136.737],
+["九州工業大学","濱野桃子,倉田博之,前田和勲,岩田通夫,竹本和広","福岡県","飯塚キャンパス",33.654,130.672],
+["九州大学","久保田浩行,須山幹太","福岡県","病院キャンパス",33.609,130.416],
+["九州大学","丸山修","福岡県","大橋キャンパス",33.559,130.43],
+["京都工芸繊維大学","梅村舞子","京都府","松ヶ崎キャンパス",35.048,135.782],
+["京都大学","阿久津達也,馬見塚拓,緒方博之","京都府","宇治キャンパス",34.911,135.8],
+["京都大学","藤渕航,黒田知宏","京都府","吉田キャンパス・医学部地区",35.019,135.778],
+["京都府立大学","福島敦史","京都府","下鴨キャンパス",35.049,135.766],
+["近畿大学","川下理日人","大阪府","東大阪キャンパス",34.651,135.587],
+["近畿大学","宮下尚之,藤澤雅夫","和歌山県","和歌山キャンパス",34.293,135.322],
+["熊本大学","諸岡健一","熊本県","黒髪キャンパス",32.813,130.729],
+["群馬大学","大日方英","群馬県","?昭和キャンパス",36.405,139.061],
+["慶應義塾大学","福永津嵩,舟橋啓","神奈川県","矢上キャンパス",35.555,139.655],
+["慶應義塾大学","河野暢明","山形県","?鶴岡・先端生命科学研究所",38.75,139.811],
+["慶應義塾大学","荒川和晴","山形県","鶴岡メタボロームキャンパス",38.75,139.811],
+["慶應義塾大学","陣崎雅弘","東京都","信濃町キャンパス",35.682,139.718],
+["高知大学","櫻井哲也","高知県","物部キャンパス",33.55,133.68],
+["神戸大学","林大輝","兵庫県","六甲台第2キャンパス",34.727,135.235],
+["国立医薬品食品衛生研究所","増村健一,荒川憲昭,齊藤公亮,田中庸一,加納和彦","神奈川県","川崎市・殿町",35.54,139.761],
+["大学共同利用機関法人情報・システム研究機構 国立遺伝学研究所","黒川顕,森宙史,有田正規","静岡県","三島市・谷田",35.117,138.94],
+["大学共同利用機関法人情報・システム研究機構 国立遺伝学研究所","五斗進","千葉県","?柏の葉駅前サテライト",35.894,139.952],
+["国立研究開発法人国立がん研究センター","上野敏秀,白石友一,浜本隆二,加藤護,高阪真路,吉田健一,片岡圭亮,小山正平,市川仁,片野田耕太,口羽文","東京都","築地キャンパス",35.665,139.767],
+["国立研究開発法人国立がん研究センター","小嶋泰弘,土原一哉,三角俊裕","千葉県","柏キャンパス",35.902,139.943],
+["国立研究開発法人国立循環器病研究センター","髙橋篤","大阪府","吹田市・岸部新町",34.778,135.538],
+["国立研究開発法人国立成育医療研究センター","要匡,森雅樹","東京都","世田谷区・大蔵",35.634,139.611],
+["国立研究開発法人国立精神・神経医療研究センター","西野一三","東京都","小平市・小川東町",35.742,139.476],
+["国立研究開発法人国立長寿医療研究センター","重水大智","愛知県","大府市・森岡町",34.99,136.962],
+["埼玉大学","松永康佑","埼玉県","大久保キャンパス",35.863,139.607],
+["佐賀大学","石本志高","佐賀県","本庄キャンパス",33.243,130.29],
+["札幌医科大学","井戸川雅史","北海道","札幌市・南1条西",43.055,141.33],
+["国立研究開発法人産業技術総合研究所","今井賢一郎,西川洋平,佐藤隆","茨城県","?つくばセンター",36.061,140.133],
+["国立研究開発法人産業技術総合研究所","富井健太郎,平野悠","東京都","?臨海副都心センター",35.62,139.777],
+["滋賀医科大学","仲山貴永,等誠司","滋賀県","大津市・瀬田月輪町",34.976,135.953],
+["静岡大学","狩野芳伸","静岡県","浜松キャンパス",34.726,137.716],
+["公益財団法人実中研（旧称：公益財団法人実験動物中央研究所）","圦本晃海,小牧裕司,入江奈緒子","神奈川県","川崎市・殿町",35.541,139.758],
+["島根大学","吉田真明","島根県","隠岐臨海実験所",36.197,133.27],
+["順天堂大学","江口英孝","東京都","本郷・お茶の水キャンパス",35.703,139.76],
+["城西大学","伊藤暁","埼玉県","坂戸キャンパス",35.933,139.342],
+["大学共同利用機関法人情報・システム研究機構","浅井潔","東京都","?神谷町・共同研究拠点",35.663,139.746],
+["信州大学","梅澤公二","長野県","伊那キャンパス",35.866,137.943],
+["摂南大学","矢崎潤史","大阪府","枚方キャンパス",34.852,135.677],
+["創価大学","木下フローラ聖子","東京都","八王子市・丹木町",35.69,139.326],
+["千葉工業大学","山岸賢司","千葉県","津田沼キャンパス",35.69,140.02],
+["千葉大学","高橋弘喜","千葉県","亥鼻キャンパス",35.604,140.135],
+["千葉大学","川上英良","千葉県","亥鼻キャンパス",35.604,140.135],
+["中央大学","田口善弘","東京都","後楽園キャンパス",35.708,139.747],
+["筑波大学","広川貴次,曽根原究人,讃岐勝,伊藤希","茨城県","筑波キャンパス",36.108,140.103],
+["東海大学","今西規,後藤信一","神奈川県","伊勢原キャンパス",35.407,139.314],
+["東京医科大学","黒田雅彦","東京都","新宿キャンパス",35.693,139.712],
+["東京科学大学","石田貴士,柳澤渓甫,秋山泰,佐藤健吾,山田拓司,北尾彰朗","東京都","大岡山キャンパス",35.605,139.683],
+["東京科学大学","大上雅史,関嶋政和","神奈川県","横浜キャンパス（すずかけ台）",35.514,139.484],
+["東京科学大学","二階堂雅人","東京都","?大岡山キャンパス",35.605,139.683],
+["東京科学大学","島村徹平,神田元紀,石谷隆一郎,二階堂愛,高地雄太","東京都","湯島キャンパス",35.702,139.764],
+["東京科学大学","宮野悟,清水秀幸","東京都","駿河台キャンパス",35.698,139.765],
+["東京大学","津田宏治,フリス,木立尚孝,笠原雅弘,瀧川一学,加藤和貴","千葉県","柏キャンパス",35.902,139.936],
+["東京大学","富井健太郎","東京都","?産総研・臨海副都心",35.62,139.777],
+["東京大学","齋藤裕","神奈川県","北里大学・相模原",35.538,139.394],
+["東京大学","山下理宇,小嶋泰弘","千葉県","国立がん研究センター・柏",35.902,139.943],
+["東京大学","五斗進","千葉県","?柏の葉駅前サテライト",35.894,139.952],
+["東京大学","指田吾郎","東京都","東京都医学総合研究所",35.667,139.621],
+["東京大学","岩崎信太郎","埼玉県","理研・和光",35.779,139.613],
+["東京大学","門田幸二,寺田透,中戸隆一郎","東京都","弥生キャンパス",35.717,139.761],
+["東京大学","岡田随象,大江和彦,河口理紗","東京都","本郷キャンパス",35.712,139.762],
+["東京大学","井元清哉,中井謙太,渋谷哲朗","東京都","白金台キャンパス",35.64,139.724],
+["東京電機大学","根本航","埼玉県","埼玉鳩山キャンパス",35.985,139.336],
+["公益財団法人東京都医学総合研究所","指田吾郎,川路英哉","東京都","世田谷区・上北沢",35.667,139.621],
+["東京農業大学","田中尚人","東京都","世田谷キャンパス",35.64,139.632],
+["東京農工大学","田中剛","東京都","小金井キャンパス",35.699,139.519],
+["東京薬科大学","小島正樹,細道一善","東京都","八王子キャンパス",35.637,139.38],
+["東京理科大学","宮崎智","東京都","葛飾キャンパス",35.769,139.861],
+["東京理科大学","森貴治","東京都","神楽坂キャンパス",35.699,139.742],
+["東邦大学","ホセ","千葉県","習志野キャンパス",35.694,140.06],
+["東北医科薬科大学","村井ユリ子","宮城県","小松島キャンパス",38.283,140.89],
+["東北大学","大林武,木下賢吾","宮城県","青葉山キャンパス",38.254,140.836],
+["東北大学","荻島創一,清水厚志,山本陽一朗,田宮元,植田琢也","宮城県","星陵キャンパス",38.272,140.859],
+["徳島大学","夏目やよい","徳島県","蔵本キャンパス",34.078,134.519],
+["鳥取大学","會見忠則","鳥取県","鳥取キャンパス",35.515,134.173],
+["豊橋技術科学大学","後藤仁志","愛知県","豊橋市・天伯町",34.702,137.408],
+["富山大学","山本善裕","富山県","杉谷キャンパス",36.678,137.143],
+["長崎大学","松本拡高","長崎県","文教キャンパス",32.785,129.865],
+["長浜バイオ大学","塩生真史,依田隆夫,高橋健一,白井剛,大島一彦,小倉淳","滋賀県","長浜市・田村町",35.356,136.283],
+["名古屋工業大学","烏山昌幸","愛知県","御器所キャンパス",35.157,136.925],
+["名古屋大学","山西芳裕,森健策","愛知県","東山キャンパス",35.155,136.968],
+["名古屋大学","長縄慎二","愛知県","鶴舞キャンパス",35.158,136.935],
+["公益財団法人川崎市産業振興財団 ナノ医療イノベーションセンター（iCONM）","一木隆範","神奈川県","川崎市・殿町",35.54,139.759],
+["奈良先端科学技術大学院大学","富井健太郎,荒牧英治,佐藤嘉伸","奈良県","生駒市・高山町",34.733,135.733],
+["新潟大学","奥田修二郎","新潟県","旭町キャンパス",37.918,139.035],
+["日本大学","黒田大祐","東京都","文理学部キャンパス",35.663,139.635],
+["国立研究開発法人農業・食品産業技術総合研究機構（農研機構）","川原善浩,中川博之,藤岡宏樹,森岡涼子,加賀秋人,田中剛,堀清純,平賀勧,松井勝弘","茨城県","?つくば市・観音台",36.026,140.098],
+["国立研究開発法人農業・食品産業技術総合研究機構（農研機構）","後藤新悟","茨城県","?つくば市・藤本",36.05,140.101],
+["国立研究開発法人農業・食品産業技術総合研究機構（農研機構）","荒川愛作","茨城県","つくば市・池の台",36.028,140.11],
+["浜松医科大学","三浦康弘","静岡県","半田キャンパス",34.77,137.742],
+["兵庫県立大学","郷康広","兵庫県","神戸情報科学キャンパス",34.654,135.221],
+["弘前大学","玉田嘉紀,松坂方士","青森県","本町キャンパス",40.596,140.464],
+["広島大学","坊農秀雅","広島県","東広島キャンパス",34.402,132.715],
+["広島大学","久米広大","広島県","霞キャンパス",34.381,132.48],
+["福井大学","水野賀史","福井県","松岡キャンパス",36.109,136.295],
+["藤田医科大学","大野良治,吉本潤一郎,中野高志,国田勝行,嘉田晃子［生物統計室長］","愛知県","豊明キャンパス",35.07,136.902],
+["北陸先端科学技術大学院大学","大木進野","石川県","石川キャンパス",36.444,136.593],
+["星薬科大学","大貫義則","東京都","品川区・荏原",35.62,139.715],
+["北海道大学","渡邉日出海,遠藤俊徳,伊藤公人,工藤與亮","北海道","札幌キャンパス",43.074,141.341],
+["三重大学","若林哲史","三重県","上浜キャンパス",34.746,136.523],
+["宮崎大学","井上健太郎,新村芳人,井口純","宮崎県","木花キャンパス",31.828,131.414],
+["室蘭工業大学","岡田吉史","北海道","室蘭市・水元町",42.379,141.034],
+["明治大学","池田（向井）有理","神奈川県","生田キャンパス",35.613,139.549],
+["明治薬科大学","富永大介","東京都","清瀬キャンパス",35.778,139.518],
+["名城大学","兒島孝明,寺本篤司","愛知県","天白キャンパス",35.135,136.976],
+["山形大学","木ノ内誠","山形県","米沢キャンパス",37.91,140.106],
+["山口大学","浅井義之","山口県","小串キャンパス",33.959,131.247],
+["山梨大学","幸田尚","山梨県","甲府キャンパス",35.679,138.57],
+["横浜市立大学","池口満徳","神奈川県","鶴見キャンパス",35.486,139.682],
+["横浜市立大学","三澤計治","神奈川県","金沢八景キャンパス",35.333,139.618],
+["横浜薬科大学","曽根秀子","神奈川県","横浜市・俣野町",35.363,139.513],
+["国立研究開発法人理化学研究所","岩崎信太郎,杉田有治","埼玉県","和光地区",35.779,139.613],
+["国立研究開発法人理化学研究所","尾崎遼,大浪修一,柴田達夫,高橋恒一","兵庫県","神戸地区",34.655,135.218],
+["国立研究開発法人理化学研究所","二階堂愛","埼玉県","?和光地区",35.779,139.613],
+["国立研究開発法人理化学研究所","岡田随象,桃沢幸秀,村川泰裕,中川英刀,Piero Carninci,須田亙,有田正規","神奈川県","横浜地区",35.485,139.682],
+["国立研究開発法人理化学研究所","田宮元","宮城県","?仙台地区",38.254,140.836],
+["立命館大学","遠里由佳子","大阪府","大阪いばらきキャンパス",34.81,135.562],
+["立命館大学","伊藤將弘,高橋卓也,天野晃,冨樫祐一,姫野友紀子,中山良平","滋賀県","びわこ・くさつキャンパス",34.98,135.964],
+["琉球大学","新里尚也","沖縄県","?千原キャンパス",26.248,127.766],
+["琉球大学","今村美菜子,鈴木健夫","沖縄県","西普天間キャンパス",26.288,127.77],
+["龍谷大学","鈴木太朗","滋賀県","びわ湖大津キャンパス",34.966,135.939],
+["国立研究開発法人量子科学技術研究開発機構","櫻庭俊","茨城県","?東海地区",36.467,140.605],
+["早稲田大学","清水佳奈,浜田道昭","東京都","西早稲田キャンパス",35.706,139.707]
+];
+const prefectures=["北海道","青森県","岩手県","宮城県","秋田県","山形県","福島県","茨城県","栃木県","群馬県","埼玉県","千葉県","東京都","神奈川県","新潟県","富山県","石川県","福井県","山梨県","長野県","岐阜県","静岡県","愛知県","三重県","滋賀県","京都府","大阪府","兵庫県","奈良県","和歌山県","鳥取県","島根県","岡山県","広島県","山口県","徳島県","香川県","愛媛県","高知県","福岡県","佐賀県","長崎県","熊本県","大分県","宮崎県","鹿児島県","沖縄県"];
+const $=id=>document.getElementById(id), map=$('map'), canvas=map.querySelector('canvas'),ctx=canvas.getContext('2d');
+const el=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e};
+const norm=s=>s.normalize('NFKC').toLowerCase().replace(/\s/g,'');
+const lookup=new Map();
+function project(lat,lon){
+ const r=lat*Math.PI/180;
+ return [256*(lon+180)/360,128*(1-Math.asinh(Math.tan(r))/Math.PI)]
+}
+for(const [org,names,pref,name,lat,lon] of locations){
+ const site={pref,name:name.replace(/^\?/,''),approx:name.startsWith('?'),xy:project(lat,lon)};
+ for(const person of names.split(',')) lookup.set(norm(org+'|'+person),site)
+}
+// dataofjapan/land, japan.topojson (地球地図日本). Simplified rings, two base64 digits per axis.
+const chars='ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_';
+const coast=new Path2D();
+for(const part of 'UBfkUDfkUDfjUHfjUKfkUNfpURfoUWfrUZfwUlfyUnf0UwfpUwflUufnUrflUpffUkfZUkfUUqfdUqfZUtfXUqfWUqfYUpfUUsfUUufRUwfRUxfTUzfSUxfKUyfJU0fMU0fPU4fOU4fMU6fOU5fSU4fQU0fQU0fWU1fVU6fYU9fYU9faVBfdVAfYVDfXVAfWU_fSVCfQVAfLVDfJVFfFVIfFVIe_VUe-Vae7Vce8Vie8Vhe7Vme3VpexVrezVoeqVrehVpeVVneTVpePVnePVoeOVoeMVqeMVreJVteGVsd_Vvd8V0d_V1d5V2d6V3d4V7d4V7d2V9d1V8dyV-dwV-dtWAdqV-dmV5dnV5dqV2dsVydrVydtVvdmVqdmVgdpVddwVfdzVbd5Vad5VYeAVVeBVUeEVQeDVReJVNeJVNeHVMeHVLeEVMeFVLeEVNeFVNeDVJeCVGeGVDeGVEeMU_eOU4eOU3eUU6eXU5eeU0efU0ehUuegUuekUtelUoelUnejUleiUjekUkeoUgerUhetUgewUbewUWesUVewUQexUPe0UHe2UGe9UIfDULfDUOfAURfBUSfDUUfDUTfPUUfQUTfVUPfUULfRUHfRUGfVT_fbUBffUBfk.L7bCMHbDMKbCMMbEMRbCMUbDMfa8Mha8Mja6Mia4Mla5Mpa-Mta_Mwa-MwaxMtaxMsavMqawMqasMnasMpaqMnapMnanMlarMjalMgamMgakMeakMfahMbafMdaWMVaXMRafMRadMOaeMPadMOaaMGaTMEaUMDaRMEaSMEaQMGaPMKaEMOaBMOZ-MAaAL5aHL3aGL1aLLuaQLuaSLyaTLwaaLqaZLjacLiafLiakLdaqLeawLgaxLkaqLnarLkasLmavLkaxLmawLoa6Lja6Lka8LfbALibALgbCLibELlbBLla_LnbALmbDLkbDLmbDLkbILnbHLlbJLnbJLmbNLpbLLpbILrbMLtbMLvbNLvbLLzbILwbDLybCLybELybBL5a_L7bC.OFZuN9ZrN7ZiN1ZeN1ZYNxZZNuZUNvZQNtZMNnZNNmZJNkZINkZENiZBNkY5NmY1NpY1NqYvNuYrNqYlNnYlNmYgNpYfNpYdNsYaNtYUNoYUNjYWNfYRNfYPNbYPNYYRNSYMNQYNNOYMNIYMNFYONCYNM9YRM8YTM5YUM4YYM2YYM1YUMxYTMwYRMqYSMpYPMnYOMhYPMdYVMdYXMfYXMeYaMiYeMlYeMkYiMnYjMnYlMoYkMoYmMpYlMrYmMpYnMoYqMtYvMrYwMxY3M0Y5M0Y-MxY_MxZBMzZCMyZDM0ZDMwZGMzZHM4ZOM5ZNM6ZPM5ZRM7ZSM9ZQM9ZTM8ZUM2ZSMxZSMoZQMoZTMwZXMzZcM4ZeM3ZjM2ZlM4ZoM0ZtM1ZvMvZwMvZ0MpZ3MoZ3MoZ5MmZ4MlaDMjaDMjaEMtaFMsaLMzaPM0aTM9aSM_abNBaYNFaYNRaQNWaPNXaMNcaLNeaHNhaHNjaJNkaPNfaWNgaYNhacNjabNoaeNuacNzaXN0aPN3aON6aFN-aBN8Z_N9Z1OFZu.MkZIMiZIMjZMMhZNMiZRMkZPMjZRMmZSMoZRMmZPMoZNMmZLMnZJMkZI.MrZMMrZNMpZPMtZQMtZOMrZM.McY1McY3MYY0MSY2MRYzMQYyMQY2MPY3MPY2MNY4MOY3MMY3MLYzMOYzMOYwMMYqMJYoMJYsMIYrMHYsMHYpMGYpMFYnMIYnMGYlMFYmMCYhMAYhMBYgMBYeL_YgL-YdMAYcL-YbL7YaL5YcL5YYL4YYL4YaL2YYL1YZL4YfL1YfL2YhLzYgL2YlL5YnL6YkL5YnL8YoL8YlL9YkL-YnL7YpL6YnL5YpL3YpL3YoL0YrL0YvL7ZAL6ZEL4ZFL5ZHL7ZDMDZIMKZIMMZGMMY7MVY_MYZEMbZDMeZFMeZEMgZFMfZDMhZBMjZFMkZEMoZGMjY5MiY6MkY4MiY4MiY0McYxMcY1.MXYoMaYpMaYrMcYuMfYtMbYoMXYo.THdTTLdTTJdRTKdPTIdCTGdFTCdETDdGTGdFTFdITEdITAdGS-dAS9c_S8dBS9dBS8dCS-dGS8dIS5dJS0dFSzdHS1dKS3dJS1dLS2dPS3dNS9dPTAdSTDdRTHdT.SsdFSodISodJStdLSvdKSsdF.SjdDShdESgdISldFSjdD.SKc5SJc9SMc-SOc8SKc5.SEc3SCc5SFc-SHc6SEc3.SBcKSAcMR6cNR5cOR8cPR9cTR-ciR0crR6cqR7coR_cnSBcpSBcmSIcrSHcuSIcsSJcuSJctSLcvSLcxSMcvSLcxSMcySNcvSNcxSRczSQc3STc4SSc2SUc4SUc2SSc0SVc0SYc3SZc7Sbc6Scc8Sdc6Sfc6Sgc4Shc6Skc3Sqc3Sqc4Src4Src2Ssc4Stc3Suc7Sxc4Sxc9Szc9S1c7S1c0S4c0S3c3S6c2S6c5S9c1S_c3TAc1TAczS-cxTAcuTBcvTDctTFctTIcqTMcqTMcrTQclTTckTScfTRcdTJchTJcfTFcgTEcfTDcgS2cgSycdSzcaSxcYSpcYSmcUSjcSSecVSdcYSZcWSUcWSRcVSQcSSMcTSHcOSGcLSBcK.YiezYjeyYgevYkeqYkenYrepYserYvesY4eqY5eoZAepY8elY_ehY8eeY7efY8ebY7eaY5eaY5eXYzeSYxeNYyeJYteGYqd_Ymd8Yld5Yhd5Ycd3Yad0YbdxYZdsYadnYadiYIdeX1dXXodVXudgXvdgXvdeXxdeXxdcXzddX1deX0dfX4dgYAdkYAdmYCdlYCdnYEdpYGdpYGdkYEdiYHdiYJdmYHdlYHdpYJdoYMdpYIdqYJdwYGd0YBdzX9d2X-d1X8dzX7d0X6dvX4duX4dxXpdwXld1Xgd2Xkd_XkeIXhd9Xid9Xgd9Xfd7Xed7Xfd6XddvXidqXjdlXddmXWdsXVduXXd3XUd-XTd9XSeJXWeNXVeOXYePXWePXYeWXbeXXaeZXYeZXVeSXUeUXWeXXTeYXSeVXUeVXUeRXSeQXSeUXQeUXQeRXOeRXQePXOePXLeYXCegXEeuXMe9XOe-XUe8Xae_Xde_XifCXifFXlfFXjfDXre9Xre6Xue4Xte3Xve0Xxe1X1eyX4ezX5evX-evYCezYHe0YLexYLevYPewYPetYTetYUerYeexYeezYiez.dEiNdCiMdEh_dDh4dHhwdBhuc_htdChodChYdEhWdAhUc8hGc5hGc3hJc2hJczhGcvhHcvhFcthDcohEcohCcnhCclhEckhAceg-ceg6cbg7cbg8cYg7cVgxcLgscKgucGgscEgtcEgwcAgzcBg1b_g2b5g1b1g3bug2bug4brg5bpg-bkhCbjhFbohObrhObrhRbphUbshYbrhabuhbbwhfbuhibqhhbjhjbghlbghpbkh1bjh1bih4boh_biiDbjiGbkiGboiNbriNbuiSb2iUb7iYb-iYcAibcEiccFiecNigcQiicViicUimcZiqckirczinc9ifc-iZdDiadCiWdDiRdCiPdEiN.afgGalgEaof_atgAaxf8a2f-a5f7a7fza_fsbLfmbJfkbLffbJfbbKfYbGfRbBfRa_fNa2fJazfCavfAasfBape_aae8aYfCaTfBaQfIaNfHaKfDaLe5aIe3aKeoaGejaAelZ8eoZ4e3Z0e4Zwe1Zse5Zse9Zqe_ZtfDZtfIZrfJZufRZtfWZrfYZqfjZmfmZkfsZqfyZlf2ZrgCZsgDZwf_Z5gOaCgKaCgEaGgEaIgHaPgGaRgHaTgGaSgCaUgAaagAadgGafgG.WZfkWZffWdffWdfWWffWWgfUWifXWkfUWlfTWmfRWkfOWnfLWnfFWqfBWne-Woe7WkezWlevWjeuWneqWmemWreiWpefWredWqeWWneTWoeNWleHWieFWieAWgd_WUd6WPd8WOd-WId-WGeAWEd_WEd9WId8WId7WEd3WFd1V9dxV8dzV9d1V7d2V7d4V3d4V2d6V1d5V0d_Vvd8Vsd_VteGVreJVqeMVoeMVoeOVnePVpePVpeQVneSVpeVVrehVoeqVrezVpexVme3Vhe7VkfAVmfAVmfEVrfEVsfBVvfDV0fSV4fOV8fPV9fTWCfTWDfVWGfTWHfaWNfYWNfcWKflWJflWLfqWOfqWRfnWTfoWZfk.ach0aeh0afh3amh0anh3aph3aph-ath9a1iAaziCa1iIa6iIa5iTbBiVbGiZbHiebPiWbQiSbViRbWiNbZiObniKbjiGbiiDboh_bih4bjh1bkh1bhhtbghmbnhibuhibwhebrhabshYbphUbrhPbohObjhFbkhCbpg-brg5bug4bug2b1g3b5g1b_g2cBg1cAgzcEgucCgucCgscAgqb8gub1grbvgrbsgsbjgzbfgwbdgybXgybKg3bDgsbDgnbBglbBgja9gja7gha5gia2geaugcaogWaigWaegQabgRaagTaVgVaWgYaVgeaWgfaWgiaVgjaSgkaPgoaQgpaTgnaVgoaUgsaVguaTgwaSg3aXg6aXhIaRhKaKhHaHhJaGhHaDhHaChJZ8hLZ8hSZ_hbZ_hhaEhnaKhpaIhtaNhvaQhvaRhwaThvaUhxach0.fXmcfXmZfZmYfXmWfZmVfcmNfZmOfYmSfUmQfSmUfTmRfSmMfUmJfSmIfLmCfNl9fQl9fPl2fPl4fMl6fKl2fIl2fIl0fDl0fDlwfMlvfLlsfElnfIlhfMlkfMlhfOlhfNlcfKlcfKlffIlefGlgfFlffHlffJlbfGlYfKlWfHlVfDlVfGlTfGlPfJlSfKlPfNlQfMlOfKlPfHlNfKlMfMlIfMlGfNlEfLk_fGlFfFlDfDlFfGlHfElKfDlIfDlKfClIfAlJfBlLfElMfClMfClPfAlPe_lQe7lOe6lSexlReylSewlTewlReplPeklLeklJellIeklKellJemlFejlHeilGehlIejlIeilKeklKehlLehlNeflOeglNeelMedlNealMealJeYlJeXlIeZlHeWlFeYlFeXlEeblFeclCeYk_eWlAeWk_eTk_eYk-eWk-eTk6eLkmeKkYeMkNeIkOeEkMeDkAd7kBd6kAd-j-d9j9d4j_d2j-dykBdxkFdykMdvkOdrkOdpkQdnkOdlkRdkkPdckOdZkVdWkVdSkXdRkVdMkUdFkYdHkcdFkfdGkjdQkidVkmdVkrdYksdXkudbkzdak_ddlAdelFdglEdhlFdglKdmlPdmlVdolVdqlXdplYdplbdllddllhdjljdmlmdilvdilxdolwdrl1dpl6dtmBdpmDdnmKdimNdjmRdkmPdqmRdsmQd1mWd2mZeAmbeGmWePmTeSmPedmReimPejmNegmKeemKeemIegmIegmHeimHeimEelmCenmDeql-esl-ewmFe0mEe0mIe3mGe9mFfAmDe_mBfCmDfBmGfEmHfDmKfFmNfEmPfImUfImffQmffXmc.fWmJfUmPfWmQfXmPfWmMfYmKfWmJ.fRk_fOlDfQlEfSlDfRk_.fJk8fGk8fFlAfHlAfJk8.ZpfiZqfiZrfaZufRZrfJZtfIZtfDZqe_Zse9Zse5Zwe1Z0e4Z4e2Z8eoZ_elaGejaKeoaIe3aLe5aKfDaQfIaTfBaYfCaae8ape_asfBavfAa1fCa9fCa-e5a9eza6ewa7eoa_ekbAehbIegbEeZbFeYbEeVbHeTbHeObFeNbHeKbKeJbLeHbMeHbMeEbLd9bFd4bCdua9dsa6dma6dfa4dfa5dia3dia0dfaydcaxddasdYaodcamdbakdeamdhagdkagdpakdsaidyajd0aid1akd2ajd4akd5aid8aid-ameBajeIajeKakeJalePameRaneQaxePayeTaweTaqebahefacefacegacefaWecaNebaKeUaIeSaHeTaHeRaGeRaHeLaHePaKePaIeLZ3eCZ1d8Z0d8Z1d3ZxdwZwdwZxdvZpdpZmdhZmddZqdZZpdXZYdeZYdgZXdeZHdhY7deY2dfY2dhY2dgYmdiYadiYadnYZdsYbdxYad0Ycd3Yhd5Yld5Ymd8Yqd_YteGYyeJYxeNYzeSY5eXY5eaY7eaY8ebY7efY8eeY_ehY8emZAeqZDeqZGevZIevZKeyZTe1ZVe5ZYe7Zbe6Zde9Zge-ZhfCZefGZefJZifLZjfPZgfPZgfSZifVZgfXZjfaZlfZZnfeZnfhZpfi.d9iEd-iAd6h-d4h5d1hpduhedrhTdphSdrhSdphOdphMdrhMdrhLdphLdrhCdog_dng7dlg7dkgydpgddzgJdxgHdvgIdwgEdygCdwgGd0gIeDfveAfvd4f1dzf8dsf_dogFdfgMdcgIdegFdZgIdYgGdPgEdKgAdGgBdCf-c-f_c4f9c1gBcxgCcwgBchgKchgNcbgQcRgfcPgccLgdcHgocHgtcIgscKgucLgscVgxcYg7cbg8cbg7ceg6ceg-ckhAclhEcnhCcohCcohEcthDcvhFcvhHczhGc2hJc3hJc5hGc8hHdAhUdEhWdChYdChoc_htdBhudHhwdDh4dEh_dCiMdEiNdHiNdLiIdPiGdQiBdXh_dah7dch-dfh_diiEdniFdkiLdliOdniPdqiJd9iE.IZNnIYNrIaNuIfN0IiN1IfNuIcNtIZNn.IZNcIWNgIZNiIbNhIbNdIZNc.IwNDIwNGIzNHI5NNI7NUI6NXI8NXI_NTJBNTJDNLJCNFI_NDI-M9I5M3IwM3IwMzItMzIwMvIuMuIvMtIsMtIqMqIjMtIlMpIgMnIfMmIgMkIfMjIaMiIaMeISMgIPMcINMcITMWITMRIXMPIXMLIRMRIOMQIPMNIMMMIMMIIJMFIJMCIHMAIHL-IGL_IIL8IIL6INL9IOL6IKL2IFLzICLwH9LtH7LuH8L1H6L1H6L3H8L4H6L4H7L6H5L6H5L-H6MAH9L_H7MAH-MBH8MEH-MEH-MGIAMIIEMJIGMNIEMQIBMeIDMbIHMfIKMdIMMhIPMjIPMmIXMoIYMrIcMrIeMwIYM0IUM0ITM4ITM6IUM7ISM_ITNCIVNAIbNBIhM-IeM6IiM3IsM8ItM7IsM9IrM8IrM_IwND.ILNBIFNCIFNFILNGIONDILNB.IjM5IgM6IfM8IiM-IjM5.HLMwHOMzHOMwHLMw.GXMRGVMVGdMXGhMSGfMPGgMKGdMMGbMRGXMR.IZMPIaMTIcMUIeMWIfMUIZMP.HVMBHTMCHVMDHWMFHYMCHXMDHVMB.HaL3HZL8HbMBHcL9HaL3.ODLaOALeOFLdOFLbODLa.N7LLN5LMN5LSN-LSN-LMN7LL.D_I5D6I8D5I-D6JAD6I-D8I-D5JDD8JFD7JJD9JJD5JTD-JPD_JJECJHEBJEEMI_EQI6EOI7EFI7D_I5.DxJGDuJJDvJND1JJD1JFDxJG.DxJGDtJFDtJKDxJG.C9IvC7IwC6IyC8I0DAIzDAIxC9Iv.CFIGCCIHCCIJB-ILCBIOCBIRB_IUB9IUB7IRB6ITB6IWB_IVB_IaCCIYCBIVCDIWCKIWCLIcCOIfCQIdCSIiCQIkCTIoCUIrCWIqCWInCTIiCQIbCNIYCNIKCMIICHIJCHIGCFIG.AIIUAAIWADIZAMIYAIIU.BlH8BgH-BYH_BUICBUH_BQIABOIDBRIDBQIGBTIEBSIJBUIGBVIIBYIEBXIIBYIIBXIOBaISBaIUBdISBfIOBgIQBjIPBkIQBmINBoINBsILBrIFBpIFBoIDBoH_BmH_BlH8.BxIFBtIGBvIHBuIJByIIBzIGBxIF.B0H4ByH5ByH8B1H7B0H4.BcHgBYHhBYHjBdHjBcHg.camvcnmucpmwcumxcvmsc3moc4mmc9moc9mkdAmjdEmkdJmhdLmkdPmjdQmfdYmddZmVdcmUdemSdhmSdjmRdimNdnmKdpmDdtmBdpl6drl1dolwdilxdilvdmlmdjljdllhdllddplbdplYdqlXdolVdmlVdmlPdglKdhlFdglEdelFddlAdak_dbkzdXkudYksdVkrdUkldQkidGkidFkfdHkcdFkadGkTdEkQdEkFdIkCdBj5c6j7c0j4ctj-cnj7cjkCchkEcgkCcdkCcZkEcTkBcRkFcMkDcJkHcGkHcAkNcDkfcHkicHklcFklcFkmcHkqcGkxcHk2cRk0cZk6cdk_cdlCcYlIcUlKcPlKcLlMcKlPcIlPcKldcDleb_lhb9lgb2llb-l0cHl8cOmFcUmYcWmZcWmbcUmacampcamv.VVc7VXcuVccsVdcnVbckVYcmVVclVTcjVUchVSceVOccVNcYVKcWVJcSVNcQVPcNVPcKVScKVTcHVTcCVRcCVRb9VPb8VSb7VRb3VVb4VWb7VZb8Vdb8Vgb5Vmb8Vqb7VrbwVvbuVwbpV0boV1bkV4bkV3blV5blV8bkV3bdV4bbV5bbV0bZV1bWV1bXVybVVzbSV0bUV1bSV2bTV2bRVybQVvbOVybOVubKVtbLVlbGVjbCVla_Via_Vha9VgbAVibBVibDVhbEVbbDVabFVXbFVTbHVPbGVMbIVGbJVEbNU_bNU_bPU5bSU5bZUzbcU0beUzbgU1bgU2beU4beU3bfU6bhU6bjU4bjU2blU1bkU1bmUybmUybpUsbsUobrUmbwUjbwUfb5Ubb6UVb4UVb8UYb9UWb_UbcDUacEUXcDUYcEUWcFUfcJUecLUicNUgcPUfcOUecRUYcSUbcVUbcYUfcXUccaUhcaUmccUjccUichUicgUhchUeciUecjUfcjUecmUacoUdcnUccpUWcrUXcxUacyUZcwUbcsUfcuUgctUlcvUlcxUncwUtczUvcwUwcyUzcyUzc1U5c0VDc5VGc1VNc6VVc7.V7cKV8cEV6cDV4cEV3b_VzcBVyb-Vzb9Vwb-VvcCVwcEVzcGV0cFV4cHV7cK.Vub8Vub5Vvb6Vwb5Vtb2Vub4Vrb5Vsb-Vub8.Voa_VlbBVmbEVsbCVoa_.K0dBKzdDKydAKzdBK0c_Kxc8K1c9K2c_Kzc5K0c6K1c3Kyc2K1c2K1c1Kyc1K0cyKyczKzcyKxcwKxcxKvcxKvczKxczKwc1Kyc1Kwc4Kxc6Kvc5Kvc7Ksc1Krc3Ktc4Ksc3Krc6Ksc8Krc6Kpc7Kqc6Kpc5Krc4Kqc1Koc4Klc3Kjc4Klc5Kmc4Kmc5Kpc6KodAKqdAKodAKodDKqdDKrdCKtdGKpdEKpdIKsdOKtdNKtdQKudOKwdPKudPKudRKtdRKsdUKqdTKudeKvddKxdfKyddKzdeK2ddK0deK3diK6diK4dkK6dkK7dmK7dlK_dkK-diLAdjK_dhLAdhK_dfK9dfK_ddLAdeK-dcK-daK8daK7dcK8daK6dbK5dZK7daK8dYK-dZK-dSK8dSK9dQK7dPK6dMKzdFK0dB.KicUKicXKgcWKfcYKdcWKgcyKhc0Kjc0KjcvKncyKncvKpcxKqctKoc0KqcyKrczKrcwKscxKsctKscvKtctKtcwKwcwKxctKtcrKucmKsclKrcmKsckKqchKrchKrceKpceKqccKoccKpcaKmcZKncYKlcWKkcYKicU.KycsKxcvK1cwKycs.LYbhLVbiLWbkLUbkLVbnLTbpLSbmLQbqLVbpLUbrLSbrLRbuLTbuLRbvLVbvLTbzLWb2Leb0LdbvLbbvLhbsLcbrLhbpLgbmLabmLYbh.LGbCLEbELCbELDbCLAbDLHbHLGbFLIbFLIbGLKbGLGbC.Laa6LYa8Lba9LcbCLebALda-Lga9Lda9Lca7Lba8Lca6Laa6.K4ayK2a0K6a-K6a0K4ay.LiayLia5Lha7Lka5Lla2Lla3Lna2Lla0Lja0Liay.KzaaKwacKyadKxafK2acK3aeK0agK0aiK2akK5aiK4akK6ajK3alK2aoK5aqK7aqK5atK6ayLBazLCa2LDazLDa2LGa2LFa4LDa3LDa5LGa6LGa1LIazLGayLFawLCawLEasLBasLCaqK_aqLBamK6adKzaa.LgaxLeawLdaqLiakLiafLjacLqaZLwaaLyaTLuaSLuaQLwaNL1aLL2aHL5aHMAaAMMZ-MLZ5MFZ3MAZyMDZzMFZwMEZvMGZwMKZvMQZzMXZ0MdZrMfZoMfZhMbZdMdZbMcZZMYZWMSZWMSZTMPZQMLZQMMZPMIZOMIZSMEZUMEZbMGZZMHZaMNZgMNZjMKZkMLZnMJZpL_ZpL5ZkLxZkLyZiLuZdLtZeLrZXLpZVLlZULlZSLfZMLfZLLdZMLaZLLaZMLgZQLjZWLjZaLhZZLgZbLhZbLkZdLjZbLlZaLpZhLoZjLmZfLjZfLkZiLiZiLiZkLiZjLgZlLhZmLdZpLeZsLbZsLaZqLYZuLWZtLSZ5LRZ7LQZ5LPZ6LOaBLSaELQaJLSaJLSaMLUaMLSaNLUaOLSaOLUaPLUaRLXaOLYaPLYaNLZaOLZaKLbaMLdaKLaaGLaaCLdaELcaELdaHLjaCLiZ_LiZ5LhZ6LhZ-LfZ9LgZ3LiZ4LiZ2LhZ0LgZ1LgZyLiZyLmZtLmZxLoZvLqZ0LrZyLrZ0LvZxLxZyLyZvL0ZwL0ZuL3ZvLyZzLzZ1LxZ2LyZ3LvZ6LvaALxaCLxaGLpaMLjaJLjaLLlaMLhaNLiaOLgaPLdaOLeaRLcaPLfaMLdaLLcaNLbaMLcaOLZaSLcaRLbaULdaTLcaVLeaVLcaWLfaXLcaXLbaVLaaWLaaULYaWLZaaLWaZLXaULWaULXaTLTaULSaRLSaVLUaVLWaXLUaXLTaaLPaaLSacLQahLOadLOahLNafLMafLNaiLLagLGahLHajLIaiLHakLIaoLKaoLKarLMatLOatLKasLHavLJawLJa2LLa2LLa1LNa2LOa0LPa1LSa1LTa5LVa3LTa0LUazLWa0LXayLba0LdazLfa1Lgax.KYakKValKTaoKaasKcaoKYak.KQacKOaeKQahKSafKWagKUafKVacKSaeKQac.KRZsKQZsKRZtKPZzKRZ1KPZ4KSZ2KSZ3KRZ5KOZ5KPZ7KPZ9KNZ7KMZ9KKZ8KMZ9KLZ_KMaBKNZ_KNaBKOZ_KQaBKQZ-KRaBKSaBKQaCKPaGKQaJKSaKKSaHKVaHKTaLKWaPKVaUKXaaKWaUKYaSKXaMKWaLKUaCKXaBKdaFKfaEKfaAKbZ-KaZ7KZZ9KYZ8KWZ_KXZ6KUZ6KVZ3KUZ2KWZxKSZyKRZs.LMaHLKaILLaKLMaMLPaMLMaH.KOZvKMZyKJZxKJZzKHZzKIZ0KHZ3KKZ0KKZ2KLZzKLZ3KKZ2KJZ5KKZ7KLZ5KNZ6KPZ2KNZ1KOZ1KOZv.KFZpKFZsKCZsKDZsKCZvJ_ZyJ_ZwJ9ZxJ_Z0KCZzKEZuKDZzKFZwKFZ0KGZzKHZtKFZtKGZsKFZp.J9ZkJ6ZnJ6ZmJ5ZpJ6ZuJ8ZuJ8ZqJ-ZpJ8ZvKAZsKBZpJ_ZlJ9Zk.JzZLJxZMJvZQJnZQJmZOJkZOJjZQJgZQJhZVJiZRJjZTJlZPJnZSJkZSJkZUJmZUJlZWJnZVJlZWJoZWJnZYJoZYJlZZJnZdJlZfJlZkJnZnJrZlJqZhJvZkJtZiJvZjJvZhJwZjJvZjJxZlJzZhJzZjJ1ZjJ1ZlJzZjJyZlJ3ZpJ2ZmJ4ZkJ2ZjJ5ZkJ4ZhJ5ZjJ8ZiJ6ZhJ6ZeKAZWKAZUJ4ZUJ3ZWJzZVJxZRJ1ZQJzZL.KKZiKHZjKKZkKKZoKMZmKMZjKKZjKKZi.eOpFeNpFeNpCeJpCeIo-eEo7eHo5eFo1eGoyeCoueEoqeDofeGoTeDoSeAoVd8oSd8oNeDoJd-oCd7oBeAn7eAn2d9nvd8nwd5nrd2nrd3nld0nid2nfdxncdxnXdunXdunTdwnTdwnQd0nLdznLdynHd1nHd1nDd8m_d6m8d6m6d_m3d7m2d4myd6mwd5mvd5mrd-mqd_mnd6mfd7mad2mZd1mWdumRdqmRdkmPdhmSdemSdcmUdZmVdYmcdWmedQmfdPmjdLmkdJmhdEmkdAmjc9mkc9moc4mmc3mocvmscumxcpmwcnmucamvcdm2ccm8cfnEcgnGcknHcrnXcunvcuoAcpoOcioWcZoXcXoVcZoScUoRcRoTcOoRcIobcKoecIoecHokcIolcKoicUofccokcioucno7cmo_cppBcopBcrpRcppWcmpXchpdcnpecqpccqpgcvpiczpec8pfdApddGpfdMpedNpidRpldTpjdXpkdXpgdaphdbpfdgpddgpbdkpZdlpZdkpddnpedrpcdspadupadzpdd3pbd2ped5ped6pgd-pgd_pleGpoeEpeeIpceSpdeTpTeRpSePpSeQpReNpLeOpKeOpF.TPetTNeqTNenTQemTQehTLegTJeZTGeYTGeTTCeSTAePTCeMS_eFTBeETDeATAd-S_d5TAd2TDd2TIduTFdrTGdoTDdqS-dnS8doS8dpS4drS3dqS6dpS5dnS7dnS5dmS9dnS-dlS4dhS4dfS2dfS2dcS4dcS2daS0daSydZSzdYStdVSqdWSrdZSpdYSodZSjdaSidYSedYSfdWSmdYSpdVSndVSndRSjdQSkdMShdPSfdOSgdKSddISddESSdHSPdFSRdBSNdCSJdJSIdOSHdLSGdKSIdJSIdHSEdISEdQSDdQSCdMR_dNR-dLR4dKR4dHRydGRtdNRxdFRrdDRtdFRpdFRodIRodSRmdWRjdXRidbRkdiRidiRfdqRhdzRcd4Rcd6RYd-RaeFRYeHRbeORVeURYeXRYeaRbeZRdebRfeaRkecRlefRjelRkemRoekRuenRxelRverR1evR2e3R4e7R-e6SBe3SJe3SOe0SQevSTeuSVexSVe0Sce2Sde6Sle8Ske3Sle2Sre0Sue2SwezSyezS0evSyetS1erS0enS2ekTAepTCenTGeoTMeuTOevTPet.TGdmTFdnTCdmTBdoTDdpTGdnTHdoTJdmTHdnTGdm.Rzc5Rwc7Ryc-R0c9Rzc7R0c5Rzc5.N2bWN0bQN2bMN0bKN0bHNnbHNlbJNfbHNabDNabANWa_NWa2NTa2NQaxNSavNTarNSapNUanNPamNPajNTaiNQagNWadNSaSNOaSNFaYNBaYM_abM9aSM0aTMzaPMsaLMuaFMtaEMhaEMjaFMkaGMiaGMkaJMkaLMiaPMgaQMhaSMeaUMfaWMdaWMbafMfahMeajMgakMgamMjalMlarMnanMmaoMpaqMnasMqasMqawMsavMtaxMwaxMwa-Mta_Mpa-Mla5Mia4Mja6Mha8Mfa8MUbDMRbCMMbEMKbCMHbDL7bCL7bGMBbIMEbHMEbJMHbLMIbOMDbMMFbPMDbQMBbPMAbRMCbRMCbTMGbTMIbUMHbXMMbZMNbcMQbaMObYMPbWMUbVMUbRMWbRMZbTMcbTMfbUMgbTMgbVMhbTMhbWMjbWMibWMibZMkbZMibaMlbcMlbfMebcMdbZMWbcMVbfMXbfMYbcMbbbMhbfMjbjMmbkMpbqMobtMnbsMmbwMpbwMqb2Msb1Mub2Mvb6M5b5M-b7M9b8NAcANFcANHb-NHcBNJcBNJb_NHb-NKcANNb_NOb-NMb6NHb4NGb6NGb4NJb4NNb6NMb4NPb-NSb_NSb9NUb-NRb8NUb9NVb8NTb7NWb7NVb6NWb6Nab8NecDNkcENib-Njb9Ngb7Nib6Ngb3Nib3Nhb1NfbyNdbyNebvNibwNibvNhbvNgbsNhbtNhbqNjbrNibnNkbnNmbfNobfNsbXNubWNubXNwbWNwbYN2bW.NPb_NKcANKcBNQcCNRcANPb_.Mkb5Mib7Mib9Mmb9Mkb5.YlhFYlhDYrg_Ysg6YjgvYmgoYhgkYhggYkgdYogcYmgTYggPYegKYcgKYZgEYXgDYTgFYPgDYNf-YKf9YJf5YKf3YPf3YQf3YQf0YYfxYbfoYgfjYdffYefcYffbYjfbYjfVYqfRYqfLYlfIYqfCYofBYjfCYme_Yne5Yie2YiezYeezYeexYUerYTetYPetYPewYLevYLexYHe0YCezX-evX5evX4ezX1eyXxe1Xve0Xte3Xue4Xre6Xre9XjfDXlfFXifFXifCXde_Xae_XUe8XNe-XEeuXCefXAejXAegW9ehWzevWxesWsetWqeqWperWneqWkesWjeuWlevWkezWoe7Wne-WqfBWnfFWnfLWkfOWmfRWlfTWkfUWifXWgfUWffWWdfWWdffWZffWYfkWafnWafpWdfsWdfzWif2Wpf0Wvf0WxfxWzf2W4f0W6f3W9f1XAf4XBf1XGf2XIf4XPf3XRf9XUf_XTgEXPgIXPgLXLgMXLgQXIgRXJgYXMgbXMgfXOgjXNgnXQgpXWgzXSg1XPg5XUg6XUhAXXhAXYhCXYg_XchCXghAXjg7Xhg3Xjg2Xng5Xog8Xrg9XshDXwhFXwhGX3hOX6hOX8hKYAhPYBhOYEhPYIhPYHhKYLhLYQhPYQhLYWhIYchKYghGYlhF.fcpgfZpdfSpafSpWfOpTfLpTfHpWfDpWfBpUe-pVe8pRe5pQe1pWeqpOeipMeepJeepGeUpBeQpCeNpGeOpKeNpLeQpRePpSeRpSeTpTeSpdeIpceEpeeGpoeApmd-pgd6pgd5ped2ped3pbdzpddupadspadrpcdnpedkpddlpZdkpZdgpbdgpddfpddaphdXpgdXpkdTpjdRpldNpidMpedJpedIpfdApdc8pfczpecwpictpicqpgcqpccnpechpdciptcfpycapxcZp1cdp6cgp6chp9ckp_coqHcvqKc0qGc9qMc_qLdCqOdIqedKqvdKq0dJq3dGq5dDq5dCq6dJq7dMrBdMrLdSrIdWrDdarBddrCdjrHdorFdtrBdsq2dvqidxqXd2qSd-qUeEqaeFqheCqjeEqjeGqqeOqoeRqjeQqgeTqgeaqdeeqYelqaerqleuq3exq9eurHenrOekrNehrJekrMejrIeZrBeRrDeNrAeDq-d_q6d6q8d-rUeArXeCrgeErieJrqeIrueKrxeTrpearpefrmeorcewrYe2rYe7rafFrie9q_e-q2e9qffAqIfGpyfIpwfHpufKptfJpsfOpqfRpsfcpg.U3eTU4eOU_eOVEeMVDeGVGeGVJeCVNeDVNeFVLeEVMeFVLeEVMeHVNeHVNeJVReJVQeDVUeEVVeBVYeAVad5Vbd5VfdzVddvVbdwVbdoVXdlVYdjVVdZVYdYVYdWVVdRVYdOVZdJVZdEVWdBVYc9VVc7VNc6VGc1VDc5U5c0Uzc1UzcyUwcyUvcwUtczUrcyUncwUlcxUlcvUjctUgctUfcuUbcsUZcwUacyUZcyUnc2Uvc_UydAUxdBUzdCU2dHU3dGU2dIU4dHU4dPU3dOU5dLU9dPU_dSU7dTU6dYU8dUU9dXU_dTU_dWVBdWU_dWVBdXU9dXU9dZU_dYU9dbU-daU_dbU_daVAdeU8dfU8dgU8dfU9dhU8dgU7diU9dkU6dkVAdqVAdtU8d1U_eAU9d_U8eBVBeCVBeEU5eFU4eHU0eIU2eLU1eQUzeSU1eUU3eT.U8dbU7dbU7ddU6dcU8deU_dcU8db.UodEUqdEUodCUqdDUsdCUnc_UodCUldBUodE.ach0aUhxaThvaRhwaQhvaNhvaIhtaKhpaEhnZ_hhZ_hbZ8hSZ8hLaChJaDhHaGhHaHhJaKhHaRhKaXhIaXg6aSg3aTgwaVguaUgsaVgoaTgnaQgpaPgoaSgkaVgjaWgiaWgfaVgeaWgYaVgVaegQaggJafgGadgGaagAaUgAaSgCaTgGaRgHaPgGaIgHaGgEaCgEaCgKZ5gOZwf_ZsgDZrgCZlf2ZqfxZkfsZpfiZnfhZnfeZlfZZjfaZgfXZifVZgfSZgfPZjfPZifKZefJZefGZhfCZge-Zde9Zbe6ZYe7ZVe5ZTe1ZKeyZIevZGevZDeqY5eoY4eqYvesYserYrepYkenYkeqYgevYjeyYie2Yne5Yme_YjfCYofBYqfCYlfIYqfLYqfRYjfVYjfbYffbYefcYdffYgfjYbfoYYfxYQf0YQf3YPf3YKf3YJf5YKf9YNf-YPgDYTgFYXgDYZgEYcgKYegKYggNYggPYmgTYogcYkgdYhggYhgkYmgoYjgvYsg6Yrg_YlhDYlhFYnhJYqhLYuhVYxhWYyhZYvhZYwhcY2hgY2hkY4hqY2h1Y_h9ZEiFZDiLZGiKZJiMZNiJZTiJZTiIZViIZRh_ZXh8ZdiCZjiCZoiFZsiFZuiBZwiCZxiLZziMZ2iMZ7iWaIiaaNiZaQiVaQiLaUiJaUiHaciDaah_ach9aZh5ach0.OmbjOpbmOtblOmbj.PBZiO9ZhO-ZsO3ZsO0ZuOxZtOuZmOhZmOfZjObZkOYZmOZZpOVZuOPZrOIZqOHZtN9Z1N8Z_N-aBN6aFN3aON0aPNzaXNsadNmaeNjabNhacNfaWNkaPNjaJNhaHNeaHNcaLNXaMNWaPNRaQNQaSNTaUNWadNQagNTaiNPajNPamNUanNSapNTarNSavNQaxNTa2NWa2NWa_NabANabDNfbHNlbJNnbHN0bHN0bKN2bMN0bQN2bWN6bUN8bVOAbROQbQOPbSOTbWOUbVOVbZOYbbOXbdObbdOabfOdbeOebfOfbdOhbgOlbdOmbeOobbOpbdOxbOOwbHOxbBOxbCOua-Ota6Opa6Oqa7Ooa8Ola8Ona2Oia1OhayOdayOca1OXa0OYarOZanOhakOmaoOlanOpaoOpamOpaoOranOrapOsapOsanOtaoOzakOzalO1alO0akO-amO_alO_amPDanPCalPAakO-afO_afO7acO7aYO3aVO8aUO8aTO_aVPBaUPCaWPEaUO9aPO-aOPDaPPEaNPFaNPFaQPHaRPHaNPKaNPKaMPMaNPMaQPNaRPNaOPPaMPLaKPFaLPFaHPCaFPDaEPDaDPCaFPBaDPGZ9PHZ-PJZ9PJZ_PKZ-PKZ_PLZ8PNZ-PNZ7PRZ8PRZ-PVZ9PWZ7PSZ8PSZ6PQZ7POZ6POZ3PKZ5PMZ1PNZ2PPZ1PLZyPKZyPJZvPIZxPIZvPHZuPJZuPJZsPJZuPMZtPLZvPOZtPKZoPJZqPHZqPGZnPFZpPEZnPCZoPBZqPCZlPAZoO_ZmPBZi.XDefXLeYXNeQXLeSXAeMXAeHW-eGXCeFXAeEW-d8W1dvWzdqWzdiW1djW2dhWzdZW3daW-dYXCdTXOdMXRdMXSdJXTdJXUdMXWdHXZdHXXdGXZdEXYdBXbdFXedDXcc6Xac8XZc7XYc8XYc6XWc5XSc5XTc3XVc5XWc4XXc5XXc2Xac5Xcc5XZc1XbctXYctXVcpXNcrXLctXQctXScrXTctXUcrXXctXVcuXUcsXTcuXXcvXVcvXWcwXUcwXUcxXWcxXVcyXRcxXRc0XPcxXRcwXPcvXNcwXOcyXMcyXNcxXLcwXNcvXIcxXFcuXFczXHczXGc0XHczXIc2XHc2XGc1XGc3XFc3XEczXFc2XBc2XDczXBc0W_cyXDcyXAcvXBcvW_cuW7crW5crW5ctW6csW4ctW5cuW6ctW6cvW3cuW3ctW1cuW1cqW0cqW0ctWzcrWzctWzcsWxctWycoWwcrWvcqWxcpWucoWxcnWucmWscoWtcpWscqWqcpWrcpWrcmWlcjWlclWkclWhchWgckWecjWecgWbcgWZcdWYceWZcYWccYWacUWacVWXcTWYcWWWcUWVcWWYcZWXcaWTcWWUcUWQcTWRcRWVcRWVcOWYcMWVcKWYcJWWcIWYcHWXcEWUcEWUcGWWcGWRcIWScGWPcFWQcEWScFWTcBWScBWRb_WQcBWOcAWQcAWQb-WNb9WNb-WKb_WKb7WJb7WIb5WHb7WBbzV8bkV5blV3bkV0blV0boVwbpVvbuVrbwVrb4Vtb2Vtb3Vvb3Vwb5Vvb6Vub5Vtb8Vvb8Vvb-Vzb9Vyb-VzcBV3b_V4cEV6cDV8cEV6cJV8cNWGcMWEcTWHcTWFcYWHceWEciWHclWGcnWJcqWFcwWIcyWFc1WCc9WFdCWRdEWTdJWRdLWSdOWMdNWNdPWLdTWHdRWGdSWAdVV_dYWCddV_dgWBdfWEdiWCdlWAdmWCdoV-dtV9dxWFd1WEd3WId7WId8WEd9WEd_WGeAWId-WOd-WPd8WVd6WieAWieFWleHWneKWneTWqeWWredWpefWreiWmemWperWqeqWsetWwesWzevW9ehXAegXAejXDef.XXdMXVdMXZdOXXdOXbdQXbdNXXdM.RHeXRIeWRTeXRbeORYeHRaeFRYd-Rcd6Rcd4Rhd0RfdqRidiRkdiRidbRpdPRodDRldFRldIRkdGRodCRndBRkdCRidARic7Rec5Rcc7RXc8RXc-RTc8RTc9RUc9RWc_RTdDRUdBRSdCRSc_RFc7RCc9RBc2Q9c0Qzc1Qwc0Qvc1QpcvQncyQkcyQjcyQhctQecuQecrQgcrQfcoQYcoQXckQUclQScjQNcnQKcjQHciQGcmQJcpQGcoQGcqQEcqQFcuQCcyQDc1QCc1QCc3QEc1QEc3QGc4QFc5P-c3P-c5P9c3P1c5P2c3P1c4P0c3P0c4Pxc2Pyc2Pwc2PrcuPmcrPlcnPnckPickPjcnPdcoPccuPacwPbc1PZc0PWc4PVc4PUc_PWdDPTdKPRdLPTdPPWdQPbdWPbddPedjPbdmPldsPndzPrdzPrdwPtdvPvdzPxdxP1dzP4dwP8d1P-dzQHdyQPd4QVd3QWd5QZd5QYd9QReAQXeHQaeGQeeIQdeKQfeLQfeNQieOQkeSQneTQmeVQrebQtebQveZQzeXQ3eaQ8eWRDeYRHeX.RPc4RLc5RLc9RSc-RPc4.RZc2RYc4RZc5Rdc5Rdc4RZc2.REczRDc0RFc4RGc1REcz.RNctRHc0RIc4RLc4RMc1RNc1RPczRNct.RBcqRAcrRBcxRHcyRIcvRBcq.PrcnPpcqPxcyPycuPrcn.P7cZP-chP8ciP7cfP1crP6cqP8cmP-cnQAckQBcnP_cpP7cqP9csP8cuQAcuQAcwQCcsQCcjQAcgQCcbP7cZ.QrckQoclQncoQscpQscrQucpQwcuQyctQvcoQwclQrck.QccdQccfQXchQXciQZckQfciQechQfcgQccd.QUcfQScfQTchQWcjQWchQUcf.QIcTQGcWQEcUQDcWQCcUP-cTP9cWQDcaQCcfQGcjQJcfQIcgQFcdQIcbQJccQHcXQLcZQNcYQKcYQIcT.QlccQjcdQjcfQociQqcgQlcc.P4ccP3ccP2cgP5cfP5ccP4cc.qnziqozkqvznqwzpq2zuq1zwq3zzq9z3rAz8rGz-rJ0DrT0Frd0Erjz_riz7rcz3rcz0rhzvrdzorWzmrSzorHzoq8ziq3zdq2zequzaqjzYqYzPqVzPqMzJqBy8p5y2pzy3pry0ply4ply8pgy8pcy6pZyzpdywpZytpXyopSyjpOyipMyepGydo_yYo_yWo7yVo0yLoyyGotyConyBoiyCogyBoax7oWxzoSxvoJxyoJx4oLx7oOx8oSyAoQyDoSyLoTyFoXyDoayGoayIobyLoYyOoeyOogyLohyLorySotyZosycolydoiyhojykomylosygoxyho0yqo_yvpIy4pPy7pOy_pQzHpNzKpUzJpWzGpazFpezGphzIpizOpmzVppzVpvzYpyzXp1zZp2zep0zep1zipyzrp6z1p_zzqAzsqDzoqCzmqDziqHzfqVzeqnzi.fRzTfQzafWzifVzlfZzqfXzwfYz3fczzfczxffzwfjzxfjzyfpzxfxz3fzz_f60Af8z7gBz3gEzxgRzogpzNgxzEg1zDg1zBg4y_g5y6g9y2g-ywhDyshFymhUyVhWyVhjyJhpyAhxx9h0x5iCxxiCxviPxoiSxjifxbjHxMjVxIjgxIjrxEjwxFjxw8j0w5j1w0j9wwkKwtkYwskqwtk3w3k6w8lAxAlCxElVxQlZxXlkxklmxjloxZlkxQldxJlaw-lQwzlLwolKwhlHwdlIwWlQwIllwAlmv9llv7lgv7lhv7lfv9lhv8llv-llv_liv_lkwAliwBlfwAlfwClbwBldwClWwFlWwClYwAlbv3ldvqlivilpvblqvZl1vVl6vcmHvmmOvlmSvnmTvmmYvlmYvjmSvfmKvdmJvbmGvdmCvbmAvXl-vYl7vQl8vPl6vOl5vLl3vKl4vIl2vHl3vJl1vLlsvLljvIlgvJlYvElUvElTvGlQvFlNvClNu9lLu8lKu4lEu2lDuyk-uwkzuwkxu0kvu0kvu2kxu4kru6klu1kjuvkpuqkoupkZurkFurj8uuj8uyjyuyjnuwjMuhiquCibtwiSthiNtWiOtViNtWiLtQiOtHiLs1iGsuiEsniFsjh7srh3syhrs4hms9hWtAhQtEhHtHg9tOgytSgutWgqtWgetegRtqgCtufxt8fqt-fpt9fpt_fjuAfXuBfeuFfXuCfWuDfVuAfIt9e5t1edtieTtVeOtXeMtaeOtbeRtYeRtbeUtbeKteeFtqeCtsd-twd8twd7t0d0t7dtt7dmt5dht7dat7dQtwdKtldFtXdHtPdMtLdTtKdis9dns8dts-dys-d0tAd5s9d7s5d-s4d_szeJsrePsiefsdejsaejsXensVensTejsRefsReZsJeQsHeIsMd7sPd3sOd1sMdzsLdysOdzsRd1sOd2sPd1sTdzsVdtsVdqsTdosLdgsGdasFdYsEdWsAdXrydUrtdErpc9rec3ricxrgcrrmcmrycmr5cpsEcvsNcvsUczsTc1sWc1sac0sbc2scc3sfc2sqcrs8cns-cfs_cbtJcZtKcStMcQtQcRtTcPtXcQtccVthcYtrcVt_cauGcduHctuJcwuOc3uRc8ubdBuXdCuTdJuVdJubdNufdSuodguxdhu2deu3dWvFdOvKdLvPdMvUdLvUdOvcdNvedVvedZvgdZvjdcvkdgvidnvbdrvZdtvYdtvVd7vQd7vNd9vMeDvMeEvPeFvNeKvOeKvQeVvSeVvQeTvNeUvLekvFeyvMfBvdfBvqe6v3e9wAe5wHe3wSe9wdfIwhfLwkfPwkfWwsfXwxfZwvfYwzfaw7fZxgfbxifjxwflx9foyEfnyWfjypfRzT.eXzgeVzheWzkeTzneRzueSz0eQz1eQz5eUz1eXz2eXz4eazzeZzveZzleXzg.ejzZeozeeszceszaexzae1zVe3zPexzJeszIeizRehzXejzZ.mRw_mQxEmaxOmfxXmmxbmrximtxpmyxum0x1m6x6m-x7nEx3nHxynQxunlxwnqxznlxpngxlncxpnaxonVxlnUxhnRxhnMxbm4xamzxWmxxPmrxNmoxLmmxLmixHmhxDmfxCmdw-mfw5mZw6mVw0mUwumNwrmHwqmBwlmAwll-wil8wLl6wJl7wTl2wTlwwRluwTluwZlrwglswilwwjlywomAwwmBwzmRw_.nxwPnywRnuwTnvwWntwWnuwTnrwVntwYnrwdnzwgn6wgn8wfn8wgn5whn6win_wmoCwkoBwnoEwloEwooGwooMwioOwioPwhoNwgoMwdoGwdoFwboHwaoCwaoAwXn_wYn-wWn6wVn6wTn3wVn0wQnxwP.nSwEnJwFnMwGnOwInPwHnRwHnSwE.m4vvm3vzmyv3m6v7nCv5m_v1nBvzm4vv.mhvpmgvrmhvtmdvummvumlvtmmvqmjvrmhvp.mwvnmvvomvvqmxvrmyvqmyvrm1vrm1vtm2vum3vrmwvn.bts0bqs3bqs_botFbrtKb2tMb4tPb5tMb0tFb0tAbys6bts0.bhrqbhrublrtblrrbhrq.UBfkUBffT_fbUGfVUHfRULfRUPfUUTfVUUfQUTfPUUfDUSfDUPfAULfDUIfDUGe9UHe2UPe0UQexUVewUWesUbewUgewUhetUgerUkeoUjekUleiUnejUoelUtelUuekUuegU0ehU0efU5eeU6eXU3eWU3eTU1eUUzeSU1eQU2eLU0eIU4eHU5eFVBeEVBeCU8eBU9d_U_eAU8d1VAdtVAdqU5djU3diU5djU6dlU3djU3dkU1dlU2dmUydpUydoUtdnUudmUodlUpdkUmdkUldiUjdjUjdfUTdcURdeULdeT_doT8dmT7doT7drT5dqT1dsT2dtT0duTvdwTrduTrdwTqdvTqdxTpduToduTpdwTndwTnduTldwTjdvTkduTidvTjdtThdtThdvTgdtTcdwTaduTadvTXdtTWd0TWduTUdsTVduTSduTQdpTNdpTKdsTLdrTGdoTFdrTIduTDd2TAd3TAd-TDeATBeES_eFTCeMTAeOTAeQTCeSTGeTTGeYTJeZTLegTQehTQemTNenTNerTPetTSerTVesTbeyTae4Tbe8TWe_TXfFTTfITSfQTQfRTRfYTPfYTQfbTLffTSffTSfhTUfgTdfmTgfjTjflTnfiTqflTrfjTuflTvfkTyfmTyfkT1flT2fnT2fkT6fmT-fkT-fiT_fkUBfk.UmdfUldiUndjUmdiUodiUndhUodhUndgUpdfUmdf.TWddTVdgTXdgTZdhTZdeTYddTXdfTWdd.T4dBT8dHT-dHUBdNUIdRUPdZUSdVUPdSUNdLUEdAUEc2UGc1UKcsT-cnT5cjTychTyckTvclTxcqTvcoTqcoTscrTqcvTtc0TwczTyc0T4dB.cQgecRgfcbgQchgNchgKcwgBcxgCc1gBc4f9c-f_dCf-dGgBdKgAdPgEdYgGdZgIdegFdcgIdfgMdogFdsf_dzf8d4f1eAfveEfweFfseFfpeBfsd3fpd0fqdufoddfadWfQdSfFdSe5dUe2dTexdUeudQeldNeldKefdIehdGeedCefdBecc9ecc8eec7edc1eccxeVcseUcmePckeFcieCcceAcWeAcUeFcNeIcNeKcUeKcVeMcXeLcZeNcYeQcTeScWeTcUeWcXeZcVeacXeecUeicUelcVencZeqcZevcXe0cQe3cUe3cXe5cVe7cWe9cXe7cYe8cXe9cXe_cce8cce-cffAcdfDcdfGcifIckfKcjfIclfIckfLcmfMcnfJcofNcqfLcpfNcqfPcsfPcqfQcsfQcsfRcufVcwfWczfUcxfWc0fWcyfYc1fZcxfZcxfbc0fZc0fccxfcczfdcxfecxfccpfkcmfkcoflcmflcmfpcmfncjfncjfocjfmcifncgfmcifmcffkchficdfhcdffccfgcafgccfncffqcbfyccf0ccf7cdgAcVgOcUgRcUgWcQge.YqiUYtiQYyiPYziMY0h_Y4h4Y2h1Y4hqY2hkY2hgYwhcYvhZYyhZYxhWYuhVYqhLYnhJYlhFYghGYchKYWhIYQhLYQhPYIhKYHhLYHhPYEhPYBhOYAhPX8hKX6hOX3hOXwhGXwhFXshDXrg9Xog8Xng5Xjg2Xhg3Xjg7XghAXchCXYg_XYhCXXhAXUhAXUg6XPg5XPg_XRhCXNhLXQhNXQhVXShbXPhdXPhlXThqXShvXPhxXVh2XWiBXZiGXZiKXbiMXeiQXhiQXjiPXkiSXqiSXriRXpiOXpiMXkiFXliCXsh8Xvh5Xyh5Xwh4X0h2Xyh4Xzh5X5h2X_h3YGh2YJh3YQh9YTiGYSiJYUiNYciRYqiU.a2f-a5gCa_gEbCgBbNf_bQf9bcf8bef6bff2bkf2bmfybyf0b3f4b3f1b0fzb3f0b3fxb8f0b_fzcBf3cHf3cMf1cOf2cNf5cVf5cVf3caf3caf1ccf1cbfycffqccfncaficTficSffcQficSfjcQficSfkcPfjcOfkcMfbcNfYcRfZcTfUcRfTcOfVcIfUcIfWcFfYcEfbb2fibyffbyfdbufgbtfdbvfebzfZbxfXbxfbbvfYbxfUbwfQbvfQbufTbnfbbbfebWfdbTfjbQfjbOfma_fsa7fza5f7a2f-.cNfbcOffcPfacRfacOfacNfb.bsdibjdlbjdybrdvbtdqbsdi.bac0bWc4bbdCbcc-bac0.bKchbJcibLcjbLcobNcobPcnbPckbKch.bycObwcPbvcSbxcXbycZb2cZb5cWb5cSb2cPbycO.b_b1b6b2b6b5b9b7cAb3b_b1.cWaKcQaNcQaRcNaScMaXcNaZcPaZcUaUcXaTcZaOcXaOcWaK.gWN3gTN4gTN7gYN3gWN3.gWNtgSNugTNwgSNygVNzgUN1gSN0gSN2gWN1gXNygYNvgWNvgWNt.gSM0gRM3gPM4gMNCgNNAgQNBgOM-gQM_gQM7gTM7gRM6gSM0.eyI9eyJDe2JGe4JBeyI9.cEgtcHgrcHgocLgdcPgccQgecUgWcUgRcdgAccf7ccf1caf1caf3cVf3cVf5cQf4cPf5cNf4cOf3cNf1cDf3cAf1b_fzb8f0b3fxb3f0b0fzb3f1b3f4byf0bmfybkf2bff2bef6bcf8bQf9bNf_bCgBa_gEa5gCa2f-axf8atgAaof_algEafgGaggJaegQaigWaqgXaugca2gea5gia7gha9gjbBgjbBglbDgnbDgsbKg3bXgybdgybfgwbjgzbsgsbvgrb1grb8gucAgqcCgscCgucEgt.NxdtNwdyNydxNxdwNzdwNzduNxdt.OsdjOsdbOvdaOwdVOtdTOtdPOpdLOtdHOtdCO3dCO2c9O0c7O1c1O7cxPAcxPBc0PCczPEc1PJcxPKc2POc5PMc_PNdBPPdCPQdGPUdHPWdDPUc_PVc4PWc4PZc0Pbc1PacwPccuPdcoPjcnPickPockPmchPocfPoccPmcZPjcZPlcPPkcJPhcDPacCPbb5Peb2PdbyPabyPab4PWb6PVb8PSb8PTb-PQb7PLb_PJb-PJcBPGcBPGcDPFcCPCcGO-cHO-cJO7cKO3cHO6cFO5cEO0cGOzcFO7cMO4cOO2cMO3cQO0cQOycPOxcQOzcROxcSOtcPOrcQOqcOOncNOmcPOjcLOicOOccIOYcJOZcLOVcNOUcMOVcKOScKOTcHOScIORcGOPcHOQcKOMcGOOcLOMcMONcPOLcPOLcNOJcMOKcJOHcGOIcEN-b-N8b_N9cAN6b_N8cBN7cCN6cAN4cBN1b_NzcCN0cENzcFN0cINzcHNycJNwcJNwcHNtcMNncONmcQNhcHNacBNZb9NXb9NYb_NXb-NUcCNZcBNYcCNYcQNWcRNTcXNTcaNXcbNXcdNacfNackNZclNZcpNTcvNWcyNXc4Nac2Nic6Nmc6Nkc-Ndc-Ndc8Nac9Ndc_NfdDNjc_NpdBNuc_NwdANyc6N2c7N3c9N5c6N6c9N8c7ODc7OGdAOIc_OOdBOPdDOMdFOOdEORdIOTdJOTdOOUdQOYdPOcdUOddaOidbOhdcOjdgOmdgOnddOndfOqdhOpdiOsdj.N3c9N0c-N0dCN5dBN9dDN-dAN8dBN6dAN6dBN4c_N5c-N3c9.OfcHOdcIOgcMOicKOfcH.O6b_O4cCO9cCO8cEO-cHPAcFO6b_.Pjb1Pjb5Pgb6PhcCPjcCPmcEPpcCPscDPtb-Pvb-Pvb8Pwb7Pzb8P1b_P4b_P6cCP9cBQAcCP5b8P4b-P1b9P1b2Pyb3Pwb2Pxb5Prb7Pqb4Prb3Pmb4Pjb1.PSbsPQbtPTbuPVbyPVb2PabyPWbxPSbs.PpbpPmbsPkbrPibuPgbtPgbvPlbwPqbrPpbp.PJbqPHbrPKbuPMbrPJbq.dGkYdMkUdRkVdRkXdUkXdWkVdYkVdbkUdakRdckOdkkPdlkRdnkOdpkQdrkOdykMdxkCd2j-d4j_d9j9d-j-d6kAd7kBeDkAeEkMeIkOeMkNePkFeSkEeSj8eUj5eUjxeWjveVjueYjWeXjGeWjDeWjAeXjAeWjAeUi4eVi1eWi2eUiyeTileQibeRiWeQiSeLiOeIiPeFiNeGiMeAiKd-iId9iDdqiJdoiOdmiPdkiLdniFdiiEdfh_dch-dah7dXh_dQiBdPiGdLiIdHiNdCiPdDiRdCiWdDiac-iZc9ifc3ikcqipcdircUimcViicQiicNigcFiecEiccAibb-iYb7iYb2iUbuiSbriNboiNbniKbZiObWiNbViObXiQbXiYbYidbWimbYisbUiybSiwbOi2bTi8bVjBbUjDbWjEbWjIbSjNbUjRbjjVbnjTbqjabtjbbvjZbyjab5jZb7jab8jcb6jeb6jjb3jnb3jscAjyb_j0cCj3cDj6cMkDcJkHcGkHcIkIcMkDcRkFcTkBcZkEcdkCcgkCchkEcjkCcnj7ctj-c0j4c6j7dBj5dIkCdEkFdGkY.XriRXkiSXjiPXhiQXeiQXZiLXZiGXXiEXWh9XWh4XUh0XPhxXShvXThqXPhlXPhdXShbXQhVXQhNXNhLXNhJXQhHXRhCXPg_XPg5XSg1XWgzXQgpXNgnXOgjXLgdXCgbW7gjW2gmWxglWugnWrgkWpglWmgoWggoWegsWegwWbg0WXg1WVg5WbhAWghCWohLW7hkXGh2XLiCXNiMXLiNXNiRXNiVXKiYXLiaXIieXIioXHiqXEioXCiqXDiyXJi8XIjBXKjEXLjEXMjHXVjMXbjMXejLXpjQX0jYX8jZYCjdYJjcYLjZYKjXYMjSYBjQX_jIYBjFYCjGYBjDYCjCYAi-X_i_X_i-X2i_X2i9Xyi9Xwi7XtizXpixXoivXnivXgizXhi2Xgi0Xei1Xfi0XcizXeiyXcixXciwXYipXbioXailXXikXYiiXXigXbigXciiXeiiXgihXfifXiifXiidXkidXnieXoikXsilXribXriR.XgiiXgilXcioXcirXeipXeioXfiqXjipXiirXnioXqitXrisXsiqXqipXqimXlimXjijXiikXgii.WVg5WXg1Wbg0WegwWegsWggoWmgoWpglWrgkWugnWxglW2gmW7gjXCgbXLgdXMgbXJgYXIgRXLgQXLgMXPgLXPgIXTgEXTf-XRf9XPf3XIf4XGf2XBf1XAf4W9f1W6f3W4f0Wzf2WxfxWvf0Wpf0Wif2WdfzWdfsWafpWafnWZfkWTfoWRfnWOfqWLfqWJflWKflWNfcWNfYWHfaWGfTWDfVWCfTV9fTV8fPV4fOV0fSVxfGVufCVsfBVrfEVmfEVmfAVkfAVie8Vce8Vae7VUe-VIe_VIfFVFfFVDfJVAfLVCfOVCfQU_fSVAfWVDfXVBfTVFfSVFfWVHfWVGfPVIfOVNfOVWfWVXfTVTfSVUfQVSfOVNfOVVfMVWfPVbfNVffPVgfTVhfTVffUVcfSVcfVVZfVVcfZVffZVgfVVifWVhfXVkfVVjfUVlfTVmfUVpfUVlfZVmfaVpfYVrfcVofdVpffVnfiVmfhVnfiVqfhVsfeVuffVvfeVwfgVyfeV1fhV2fgV4fhV5fiV3fkV4fpV3frV2fqV1ftV8fyV_frV_fpV9fnV_fkWDflWFf0WCf6V6gCV6gJV2gPV8gWV9geWFgmWHgtWHgrWIgrWIgtWHgsWJgvWIgzWMgzWVg5.Q0ciQyckQ1cnQ3cmQ4cqQ1crQ3ctQ3cvQ7cwQ-crQ_cmQ0ci.RPcoROcsRRcvRSctRPcrRQcqRPco.RHcoRHcsRJcuRKcqRHco.REciRDckRBciRAckQ-ckQ_cnREcoREcmRHcmREci.Q8cXQ6cXQ7cdQ9ccQ7cgQ8ciRAciRBcfREcgRDcdRBcdQ8cX.R5cOR6cNSAcMSCcJSBcGSDcBSBb_SCb9SAb5R8b3R6b5R3b3Ryb4RubyRlbzRibxRfbyRabwRWbyRTbsRQbrRNbtRMbpRJbnRIbhRFbfRFbbRBbaRAbWRBbVQ9bQQ_bMQ6bEQ0bCQobDQkbBQma_Qna5Qpa5Qpa1QtayQuauQparQiaoQgakQgafQdaeQbaaQXaWQRabQRadQQacQRaVQUaSQVaNQUaLQWaIQXaAQXZ9QTZ8QTZ6QNZ4QMZ8QOZ9QIZ9QKZ6QEZ9QDZ8QGZ7QCZ5QGZ5QCZ2QAZ3QAZ5P-Z8QCZ8QDZ-QAaAQBaBQDaBQCZ_QJZ_QEaBQCaGQBaFQBaKQAaJQAaKP9aKP-aIP8aLP5aLP5aHP4aGP2aHP4aKP4aNP6aNP7aLP9aNP9aLQBaLQAaPQAaNP_aOP_aQQBaRP9aUP_aVQAaTQDaVQAaXP8aWP9aXP7aYP7aaP_abP7afP5afP6agP9aeP-agP-acQBacQAaaQCaaQCacQEaaQEaeQCaeQDaeQDafQHagQHaiQJahQFalQHanQHaoQDamQBaoP_amQBaqQGasQFauQDatQCavQCauP-atP7auP6asP3auP1auP3ayP5axP6azP5a0P6a3P2a0P2a3P4a5P2a7P5a8P6a_P2a-P6bAP3bBP4bDP2bBPzbFPybEPzbDPwbCPvbAPtbDPra_Pha7Pba0PYa0Paa3PXa3POaxPZa7Pba5Pca8Pea6Pfa6Pda9Pga8Pga_Pia-PibAPla_PnbCPpa_PpbDPubEP6bMQAbWQLbaQTbgQYbpQYbsQXbsQWbvQYbvQXbzQYbzQZb3Qab3QYb4QZb8Qbb7Qeb8QfcIQjcKQqcQQwcRQxcXQtcYQwcYQycbQ1cXQ2cYQ5cRQ8cPQ_cFRCcBRFcBRFb-RGcBRHb_RKcARLb_RLcARTcCRUcGRVcERWcFRVcGRZcGRbcIRdcGRdcHRfcGRkcHRvcERzcGR0cIRycJR0cJR5cO.QOcBQLcEQOcIQQcHQScLQScGQRcFQScDQOcB.QVb3QVb7QTb7QYb_QXb8QVb7QXb4QVb3.VddwVgdpVqdmVvdmVydtVydrV2dsV5dqV5dnV-dmWAdqWCdnWAdmWCdlWEdiWBdfV_dgWCddV_dYWAdVWGdSWHdRWLdTWNdPWMdNWRdPWRdLWTdKWRdEWFdCWCc9WFc1WIcyWFcwWJcqWGcnWHclWEciWHceWFcYWHcTWEcTWGcMV8cNV5cHV0cFVzcGVvcCVxb-Vvb-Vvb8Vsb-Vrb5Vub4Vtb2Vqb7Vmb8Vhb5Vdb8VZb8VWb7VVb4VRb3VSb7VPb8VRb9VRcCVTcCVTcHVScKVPcKVPcNVNcQVJcSVKcWVNcYVOccVSceVUchVUclVYcmVbckVdcnVccsVXcuVVc7VYc9VWdBVZdEVYdOVVdRVYdWVYdYVVdZVYdjVXdlVbdoVbdwVddw.RTgnRTgpRRgoRTgrRMguRNgyRLgzRNg3RMg4ROg3RNg6RRg8RRg9RVg-RXhARag9RZg8Rbg9Rbg7Rfg5Rfg3Rig1RggzRhgwRfgsRdgsRdgvRcgtRZgsRcgsRdgoRYgqRXgoRWgrRWgoRUgnRUgpRTgn.Q4gXQzgaQzgdQ2ghQ5ggQ6gkQ-giRAglRCgkRAghQ9ggQ-gdQ9gaQ5gbQ5ggQ4gdQ2geQ4gX.RAgWRBgbRAgcQ_gfRCghRCgeRCghRFgiRHgfRFgdRJgcRFgcRFgaRDgbREgZRAgW.Q_gRQ9gTQ8gSQ5gSQ4gWQ7gWRAgTQ_gR.RTfWRQfVROfTRRfMRZfHRbfDRafARbe_RZe-RYe3RZe1RaexRUewRJeqRJeoRLepRNekRIegRHeXRDeYQ8eWQ3eaQzeXQveZQtebQrebQmeVQneTQkeSQieOQfeNQfeLQdeKQeeIQaeGQXeHQReAQYd9QZd5QWd5QVd3QPd4QHdyP-dzP8d1P4dwP1dzPxdxPvdzPtdvPrdwPrdzPndzPldsPbdmPedjPbddPbdWPWdQPTdPPRdLPTdKPUdGPQdGPPdCPNdBPMc_POc5PKc2PJcxPEc1O_cxO6cxO3cyO1c1O0c6O3dCOtdCOtdHOpdLOtdPOtdTOwdVOvdaOsdbOsdjOydiO8dmO_dqO_dtPBdtPEdxPGdwPId0POd5POd8PPd8PPd7PRd9PTd8PWeEPYeEPZeHPdeIPmeSPueVPxeaPyeZPyebP3eeP2ehP4eiP6emQIewQQezQUe6QVe_QVfCQQfEQSfIQXfHQXfJQZfIQefIQefKQbfLQjfNQmfQQ2fSQ1fVQ7fUQ8fXQ9fWQ_fYQ-faRDfaRCfdREfcRGfZRHfaRGfaRIfXRKfZRNfYRNfaRNfYRQfaRSfaRQfZRYfaRbfYRTfW.fcpgfmpSfspGftpBfqpBfpo-fqo9foo9fvo6fxo3fto0ftouf1olf4olf7oef4ocf4oZf8oTf9oIf_oGf9oEf_oDf7oAf9n_f7n7f9n6f7n3f9n1f7n0f7nyf5nuf6ntgBn3gBnsgFnsgGnogGnmgEnmgFnlgCnmf_nff6nff6ncf8naf9nbf_nbf_ndgCnggFnegDnbgDnXf_nYgAnWf8nWf8nYf4nTf5nRf7nRf6nPf4nOf1nPf0nMf1nKf-nOf7nJfynIf2nGf3nDfynEf0nCfznAf0nBf2m_f3nAf7nAf5nAf5m8f2m9f0m7fym7fzm6fwm7fwm5f1m4f2m3fym0ftmzfxmxfxmvf0mvf2mtfymrfvmtfqmufqmrfsmrfsmpfxmpfwmnfrmnfvmjfpmjfpmlfnmjfmmkflmifimifjmnfhmpffmjfimifjmeffmffgmdfembfhmZffmXfbmdfcmgfXmgfXmcfQmffImffImUfEmPfFmNfDmKfEmHfBmGfCmDe_mBfAmDe9mFe8mEe7mGe3mGe0mIe0mEewmFevmAesl-eql-enmDelmCeimEeimHegmHegmIeemIeemKegmKejmNeimPedmReSmPePmTeGmWeAmbd7mad6mfd_mnd-mqd5mrd5mvd6mwd4myd7m2d_m3d6m6d6m8d8m_d1nDd1nHdynHdznLd0nLdwnQdwnTdunTdunXdxnXdxncd2nfd0nid3nld2nrd5nrd8nwd9nveAn2eAn7d7oBd-oCeDoJd8oNd8oSeAoVeDoSeGoTeDofeEoqeCoueGoyeFo1eHo5eEo7eIo-eJpCeNpCeNpFeOpFeRpBeVpBebpGeepGeepJeipMeppNe1pWe5pQe8pRe-pVfBpUfDpWfHpWfLpTfOpTfSpWfSpafZpdfcpg.TLffTQfbTPfYTRfYTQfRTSfQTTfITXfFTWe_Tbe8Tae4TbeyTVesTSerTOevTGeoTCenTAepS2ekS0enS1erSyetS0evSyezSwezSue2Sre0Sle2Ske3Sle8Sde6Sce2SVe0SVexSTeuSQevSOe0SJe3SBe3R-e6R4e7R2e3R1evRverRxelRuenRpekRjelRledRfeaRdebRbeZRYeaRYeXRVeVRSeYRReWRHeWRIegRNekRMeoRJeoRJeqRUewRaexRZe1RYe3RYe7Rbe_RafARbfDRZfHRRfMROfTRQfVRVfWRTfURVfPRafLRkfJRofPRyfTR4fUSAfQSLfPSafQSffTSkfTSlfUSmfSSpfSTAfXTDfbTIfcTIfeTLfdTLff.TnchTjckTmckTmcnTpcoTnch.TTckTXckTZcmTgcmThcmThcoTjcoTicjTpcgTlcYTjcRTlcRTlcPTjcQTkcLTjcKTmcITlcGTocITncKTpcJTwb_Tsb4Tsb5Tqb5Tqb3Tob4Tnb1Tpb3Tpb0Ttb1Txb0TtbyTzbzT0byTpbrTlbrTkbpTibqThblTgbnTbbhTTbcTPbbTLbXTObWTLbSTHbRTLbRTFbQTFbMTCbOS9bNS7bPS4bOS3bUS0bVS0bXS3baS2bbS2beSxbgSqbgSrbiSrblSnbySjbxSibzSgbzSebvSabtSWbvSSb0SJbzSHb1SEb1SAb3R_b5SCb9SBb_SDcBSBcKSGcLSHcOSMcTSQcSSRcVSUcWSZcWSdcYSecVSjcSSmcUSpcYSxcYSzcaSycdS2cgTAchTDcgTEcfTFcgTJcfTJchTRcdTScfTTck.MNYgMOYmMQYmMPYnMSYoMTYkMQYiMQYhMPYiMNYg.MHYLMCYQMDYTMAYXMCYYMBYZMEYaMCYaMCYcMEYcMHYZMGYcMHYdMIYbMJYeMMYZMKYYMKYVMMYWMNYUMJYRMJYOMHYL.NEYNNCYHNKYBNMX4NSX3NXXwNYXwNUXqNUXnNXXlNZXlNaXjNgXiNfXeNjXeNkXTNnXPNqXSNuXONzXPN2XNN4XHN2XFN3W_N0W9NzW4NtW6NoW1NkWvNjWqNtWmNtWkNqWhNqWfNvWhNvWfNpWZNiWXNiWUNgWSNhWRNfWRNfWONdWNNUWHNMWGNIWCNHWDNDWBNDV-NAV-NAV7M-V8M9V6M_WCM9WENHWNNJWSNHWWNLWcNNWnNHW0NBW4NBXEM_XDM_XEM7XDM2XJM6XNM_XONDXLNCXINEXFNCXENIXFNLXINLXKNPXSNMXYNFXZNFXbNEXaNAXcM6XZM4XVM5XSMzXKM0XIMyXDMxXDMwXAMvXAMwW-MuW9MwW9MvW7MtW8MuW5MwW5MtW4MwWvMyWuMxWuM0WkM5WfM-WeM8WbM9WXM6WWM8WVM6WTM2WSM1WPMyWSMxWRMuWRMtWXMoWcMcWcMXWeMWWdMWWeMUWbMQWdMNWcMPWeMNWfMPWgMOWhMMWgMMWiMPWjMNWlMLWkMJWmMNWpMLWqMLWrMJWrMDWyMCWxMDWzMFWxMHW1MJWyMKWzMLWxMLWzMLWxMPWvMUWzMZW9MaXEMYXSMWXSMUXYMSXZMTXZMRXcMNXfMKXeMIXkMOXzMMX9MJX-MNYHMLYKMKYJMJYKMJYNMOYQMTYPMTYQMVYOMYYOMcYRMdYVMiYPMnYOMpYPMqYSMwYRMxYTM1YUM2YYM4YYM5YUM8YTM9YRNEYN.LpXlLpXnLnXoLoXpLmXpLlXrLoXtLmXsLlXuLlXqLjXqLjXtLlXwLtXqLuXsLsXuLvXuLuXqLvXqLvXoLsXoLpXl.LkXhLiXlLlXnLmXlLkXjLkXh.LYXNLXXPLVXNLSXSLUXTLXXaLeXdLfXjLhXiLhXgLeXZLbXaLaXYLZXTLaXRLYXN.LvViLsVlLuVnLyVlLvVi.NcVKNbVPNgVWNhVWNiVeNoVlNrVeNpVbNqVSNnVMNoVGNlVENlVANiU_NeU2NgUrNeUqNeUnNbUoNUUkNSUnNTUrNSU0NUU0NaU-NdVFNcVK.MUVcMTVfMYVgMZVeMUVdMUVc.NSVWNQVXNSVbNTVYNSVW.MNUuMLUxMLUzMJUyMGU3MIU3MLU1MMU2MQU0MTUxMSUvMQUwMPUuMNUu.MuUUMlUWMjUZMjUdMgUgMfUnMfUqMlUsMoUwMoUzMsUyMsU0MsUyMxUxM-UoM8UdM1UWMuUU.LvTvLsTzLtT3LxTxLvTv.LpTeLlTjLmTmLrTlLrThLuTeLpTe.LXTBLUTILbTKLaTGLXTB.LMSsLKSvLLSxLOStLMSs.KjSCKfSGKjSGKjSC.LQQmLRQlLRQrLTQnLTQqLQQvLVQzLWQuLZQqLXQlLRQhLOQiLIQZLEQYLFQVK_QTK8QUK8QQK7QNK3QOK8QMK-QJK5QGK3QGK2QBKxQEKvQDKyQBK0P7KxP_KvP-KrQAKpQHKnQFKoQIKrQKKnQJKpQMKmQMKmQIKlQKKiQLKiQKKgQLKfQKKdQNKbQMKZQOKdQPKeQRKhQOKjQRKmQQKlQOKmQQKoQPKrQSKoQTKnQRKiQVKsQYKsQbKwQeKyQcK1QeK2QcK3QdK1QgK7QfK9QkK-QiLAQjLAQfLBQiLDQiLDQnLFQqLHQoLLQsLOQsLLQjLMQmLNQmLNQoLOQkLQQm.LxQRLtQULuQXLxQYL4QfL6QbL3QZL0QTLxQR.KtP1KuP5KqP4KqP1KnP3KmP7KiP3KjP_KfQCKeQGKkQHKlQFKhQFKlQBKnQCKmQEKnQCKoQDKpQBKlQAKnQAKlP_KlP9KpQAKnP8KoP9KoP8KqP9KrP7KrP9KtP6KwP8KxP7KtP1.KbPvKbPzKeP2KePzKbPv.KnPtKkPwKiPvKiP0KkPxKmPyKoPxKnPt.KBPMKAPUJ-PWJ_PdKBPfKIPeKIPcKGPbKIPZKIPVKPPOKNPHKKPBKDPAKCPEJ-PIKBPM.JeOdJjOeJqOiJsOiJoOfJhOWJcOUJZOWJYObJZOeJbOdJeOd.JPNrJKNuJNNxJPNxJQNvJRNrJPNr.b3lkb9lgb_lhcDlecKldcIlPcKlPcLlMcPlKcUlKcYlIcdlCcdk_cZk6cRk0cJk2cHk2cGkxcHkqcFklcHklcHkicDkfcAkPcDkJcGkHcJkHcMkDcDj6cCj3b_j0cAjyb3jsb3jnb6jjb6jeb8jcb7jab5jZb3jabwjZbtjbbqjabnjTbjjVbgjTbUjSbSjNbWjIbWjEbUjDbVjBbTi8bOi2bSiwbUiybYisbWimbYidbXiYbYiTbWiObViRbQiSbPiWbHiebGiZbBiVa5iTa6iIa1iIaziCa1iAath9aph-aph3anh3amh0afh3adhzaZh5ach9aah_abiEaUiHaUiJaQiLaQiVaOiZaIiaZ7iWZ2iMZziMZxiLZwiCZuiBZsiFZoiFZjiCZdiCZXh8ZRh_ZViIZTiIZTiJZNiJZJiMZGiKZDiLZEiFY_h9Y4h3Y2h9Y0h_Y1iDYyiIYyiPYtiQYqiUZJifZRilZXioZbitZhisZoitZsiuZsiyZsiuaAjBaNjIaTjWaejgahjmapj_aukFbEkVbVkabkkpbqkybtk7bsk7btlPb3lk.bUlVbVlZbZlcbUlV.ZrkBZnkDZokFZskFZukHZwkNZvkOZwkQZ2kWZ2kYZxkcZvkbZskWZqkYZqkcZpkdZrkfZrkmZwktZ0k1Z5k4Z8k9Z-k8aAk-aClFaIlHaGk2aBkuaAkmaFkjaNknaPkjaMkcaHkQaDkNZ4kFZykEZrkB.R_b5SBb2SHb1SJbzSSb0SWbvSabtSebvSgbzSibzSjbxSnbySrblSrbiSqbgSxbgS2beS2bbS3baS0bXS0bVS3bUS4bOTFbNS6a4S3akSzaqS0apSzarSwarSvavSoa1Sma8Sfa-SdbESJbJSKbKSHbLR7bJR1bGR2bIR1bNR1bKRzbIR2bGRqa_RobARna-Rma_Rka_Rka9Rga9Rea7Rga6Rga8Rha7Rja8Rka7Rla-Rna8Roa-Rqa9Roa6Rla6Rka5Rha5Rha4Rea5Rca3Rca0RbazRba2RXa2RZa4RXa6RYa3RUa1RVaxRRawRUatRSarRSaoRUapRVamRTalRUaiRSahRSaeRPacRQaYRPaYROaaRMaZRIaRREaORDaHQ9aJQ6aGQ4Z9Q5Z0Q4ZyQ0ZyQzZtQ1ZpQ5ZoQ7ZfQ1ZgQ1ZiQzZlQ1ZmQzZlQyZoQwZmQwZnQsZoQqZlQqZoQjZiQgZkQeZjQaZpQWZpQYZnQTZnQTZlQRZkQSZoQQZpQTZpQSZqQUZuQVZvQUZwQYZ1QaZzQZZ2QaZ2QaZ3QZZ3QZZ6QTZ6QTZ8QXZ9QXaAQWaIQUaLQVaNQUaSQRaVQPaaQRadQRabQXaWQbaaQdaeQgafQgakQiaoQparQuauQtayQpa1Qpa5Qna5Qma_QkbBQobDQ0bCQ6bEQ_bMQ9bQRBbVRAbWRBbaRFbbRFbfRIbhRJbnRMbpRNbtRQbrRTbsRWbyRabwRfbyRibxRlbzRubyRyb4R3b3R5b5R8b3R_b5.QHZcQIZfQGZgQIZjQKZhQKZeQHZc.PBZiO-ZgO_ZeO9ZfO9ZbO6ZdO3ZXO1ZYO0ZUOyZVOzZTO1ZUO0ZROxZOOuZNOrZHOrZDOuZEOuZCOwZBOsY9OqY-OrY_OoY_OoY6OnY5OpY7OpY5OqY5OqY7OrY4OoY4OsY3OnY1OlYsOjYsOgYlOUX0OVX1OTXzOSXnOWXjOTXaOUXWOSXVOUXQOPXLOOXGONXIOMXFOLXEOLW-OKW_OKW-OLW7OJW5OKW0OFWvOHWrOEWrODWuN9WtN7WwN8WzN6WzN4W3NzW4N0W9N3W_N3XBN2XFN4XHN2XNNzXPNuXONqXSNnXPNkXTNjXeNfXeNgXiNaXjNZXlNXXlNUXnNUXqNYXwNXXwNSX3NMX4NKYBNCYHNCYKNFYONGYMNOYMNQYNNSYMNYYRNbYPNfYPNfYRNjYWNoYUNtYUNsYaNpYdNpYfNmYgNnYlNqYlNuYrNqYvNpY1NmY1NkY5NiZBNkZENkZINmZJNnZNNtZMNvZQNuZUNxZZN1ZYN1ZeN7ZiN7ZnN-ZtOGZuOJZqOVZuOZZpOYZmObZkOfZjOhZmOuZmOxZuO0ZuO3ZsO6ZtO-ZsO9ZhPBZi.bLfmbOfmbQfjbUfjbWfdbbfebnfbbufTbvfQbwfQbxfSbvfYbxfbbxfXbzfZbtfebufgbyfdbyffb1ficEfbcFfYcIfWcIfUcOfVcRfTcRfQcNfUcPfRcNfQcNfScLfPcMfRcKfScLfPcJfQcKfOcHfNcGfPcGfMcAfLcAfJcEfJcDfIcEfJcFfGcHfHcEfCcAfDcCfDcAfCcAfAcDfAcCe_cDe-cDe6b_e5cAe4cAe5cDe5cAe0cCe1cEezcDe1cFe1cHewcLewcNevcKetcJeucLercJeqcKepcHepcDemcFegb-egb-ejcAejb_emb9encAeqb9erb5ewb6e0b4e0b3e2bxe2bwe0bwe2bre3bge2bXe0bMetbLembMehbOegbLehbIegbAeha_eka7eoa6eva9eza-e5a9fCazfCa2fJa_fNbBfRbGfRbJfUbLffbJfkbLfm'.split('.')){
+ const num=i=>chars.indexOf(part[i])*64+chars.indexOf(part[i+1]);
+ for(let i=0;i<part.length;i+=4){
+ const xy=project(20.42274033+num(i+2)*.00754113134,122.93349315+num(i)*.00931694348);
+ if(i)coast.lineTo(...xy);else coast.moveTo(...xy)
+ }coast.closePath()
+}
+let labs=[],results=[],selected=null,width,height,z,cx,cy,startZoom;
+const shown=()=>selected||results;
+function parse(md){
+ let org='',rows=[];
+ for(const line of md.split(/\r?\n/)){
+ if(line.startsWith('## 掲載基準'))break;
+ if(line.startsWith('### ')){org=line.slice(4).trim();continue}
+ if(!org||!line.startsWith('- ['))continue;
+ const m=line.match(/^- (.+?\))（(.+?)）｜(.+)$/);
+ if(!m)continue;
+ const links=Array.from(m[1].matchAll(/\[([^\]]+)\]\((https?:\/\/[^)]+)\)/g),x=>[x[1],x[2]]);
+ if(!links.length)continue;
+ const who=m[2],topics=m[3].replace(/\[([^\]]+)\]\([^)]+\)/g,'$1');
+ const site=lookup.get(norm(org+'|'+who.split('・')[0]));
+ const kind=/大学$|高等専門学校$/.test(org)?'大学・高専':'研究機関';
+ const text=norm([org,who,topics,...links.map(l=>l[0]),site?.pref,site?.name].join(' '));
+ rows.push({org,links,who,topics,site,kind,text})
+ }
+ if(!rows.length)throw Error('README');
+ return rows
+}
+function fit(rows){
+ const xy=rows.filter(l=>l.site).map(l=>l.site.xy);
+ if(!xy.length){xy.push(project(45.7,146.1),project(25.7,126.8))}
+ const x=xy.map(p=>p[0]),y=xy.map(p=>p[1]);
+ const bounds=v=>[Math.min(...v),Math.max(...v)];
+ const [l,r]=bounds(x),[t,b]=bounds(y);
+ cx=(l+r)/2;cy=(t+b)/2;
+ z=Math.min(12,Math.log2(Math.min((width-86)/(r-l),(height-88)/(b-t))));
+ if(!rows.length)startZoom=z;
+ draw()
+}
+function toPixel(x,y){return [(x-cx)*2**z+width/2,(y-cy)*2**z+height/2]}
+function zoom(delta,x=width/2,y=height/2){
+ const next=Math.max(startZoom,Math.min(15,z+delta));
+ if(next===startZoom)return fit([]);
+ cx+=(x-width/2)*(2**-z-2**-next);cy+=(y-height/2)*(2**-z-2**-next);z=next;draw()
+}
+function base(){
+ const scale=2**z,ratio=canvas.width/width;
+ ctx.setTransform(ratio,0,0,ratio,0,0);ctx.clearRect(0,0,width,height);
+ ctx.save();ctx.translate(width/2,height/2);ctx.scale(scale,scale);ctx.translate(-cx,-cy);
+ ctx.fillStyle='#f9faf3';ctx.strokeStyle='#a8c4cc';ctx.lineWidth=.85/scale;
+ ctx.fill(coast);ctx.stroke(coast);ctx.restore();
+ if(z<7){
+ ctx.fillStyle='#618495';ctx.font='bold 12px system-ui';ctx.textAlign='center';
+ for(const [t,y,x] of [['北海道',44.6,142.15],['東北',39.5,143.5],['関東',35.7,142.8],['中部',38.1,136.4],['近畿',33.1,136.4],['中国',36.6,131.8],['四国',32.3,133.7],['九州',32.1,128.4],['沖縄',26.4,130.3]])ctx.fillText(t,...toPixel(...project(y,x)))
+ }
+ const layer=$('tiles'),keep=new Set();
+ if(z>=7){
+ const level=Math.floor(z),tile=256*2**(z-level),[a,b]=toPixel(0,0);
+ for(let x=Math.floor(-a/tile);x<(width-a)/tile;x++)for(let y=Math.floor(-b/tile);y<(height-b)/tile;y++){
+ const id='t'+level+'-'+x+'-'+y;keep.add(id);
+ let img=$(id);
+ if(!img){img=el('img');img.alt='';img.id=id;img.onerror=()=>img.hidden=true;img.src='https://cyberjapandata.gsi.go.jp/xyz/pale/'+level+'/'+x+'/'+y+'.png';layer.append(img)}
+ img.style.cssText='left:'+Math.floor(a+x*tile)+'px;top:'+Math.floor(b+y*tile)+'px;width:'+Math.ceil(tile+0.5)+'px;height:'+Math.ceil(tile+0.5)+'px'
+ }}
+ for(const img of [...layer.children])if(!keep.has(img.id))img.remove()
+}
+function draw(){
+ base();
+ const groups=[];
+ for(const row of results){
+ if(!row.site)continue;
+ const [x,y]=toPixel(...row.site.xy);
+ if(x< -24||x>width+24||y< -24||y>height+24)continue;
+ let g=groups.find(g=>Math.hypot(g.x-x,g.y-y)<(width<500?32:41));
+ if(!g){g={x,y,rows:[]};groups.push(g)}
+ g.rows.push(row);g.x+=(x-g.x)/g.rows.length;g.y+=(y-g.y)/g.rows.length;
+ }
+ const pins=$('pins');pins.replaceChildren();
+ for(const {x,y,rows} of groups){
+ const n=rows.length,active=selected&&rows.some(r=>selected.includes(r));
+ const btn=el('button','pin'+(n>=10?' large':'')+(active?' active':'')+(rows.every(r=>r.site.approx)?' approx':''),n);
+ const size=Math.min(width<500?31:40,23+Math.log2(n)*2.7);
+ btn.style.cssText='--s:'+size+'px;left:'+x+'px;top:'+y+'px';
+ const places=[...new Set(rows.map(r=>r.site.pref+' '+r.site.name))];
+ const label=places.length===1?places[0]:[...new Set(rows.map(r=>r.site.pref))].slice(0,2).join('・')+' 周辺';
+ btn.setAttribute('aria-label',label+' '+n+'件');
+ const tip=el('span','',label);btn.append(tip);
+ if(x<110)tip.style.transform='translateX(-10%)';else if(x>width-110)tip.style.transform='translateX(-90%)';
+ if(y<55){tip.style.top='110%';tip.style.bottom='auto'}
+ btn.onclick=()=>{selectRows(rows,label);if(n>1&&z>=12&&places.length>1)zoom(1)};
+ pins.append(btn)
+ }
+}
+function selectRows(rows,label){
+ selected=rows;$('scope').textContent=label+'　×';render();fit(rows);
+ if(innerWidth<=850)map.scrollIntoView({block:'start'})
+}
+function render(){
+ const rows=shown(),list=$('list');list.replaceChildren();
+ $('scope').style.display=selected?'inline-block':'none';
+ $('count').textContent=new Set(rows.map(r=>r.org)).size+'機関　'+rows.length+'件';
+ if(!rows.length)list.append(el('p','empty','該当する研究室がありません。検索語や地域を変更してください。'));
+ for(const r of rows){
+ const card=el('article');card.append(el('div','org',r.org));
+ for(const [title,href] of r.links){
+ const a=el('a','',title);a.target='_blank';a.rel='noopener noreferrer';a.href=href;card.append(a)
+ }
+ card.append(el('div','who',r.who),el('div','topics',r.topics));
+ if(r.site){
+ const s=r.site,label=s.pref+'　'+s.name+(s.approx?'（推定）':'');
+ const btn=el('button','location','◎ '+label);
+ btn.title='この拠点を地図で表示';
+ btn.onclick=()=>{selectRows(results.filter(l=>l.site?.xy.join()===s.xy.join()),label);map.scrollIntoView({block:'nearest'})};
+ card.append(btn)
+ }else card.append(el('div','unknown','位置未登録'));
+ list.append(card)
+ }
+ list.scrollTop=0
+}
+function search(){
+ const words=$('query').value.trim().split(/\s+/).map(norm),p=$('pref').value,k=$('kind').value;
+ results=labs.filter(r=>(!k||k===r.kind)&&(!p||(r.site?.pref||'位置未登録')===p)&&words.every(w=>r.text.includes(w)));
+ selected=null;render();fit(words[0]||p||k?results:[])
+}
+$('query').oninput=$('kind').onchange=$('pref').onchange=search;
+$('reset').onclick=()=>{$('query').value=$('kind').value=$('pref').value='';search()};
+$('scope').onclick=search;
+$('home').onclick=()=>{selected=null;render();fit([])};
+$('plus').onclick=()=>zoom(1);$('minus').onclick=()=>zoom(-1);
+const surface=$('surface'),touches=new Map();
+surface.onpointerdown=e=>{surface.setPointerCapture(e.pointerId);touches.set(e.pointerId,e)};
+surface.onpointerup=surface.onpointercancel=surface.onlostpointercapture=e=>touches.delete(e.pointerId);
+surface.onpointermove=e=>{
+ const prev=touches.get(e.pointerId);if(!prev)return;
+ touches.set(e.pointerId,e);
+ if(touches.size===2){
+ const other=[...touches.values()].find(p=>p!==e),dist=p=>Math.hypot(other.clientX-p.clientX,other.clientY-p.clientY);
+ if(dist(e)&&dist(prev))zoom(Math.log2(dist(e)/dist(prev)),(other.offsetX+e.offsetX)/2,(other.offsetY+e.offsetY)/2)
+ }else{
+ cx-=(e.clientX-prev.clientX)/2**z;cy-=(e.clientY-prev.clientY)/2**z;
+ cx=Math.max(project(0,121)[0],Math.min(project(0,150)[0],cx));cy=Math.max(project(47,0)[1],Math.min(project(23,0)[1],cy));draw()
+ }};
+map.addEventListener('wheel',e=>{e.preventDefault();const b=map.getBoundingClientRect();zoom(-Math.sign(e.deltaY)*.5,e.clientX-b.left,e.clientY-b.top)},{passive:false});
+function resize(){
+ width=map.clientWidth;height=map.clientHeight;canvas.width=width*devicePixelRatio;canvas.height=height*devicePixelRatio;
+ fit([]);if(selected||results.length!==labs.length||$('query').value)fit(shown())
+}
+resize();new ResizeObserver(resize).observe(map);
+async function load(){
+ for(const url of ['https://raw.githubusercontent.com/tonets/bioinfolabs/main/README.md','https://api.github.com/repos/tonets/bioinfolabs/readme']){
+ try{
+ const res=await fetch(url,{headers:{Accept:'application/vnd.github.raw+json'},signal:AbortSignal.timeout(9000)});
+ if(!res.ok)continue;
+ const md=await res.text();labs=parse(md);
+ for(const p of [...prefectures,'位置未登録'])if(labs.some(r=>(r.site?.pref||'位置未登録')===p))$('pref').add(new Option(p,p));
+ $('date').textContent='README 更新日 '+(md.match(/最終更新\s*([\d-]+)/)?.[1]||'—');
+ search();return
+ }catch(err){console.warn(err)}
+ }
+ $('list').textContent='READMEを取得できませんでした。再読み込みするか、上部のGitHubから一覧をご覧ください。'
+}
+load();
+</script>
+</body>
+</html>
