@@ -2,7 +2,7 @@
 
 国内の大学・高等専門学校・研究機関で、バイオインフォマティクス（生命情報科学・生物情報科学）、計算生物学、医療AIに取り組む研究室のリンク集です。進学先や共同研究先を探す際にご活用ください。
 
-133機関 ／ 研究室・研究グループ 418件 ／ 最終更新 2026-12-30
+135機関 ／ 研究室・研究グループ 429件 ／ 最終更新 2026-12-30
 
 [日本地図から研究室を探す](https://tonets.github.io/bioinfolabs/)
 
@@ -11,6 +11,7 @@
 | 分野・手法 | 検索キーワード |
 | --- | --- |
 | ゲノム・遺伝 | [ゲノム](https://tonets.github.io/bioinfolabs/?q=ゲノム) ・ [GWAS](https://tonets.github.io/bioinfolabs/?q=GWAS) ・ [メタゲノム](https://tonets.github.io/bioinfolabs/?q=メタゲノム) ・ [進化](https://tonets.github.io/bioinfolabs/?q=進化) |
+| 海洋・水産 | [海洋生物](https://tonets.github.io/bioinfolabs/?q=海洋生物) ・ [環境DNA](https://tonets.github.io/bioinfolabs/?q=環境DNA) ・ [水産](https://tonets.github.io/bioinfolabs/?q=水産) ・ [海藻](https://tonets.github.io/bioinfolabs/?q=海藻) ・ [サンゴ](https://tonets.github.io/bioinfolabs/?q=サンゴ) |
 | 分子・細胞 | [RNA](https://tonets.github.io/bioinfolabs/?q=RNA) ・ [タンパク質](https://tonets.github.io/bioinfolabs/?q=タンパク質) ・ [シングルセル](https://tonets.github.io/bioinfolabs/?q=シングルセル) ・ [オミクス](https://tonets.github.io/bioinfolabs/?q=オミクス) |
 | 構造・創薬 | [構造](https://tonets.github.io/bioinfolabs/?q=構造) ・ [分子動力学](https://tonets.github.io/bioinfolabs/?q=分子動力学) ・ [創薬](https://tonets.github.io/bioinfolabs/?q=創薬) |
 | 相互作用（細胞・タンパク質） | [細胞間](https://tonets.github.io/bioinfolabs/?q=cell-cell) ・ [タンパク質間（PPI）](https://tonets.github.io/bioinfolabs/?q=protein-protein) ・ [タンパク質–ペプチド](https://tonets.github.io/bioinfolabs/?q=protein-peptide) ・ [抗体–抗原](https://tonets.github.io/bioinfolabs/?q=antibody-antigen) |
@@ -28,11 +29,11 @@
 
 〔さ行〕 [埼玉大学](https://tonets.github.io/bioinfolabs/?org=埼玉大学) ・ [佐賀大学](https://tonets.github.io/bioinfolabs/?org=佐賀大学) ・ [札幌医科大学](https://tonets.github.io/bioinfolabs/?org=札幌医科大学) ・ [産業技術総合研究所](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人産業技術総合研究所) ・ [滋賀医科大学](https://tonets.github.io/bioinfolabs/?org=滋賀医科大学) ・ [静岡県立静岡がんセンター](https://tonets.github.io/bioinfolabs/?org=静岡県立静岡がんセンター) ・ [静岡大学](https://tonets.github.io/bioinfolabs/?org=静岡大学) ・ [実中研](https://tonets.github.io/bioinfolabs/?org=公益財団法人実中研（旧称：公益財団法人実験動物中央研究所）) ・ [島根大学](https://tonets.github.io/bioinfolabs/?org=島根大学) ・ [順天堂大学](https://tonets.github.io/bioinfolabs/?org=順天堂大学) ・ [城西大学](https://tonets.github.io/bioinfolabs/?org=城西大学) ・ [信州大学](https://tonets.github.io/bioinfolabs/?org=信州大学) ・ [森林研究・整備機構 森林総合研究所](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人森林研究・整備機構%20森林総合研究所) ・ [水産研究・教育機構 水産資源研究所](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人水産研究・教育機構%20水産資源研究所) ・ [生理学研究所](https://tonets.github.io/bioinfolabs/?org=大学共同利用機関法人自然科学研究機構%20生理学研究所) ・ [摂南大学](https://tonets.github.io/bioinfolabs/?org=摂南大学) ・ [創価大学](https://tonets.github.io/bioinfolabs/?org=創価大学)
 
-〔た行〕 [千葉工業大学](https://tonets.github.io/bioinfolabs/?org=千葉工業大学) ・ [千葉大学](https://tonets.github.io/bioinfolabs/?org=千葉大学) ・ [中央大学](https://tonets.github.io/bioinfolabs/?org=中央大学) ・ [筑波大学](https://tonets.github.io/bioinfolabs/?org=筑波大学) ・ [データサイエンス共同利用基盤施設](https://tonets.github.io/bioinfolabs/?org=大学共同利用機関法人情報・システム研究機構%20データサイエンス共同利用基盤施設) ・ [東海大学](https://tonets.github.io/bioinfolabs/?org=東海大学) ・ [東京医科大学](https://tonets.github.io/bioinfolabs/?org=東京医科大学) ・ [東京科学大学](https://tonets.github.io/bioinfolabs/?org=東京科学大学) ・ [東京大学](https://tonets.github.io/bioinfolabs/?org=東京大学) ・ [東京電機大学](https://tonets.github.io/bioinfolabs/?org=東京電機大学) ・ [東京都医学総合研究所](https://tonets.github.io/bioinfolabs/?org=公益財団法人東京都医学総合研究所) ・ [東京都立大学](https://tonets.github.io/bioinfolabs/?org=東京都立大学) ・ [東京農業大学](https://tonets.github.io/bioinfolabs/?org=東京農業大学) ・ [東京農工大学](https://tonets.github.io/bioinfolabs/?org=東京農工大学) ・ [東京薬科大学](https://tonets.github.io/bioinfolabs/?org=東京薬科大学) ・ [東京理科大学](https://tonets.github.io/bioinfolabs/?org=東京理科大学) ・ [統計数理研究所](https://tonets.github.io/bioinfolabs/?org=大学共同利用機関法人情報・システム研究機構%20統計数理研究所) ・ [東邦大学](https://tonets.github.io/bioinfolabs/?org=東邦大学) ・ [東北医科薬科大学](https://tonets.github.io/bioinfolabs/?org=東北医科薬科大学) ・ [東北大学](https://tonets.github.io/bioinfolabs/?org=東北大学) ・ [徳島大学](https://tonets.github.io/bioinfolabs/?org=徳島大学) ・ [鳥取大学](https://tonets.github.io/bioinfolabs/?org=鳥取大学) ・ [富山大学](https://tonets.github.io/bioinfolabs/?org=富山大学) ・ [豊橋技術科学大学](https://tonets.github.io/bioinfolabs/?org=豊橋技術科学大学)
+〔た行〕 [千葉工業大学](https://tonets.github.io/bioinfolabs/?org=千葉工業大学) ・ [千葉大学](https://tonets.github.io/bioinfolabs/?org=千葉大学) ・ [中央大学](https://tonets.github.io/bioinfolabs/?org=中央大学) ・ [筑波大学](https://tonets.github.io/bioinfolabs/?org=筑波大学) ・ [データサイエンス共同利用基盤施設](https://tonets.github.io/bioinfolabs/?org=大学共同利用機関法人情報・システム研究機構%20データサイエンス共同利用基盤施設) ・ [東海大学](https://tonets.github.io/bioinfolabs/?org=東海大学) ・ [東京医科大学](https://tonets.github.io/bioinfolabs/?org=東京医科大学) ・ [東京海洋大学](https://tonets.github.io/bioinfolabs/?org=東京海洋大学) ・ [東京科学大学](https://tonets.github.io/bioinfolabs/?org=東京科学大学) ・ [東京大学](https://tonets.github.io/bioinfolabs/?org=東京大学) ・ [東京電機大学](https://tonets.github.io/bioinfolabs/?org=東京電機大学) ・ [東京都医学総合研究所](https://tonets.github.io/bioinfolabs/?org=公益財団法人東京都医学総合研究所) ・ [東京都立大学](https://tonets.github.io/bioinfolabs/?org=東京都立大学) ・ [東京農業大学](https://tonets.github.io/bioinfolabs/?org=東京農業大学) ・ [東京農工大学](https://tonets.github.io/bioinfolabs/?org=東京農工大学) ・ [東京薬科大学](https://tonets.github.io/bioinfolabs/?org=東京薬科大学) ・ [東京理科大学](https://tonets.github.io/bioinfolabs/?org=東京理科大学) ・ [統計数理研究所](https://tonets.github.io/bioinfolabs/?org=大学共同利用機関法人情報・システム研究機構%20統計数理研究所) ・ [東邦大学](https://tonets.github.io/bioinfolabs/?org=東邦大学) ・ [東北医科薬科大学](https://tonets.github.io/bioinfolabs/?org=東北医科薬科大学) ・ [東北大学](https://tonets.github.io/bioinfolabs/?org=東北大学) ・ [徳島大学](https://tonets.github.io/bioinfolabs/?org=徳島大学) ・ [鳥取大学](https://tonets.github.io/bioinfolabs/?org=鳥取大学) ・ [富山大学](https://tonets.github.io/bioinfolabs/?org=富山大学) ・ [豊橋技術科学大学](https://tonets.github.io/bioinfolabs/?org=豊橋技術科学大学)
 
 〔な行〕 [長崎大学](https://tonets.github.io/bioinfolabs/?org=長崎大学) ・ [長浜バイオ大学](https://tonets.github.io/bioinfolabs/?org=長浜バイオ大学) ・ [名古屋工業大学](https://tonets.github.io/bioinfolabs/?org=名古屋工業大学) ・ [名古屋大学](https://tonets.github.io/bioinfolabs/?org=名古屋大学) ・ [ナノ医療イノベーションセンター（iCONM）](https://tonets.github.io/bioinfolabs/?org=公益財団法人川崎市産業振興財団%20ナノ医療イノベーションセンター（iCONM）) ・ [奈良先端科学技術大学院大学](https://tonets.github.io/bioinfolabs/?org=奈良先端科学技術大学院大学) ・ [新潟大学](https://tonets.github.io/bioinfolabs/?org=新潟大学) ・ [日本大学](https://tonets.github.io/bioinfolabs/?org=日本大学) ・ [農業・食品産業技術総合研究機構（農研機構）](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人農業・食品産業技術総合研究機構（農研機構）)
 
-〔は行〕 [浜松医科大学](https://tonets.github.io/bioinfolabs/?org=浜松医科大学) ・ [兵庫県立大学](https://tonets.github.io/bioinfolabs/?org=兵庫県立大学) ・ [弘前大学](https://tonets.github.io/bioinfolabs/?org=弘前大学) ・ [広島大学](https://tonets.github.io/bioinfolabs/?org=広島大学) ・ [福井大学](https://tonets.github.io/bioinfolabs/?org=福井大学) ・ [藤田医科大学](https://tonets.github.io/bioinfolabs/?org=藤田医科大学) ・ [物質・材料研究機構（NIMS）](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人物質・材料研究機構（NIMS）) ・ [分子科学研究所](https://tonets.github.io/bioinfolabs/?org=大学共同利用機関法人自然科学研究機構%20分子科学研究所) ・ [放射線影響研究所](https://tonets.github.io/bioinfolabs/?org=公益財団法人放射線影響研究所) ・ [北陸先端科学技術大学院大学](https://tonets.github.io/bioinfolabs/?org=北陸先端科学技術大学院大学) ・ [星薬科大学](https://tonets.github.io/bioinfolabs/?org=星薬科大学) ・ [北海道大学](https://tonets.github.io/bioinfolabs/?org=北海道大学)
+〔は行〕 [浜松医科大学](https://tonets.github.io/bioinfolabs/?org=浜松医科大学) ・ [兵庫県立大学](https://tonets.github.io/bioinfolabs/?org=兵庫県立大学) ・ [弘前大学](https://tonets.github.io/bioinfolabs/?org=弘前大学) ・ [広島大学](https://tonets.github.io/bioinfolabs/?org=広島大学) ・ [福井県立大学](https://tonets.github.io/bioinfolabs/?org=福井県立大学) ・ [福井大学](https://tonets.github.io/bioinfolabs/?org=福井大学) ・ [藤田医科大学](https://tonets.github.io/bioinfolabs/?org=藤田医科大学) ・ [物質・材料研究機構（NIMS）](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人物質・材料研究機構（NIMS）) ・ [分子科学研究所](https://tonets.github.io/bioinfolabs/?org=大学共同利用機関法人自然科学研究機構%20分子科学研究所) ・ [放射線影響研究所](https://tonets.github.io/bioinfolabs/?org=公益財団法人放射線影響研究所) ・ [北陸先端科学技術大学院大学](https://tonets.github.io/bioinfolabs/?org=北陸先端科学技術大学院大学) ・ [星薬科大学](https://tonets.github.io/bioinfolabs/?org=星薬科大学) ・ [北海道大学](https://tonets.github.io/bioinfolabs/?org=北海道大学)
 
 〔ま行〕 [三重大学](https://tonets.github.io/bioinfolabs/?org=三重大学) ・ [宮崎大学](https://tonets.github.io/bioinfolabs/?org=宮崎大学) ・ [室蘭工業大学](https://tonets.github.io/bioinfolabs/?org=室蘭工業大学) ・ [明治大学](https://tonets.github.io/bioinfolabs/?org=明治大学) ・ [明治薬科大学](https://tonets.github.io/bioinfolabs/?org=明治薬科大学) ・ [名城大学](https://tonets.github.io/bioinfolabs/?org=名城大学)
 
@@ -313,6 +314,7 @@
 ### 神戸大学
 
 - [農学研究科 生物化学研究室 林グループ](https://www.lab.kobe-u.ac.jp/ans-biologicalchemistry/research_13.html)（林大輝）｜脂質関連タンパク質の機能解析、分子動力学シミュレーション、タンパク質–脂質相互作用（ホスホリパーゼA2の基質特異性）
+- [人間発達環境学研究科 源研究室](https://www2.kobe-u.ac.jp/~minamoto/)（源利文）｜環境DNA分析手法の開発、海域・淡水域の生物多様性解析
 
 ### 大学共同利用機関法人情報・システム研究機構 国立遺伝学研究所
 
@@ -430,7 +432,7 @@
 
 ### 島根大学
 
-- [生物資源科学部 隠岐臨海実験所 吉田研究室](https://www.ipc.shimane-u.ac.jp/ercbr/jikkenjo/introduction/)（吉田真明）｜進化ゲノム生物学、環境DNA解析、軟体動物の比較ゲノム
+- [生物資源科学部 隠岐臨海実験所 吉田研究室](https://www.ipc.shimane-u.ac.jp/ercbr/jikkenjo/introduction/)（吉田真明）｜進化ゲノム生物学、環境DNA解析、海産軟体動物の比較ゲノム
 
 ### 順天堂大学
 
@@ -502,6 +504,12 @@
 
 - [医学部 分子病理学分野](https://www.tokyo-med.ac.jp/med/course/12.html)（黒田雅彦）｜医療AI、病理画像による診断支援、がんの再発予測
 
+### 東京海洋大学
+
+- [学術研究院 海洋生物資源学部門 坂本研究室](https://www2.kaiyodai.ac.jp/~takashis/)（坂本崇）｜魚類のゲノム解析、量的形質遺伝子座（QTL）解析、耐病性の分子育種
+- [学術研究院 海洋生物資源学部門 ゲノム科学研究室](https://www2.kaiyodai.ac.jp/~h-kondo/genome/index.html)（廣野育生・近藤秀裕・小祝敬一郎）｜魚介類の免疫応答、養殖魚介類の病原微生物のゲノム解析
+- [水圏生物生産工学研究所](https://mss.kaiyodai.ac.jp/multidatabases/multidatabase_contents/detail/238/ce40cfd2521c6f880ab7e13e77dab006?frame_id=295)（川戸智）｜クルマエビと病原微生物のゲノム解析、遺伝的多様性と進化
+
 ### 東京科学大学
 
 - [情報理工学院 石田研究室](https://www.cb.cs.titech.ac.jp/)（石田貴士）｜タンパク質構造予測、タンパク質間相互作用予測、計算創薬、生命科学への機械学習の応用
@@ -553,6 +561,8 @@
 - [理学系研究科 生物科学専攻 多細胞秩序形成学研究室（杉村研究室）](https://www.bs.s.u-tokyo.ac.jp/labs/sugimura/)（杉村薫）｜多細胞集団の力学推定、形態形成の理論モデリング、細胞間相互作用の力学解析
 - [理学系研究科 生物科学専攻 豊島研究室](https://www.bs.s.u-tokyo.ac.jp/~toyoshimalab/index.html)（豊島有）｜線虫の神経回路のシステム生物学、全脳イメージングと数理シミュレーション
 - [理学系研究科 生物科学専攻 進化人類学研究室（井原研究室）](https://www.bs.s.u-tokyo.ac.jp/labs/ihara/)（井原泰雄）｜ヒトの行動と文化の進化に関する数理モデル
+- [大気海洋研究所 海洋生命科学部門 分子海洋生物学グループ](https://darwin.aori.u-tokyo.ac.jp/)（井上広滋・新里宙也・井上潤）｜サンゴのゲノム解析、サンゴ礁のマルチオミクス、海洋生物の分子進化
+- [大気海洋研究所 海洋生態系科学部門 吉澤グループ](https://genedynamics.aori.u-tokyo.ac.jp/vision/)（吉澤晋）｜海洋微生物・海洋ウイルスのメタゲノム解析、環境DNA解析
 
 ### 東京電機大学
 
@@ -614,6 +624,8 @@
 - [医学系研究科 環境遺伝医学総合研究センター 分子疫学分野](https://www.med.tohoku.ac.jp/lab/610/)（栗山進一・小原拓・大類真嗣）｜ゲノム・オミクス情報を用いた遺伝要因と環境要因の相互作用の解析
 - [医学系研究科附属創生応用医学研究センター 医学AI研究戦略コアセンター](https://www.art.med.tohoku.ac.jp/ai_platform/ap_cc_03.html)（田宮元）｜医療AI、ゲノム情報を用いた疾患発症リスク予測
 - [医学系研究科附属創生応用医学研究センター 医用画像コアセンター](https://www.art.med.tohoku.ac.jp/ai_applied/aa_cc_01.html)（植田琢也）｜医療AI、医用画像と臨床情報の統合、乳腺疾患の画像診断
+- [生命科学研究科 海洋生物多様性分野 近藤研究室](https://www.lifesci.tohoku.ac.jp/research/teacher/detail.html?id=45574)（近藤倫生）｜環境DNAによる生物多様性解析、魚類の分布データベース（ANEMONE DB）
+- [農学研究科 水産資源生態学分野](https://www.agri.tohoku.ac.jp/jp/laboratory/lfbe/)（片山知史・村上弘章）｜環境DNAによる海産魚の資源量推定、回遊生態の解析
 
 ### 徳島大学
 
@@ -712,6 +724,11 @@
 - [統合生命科学研究科 複雑系生命数理研究室（藤本研究室）](https://home.hiroshima-u.ac.jp/kfjmt/)（藤本仰一）｜形態形成や遺伝子発現の数理モデル、細胞・組織の動態解析
 - [原爆放射線医科学研究所 分子疫学研究分野](https://www.hiroshima-u.ac.jp/rbm/research/lab/Molecular_Epidemiology)（久米広大）｜神経遺伝学、神経変性疾患
 
+### 福井県立大学
+
+- [海洋生物資源学部 先端増養殖科学科 海洋ゲノミクス研究室](https://fpu-ocean-genomics-lab.studio.site/)（西辻光希）｜海藻・サンゴのゲノム解析、環境DNA解析
+- [海洋生物資源学部 先端増養殖科学科 水産育種学研究室](https://www.fpu.ac.jp/faculty_members/d154452.html)（奥澤公一）｜養殖魚のゲノム情報を用いた選抜育種、成長・耐病性の遺伝的改良
+
 ### 福井大学
 
 - [子どものこころの発達研究センター 情動認知発達学領域](https://rccmd.med.u-fukui.ac.jp/ugscd/research/)（水野賀史）｜脳MRI・遺伝子情報の統合解析、神経発達症のバイオマーカー探索
@@ -756,6 +773,7 @@
 - [人獣共通感染症国際共同研究所 バイオインフォマティクス部門](https://www.czc.hokudai.ac.jp/bioinform/)（伊藤公人・大森亮介）｜感染症の数理モデル、分子進化、疫学
 - [北海道大学病院 医療AI研究開発センター](https://ai.huhp.hokudai.ac.jp/overview/)（工藤與亮・小笠原克彦）｜医療AI、ゲノム医療、画像診断支援、手術支援
 - [生命科学院 生命科学専攻 数理生物学研究室](https://life.sci.hokudai.ac.jp/tl/lab/mathematical-biology)（中岡慎治）｜システム生物学、微生物生態系の数理モデリング、マルチオミクス解析
+- [水産科学研究院 海洋生物資源科学部門 海洋共生学講座](https://www2.fish.hokudai.ac.jp/faculty-member/akita-shingo/)（秋田晋吾）｜海藻の集団遺伝解析、褐藻類の種多様性、コンブの分子系統分類
 
 ## ま行
 
