@@ -2,7 +2,7 @@
 
 国内の大学・高等専門学校・研究機関で、バイオインフォマティクス（生命情報科学・生物情報科学）、計算生物学、医療AIに取り組む研究室のリンク集です。進学先や共同研究先を探す際にご活用ください。
 
-136機関 ／ 研究室・研究グループ 448件 ／ 最終更新 2026-12-30
+136機関 ／ 研究室・研究グループ 449件 ／ 最終更新 2026-12-30
 
 [日本地図から研究室を探す](https://tonets.github.io/bioinfolabs/)
 
@@ -682,6 +682,7 @@
 - [情報学研究科 山西研究室](https://yamanishi.cs.i.nagoya-u.ac.jp/index_J.html)（山西芳裕）｜AI創薬、ケモインフォマティクス、精密医療、タンパク質–リガンド相互作用の予測
 - [情報学研究科 森研究室](https://tamatebako.i.nagoya-u.ac.jp/4247/)（森健策）｜医療AI、多次元医用画像処理、内視鏡手術支援
 - [工学研究科 応用物理学専攻 生体分子物理工学研究グループ](https://profs.provost.nagoya-u.ac.jp/html/100002130_ja.html)（寺田智樹・千見寺浄慈）｜タンパク質の構造転移、粗視化モデルの開発、自由エネルギー地形の解析
+- [理学研究科 理学専攻 異分野融合生物学研究室（iBLab）](https://iblab.bio.nagoya-u.ac.jp/)（岩見真吾・岩波翔也・吉村雷輝）｜数理生物学、遺伝子配列解析、数理モデルによる実験・臨床データの定量解析
 - [医学系研究科 統合画像情報解析寄附講座](https://www.med.nagoya-u.ac.jp/medical_J/laboratory/endowed-chair/integrated-image/)（長縄慎二・南本亮吾・太田康宣）｜医療AI、機能画像・形態画像の統合解析
 - [医学系研究科 総合保健学専攻 実社会情報健康医療学講座](https://www.pubhealthinfo.com/research.html)（中杤昌弘）｜疾患・体質のゲノムワイド関連解析（GWAS）、医療ビッグデータを用いた発症予測
 - [医学系研究科 精神医学教室 ゲノム研究チーム](https://www.med.nagoya-u.ac.jp/medical_J/laboratory/clinical-med/clinical-neurosciences/psychiatry/)（池田匡志）｜精神疾患のゲノムワイド関連解析（GWAS）、全ゲノム解析、薬理ゲノム学
