@@ -29,7 +29,7 @@ header,.bar,.line,footer,.brand,.actions,.filters{display:flex;align-items:cente
 <body>
 <header><div class="brand"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><path d="M7 6C7 24 33 16 33 34M33 6C33 24 7 16 7 34" fill="none" stroke="#214d8c" stroke-width="3"/><path d="M9 10H31M13 15H27M13 25H27M9 30H31" stroke="#5a80b1" stroke-width="1.6"/><circle cx="7" cy="6" r="3" fill="#214d8c"/><circle cx="33" cy="34" r="3" fill="#214d8c"/></svg><div><small>Bioinfo Labs Japan</small><h1>国内バイオインフォラボマップ</h1></div></div><a href="https://github.com/tonets/bioinfolabs" target="_blank" rel="noopener">GitHub ↗</a></header>
 <main><div class="bar">
-<div class="search"><svg width="20" height="20" viewBox="0 0 24 24" stroke="#536d90" fill="none" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" id="query" placeholder="機関名・キャンパス・研究者名・研究テーマで検索" aria-label="研究室を検索"></div>
+<div class="search"><svg width="20" height="20" viewBox="0 0 24 24" stroke="#536d90" fill="none" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" id="query" placeholder="機関名・研究者名・テーマで検索（例：PPI、protein-RNA）" aria-label="研究室を検索"></div>
 <div class="filters"><select id="pref" aria-label="都道府県"><option value="">全都道府県</option></select><select id="kind" aria-label="機関種別"><option value="">全種別</option><option>大学・高専</option><option>研究機関</option></select><select id="org" aria-label="掲載機関"><option value="">すべての掲載機関</option></select><button id="reset">リセット</button></div></div>
 <div class="layout">
 <section id="map" aria-label="研究拠点の地図"><div id="surface"><canvas></canvas><div id="tiles"></div></div><div id="pins"></div>
@@ -254,7 +254,11 @@ const norm=s=>s.normalize('NFKC').toLowerCase().replace(/\s/g,'');
 // Keep location keys unchanged when normalizing search terms.
 const searchNorm=s=>norm(s).replace(/蛋白質|たんぱく質/g,'タンパク質').replace(/オミックス/g,'オミクス')
  .replace(/単一細胞|一細胞/g,'シングルセル').replace(/ゲノムワイド関連解析/g,'gwas')
- .replace(/メタゲノミクス/g,'メタゲノム').replace(/[・･]/g,'');
+ .replace(/メタゲノミクス/g,'メタゲノム').replace(/[・･]/g,'')
+ .replace(/[‐‑‒–—―−]/g,'-')
+ .replace(/(タンパク質|抗体|抗原|細胞)-(タンパク質|ペプチド|rna|dna|脂質|低分子|リガンド|抗原|抗体|細胞)/g,'$1$2')
+ .replace(/タンパク質タンパク質/g,'タンパク質間').replace(/細胞細胞/g,'細胞間')
+ .replace(/抗原抗体/g,'抗体抗原').replace(/タンパク質低分子/g,'タンパク質リガンド');
 const aliases=new Map(Object.entries({
  '東大':'東京大学','京大':'京都大学','阪大':'大阪大学','北大':'北海道大学','名大':'名古屋大学','九大':'九州大学',
  '東北大':'東北大学','東工大':'東京科学大学','科学大':'東京科学大学','東科大':'東京科学大学','東京医科歯科大学':'東京科学大学',
@@ -264,6 +268,19 @@ const aliases=new Map(Object.entries({
  'oist':'沖縄科学技術大学院大学','naist':'奈良先端科学技術大学院大学','jaist':'北陸先端科学技術大学院大学',
  'qst':'量子科学技術研究開発機構','naro':'農研機構','jamstec':'海洋研究開発機構','nig':'国立遺伝学研究所'
 }));
+// 相互作用の検索語を一覧の日本語表記に合わせる
+for(const [pair,label] of [
+ ['cell-cell','細胞間'],['protein-protein','タンパク質間'],['protein-peptide','タンパク質–ペプチド'],
+ ['protein-rna','タンパク質–RNA'],['protein-dna','タンパク質–DNA'],['protein-lipid','タンパク質–脂質'],
+ ['protein-ligand','タンパク質–リガンド'],['antibody-antigen','抗体–抗原']
+]){
+ const target=searchNorm(label+'相互作用');
+ aliases.set(searchNorm(label),target);
+ const reverse=pair.split('-').reverse().join('-');
+ for(const key of [pair,reverse,pair.replace('-',''),reverse.replace('-','')])aliases.set(key,target)
+}
+aliases.set('ppi','タンパク質間相互作用');
+aliases.set('ab-ag','抗体抗原相互作用');
 const lookup=new Map();
 function project(lat,lon){
  const r=lat*Math.PI/180;
