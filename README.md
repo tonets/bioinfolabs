@@ -2,7 +2,7 @@
 
 国内の大学・高等専門学校・研究機関で、バイオインフォマティクス（生命情報科学・生物情報科学）、計算生物学、医療AIに取り組む研究室のリンク集です。進学先や共同研究先を探す際にご活用ください。
 
-136機関 ／ 研究室・研究グループ 449件 ／ 最終更新 2026-12-30
+137機関 ／ 研究室・研究グループ 458件 ／ 最終更新 2026-12-30
 
 [日本地図から研究室を探す](https://tonets.github.io/bioinfolabs/)
 
@@ -27,7 +27,7 @@
 
 〔あ行〕 [愛知県がんセンター](https://tonets.github.io/bioinfolabs/?org=愛知県がんセンター) ・ [青山学院大学](https://tonets.github.io/bioinfolabs/?org=青山学院大学) ・ [秋田大学](https://tonets.github.io/bioinfolabs/?org=秋田大学) ・ [旭川医科大学](https://tonets.github.io/bioinfolabs/?org=旭川医科大学) ・ [茨城大学](https://tonets.github.io/bioinfolabs/?org=茨城大学) ・ [医薬基盤・健康・栄養研究所](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人医薬基盤・健康・栄養研究所) ・ [岩手医科大学](https://tonets.github.io/bioinfolabs/?org=岩手医科大学) ・ [岩手生物工学研究センター](https://tonets.github.io/bioinfolabs/?org=公益財団法人岩手生物工学研究センター) ・ [岩手大学](https://tonets.github.io/bioinfolabs/?org=岩手大学) ・ [宇都宮大学](https://tonets.github.io/bioinfolabs/?org=宇都宮大学) ・ [愛媛大学](https://tonets.github.io/bioinfolabs/?org=愛媛大学) ・ [大分大学](https://tonets.github.io/bioinfolabs/?org=大分大学) ・ [大阪公立大学](https://tonets.github.io/bioinfolabs/?org=大阪公立大学) ・ [大阪大学](https://tonets.github.io/bioinfolabs/?org=大阪大学) ・ [岡山大学](https://tonets.github.io/bioinfolabs/?org=岡山大学) ・ [沖縄科学技術大学院大学](https://tonets.github.io/bioinfolabs/?org=沖縄科学技術大学院大学) ・ [沖縄工業高等専門学校](https://tonets.github.io/bioinfolabs/?org=沖縄工業高等専門学校) ・ [帯広畜産大学](https://tonets.github.io/bioinfolabs/?org=帯広畜産大学)
 
-〔か行〕 [海洋研究開発機構](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人海洋研究開発機構) ・ [香川大学](https://tonets.github.io/bioinfolabs/?org=香川大学) ・ [鹿児島大学](https://tonets.github.io/bioinfolabs/?org=鹿児島大学) ・ [かずさDNA研究所](https://tonets.github.io/bioinfolabs/?org=公益財団法人かずさDNA研究所) ・ [神奈川県立がんセンター](https://tonets.github.io/bioinfolabs/?org=神奈川県立がんセンター) ・ [神奈川県立保健福祉大学](https://tonets.github.io/bioinfolabs/?org=神奈川県立保健福祉大学) ・ [金沢大学](https://tonets.github.io/bioinfolabs/?org=金沢大学) ・ [がん研究会](https://tonets.github.io/bioinfolabs/?org=公益財団法人がん研究会) ・ [関西大学](https://tonets.github.io/bioinfolabs/?org=関西大学) ・ [関西学院大学](https://tonets.github.io/bioinfolabs/?org=関西学院大学) ・ [基礎生物学研究所](https://tonets.github.io/bioinfolabs/?org=大学共同利用機関法人自然科学研究機構%20基礎生物学研究所) ・ [北里大学](https://tonets.github.io/bioinfolabs/?org=北里大学) ・ [北見工業大学](https://tonets.github.io/bioinfolabs/?org=北見工業大学) ・ [岐阜大学](https://tonets.github.io/bioinfolabs/?org=岐阜大学) ・ [九州工業大学](https://tonets.github.io/bioinfolabs/?org=九州工業大学) ・ [九州大学](https://tonets.github.io/bioinfolabs/?org=九州大学) ・ [京都工芸繊維大学](https://tonets.github.io/bioinfolabs/?org=京都工芸繊維大学) ・ [京都大学](https://tonets.github.io/bioinfolabs/?org=京都大学) ・ [京都府立大学](https://tonets.github.io/bioinfolabs/?org=京都府立大学) ・ [近畿大学](https://tonets.github.io/bioinfolabs/?org=近畿大学) ・ [熊本大学](https://tonets.github.io/bioinfolabs/?org=熊本大学) ・ [久留米大学](https://tonets.github.io/bioinfolabs/?org=久留米大学) ・ [群馬大学](https://tonets.github.io/bioinfolabs/?org=群馬大学) ・ [慶應義塾大学](https://tonets.github.io/bioinfolabs/?org=慶應義塾大学) ・ [高知大学](https://tonets.github.io/bioinfolabs/?org=高知大学) ・ [神戸大学](https://tonets.github.io/bioinfolabs/?org=神戸大学) ・ [国立遺伝学研究所](https://tonets.github.io/bioinfolabs/?org=大学共同利用機関法人情報・システム研究機構%20国立遺伝学研究所) ・ [国立医薬品食品衛生研究所](https://tonets.github.io/bioinfolabs/?org=国立医薬品食品衛生研究所) ・ [国立環境研究所](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人国立環境研究所) ・ [国立がん研究センター](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人国立がん研究センター) ・ [国立健康危機管理研究機構（JIHS）](https://tonets.github.io/bioinfolabs/?org=国立健康危機管理研究機構（JIHS）) ・ [国立循環器病研究センター](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人国立循環器病研究センター) ・ [国立情報学研究所](https://tonets.github.io/bioinfolabs/?org=大学共同利用機関法人情報・システム研究機構%20国立情報学研究所) ・ [国立成育医療研究センター](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人国立成育医療研究センター) ・ [国立精神・神経医療研究センター](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人国立精神・神経医療研究センター) ・ [国立長寿医療研究センター](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人国立長寿医療研究センター)
+〔か行〕 [海洋研究開発機構](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人海洋研究開発機構) ・ [香川大学](https://tonets.github.io/bioinfolabs/?org=香川大学) ・ [鹿児島大学](https://tonets.github.io/bioinfolabs/?org=鹿児島大学) ・ [かずさDNA研究所](https://tonets.github.io/bioinfolabs/?org=公益財団法人かずさDNA研究所) ・ [神奈川県立がんセンター](https://tonets.github.io/bioinfolabs/?org=神奈川県立がんセンター) ・ [神奈川県立保健福祉大学](https://tonets.github.io/bioinfolabs/?org=神奈川県立保健福祉大学) ・ [金沢大学](https://tonets.github.io/bioinfolabs/?org=金沢大学) ・ [がん研究会](https://tonets.github.io/bioinfolabs/?org=公益財団法人がん研究会) ・ [関西大学](https://tonets.github.io/bioinfolabs/?org=関西大学) ・ [関西学院大学](https://tonets.github.io/bioinfolabs/?org=関西学院大学) ・ [基礎生物学研究所](https://tonets.github.io/bioinfolabs/?org=大学共同利用機関法人自然科学研究機構%20基礎生物学研究所) ・ [北里大学](https://tonets.github.io/bioinfolabs/?org=北里大学) ・ [北見工業大学](https://tonets.github.io/bioinfolabs/?org=北見工業大学) ・ [岐阜大学](https://tonets.github.io/bioinfolabs/?org=岐阜大学) ・ [九州工業大学](https://tonets.github.io/bioinfolabs/?org=九州工業大学) ・ [九州大学](https://tonets.github.io/bioinfolabs/?org=九州大学) ・ [京都工芸繊維大学](https://tonets.github.io/bioinfolabs/?org=京都工芸繊維大学) ・ [京都大学](https://tonets.github.io/bioinfolabs/?org=京都大学) ・ [京都府立大学](https://tonets.github.io/bioinfolabs/?org=京都府立大学) ・ [近畿大学](https://tonets.github.io/bioinfolabs/?org=近畿大学) ・ [熊本大学](https://tonets.github.io/bioinfolabs/?org=熊本大学) ・ [久留米大学](https://tonets.github.io/bioinfolabs/?org=久留米大学) ・ [群馬大学](https://tonets.github.io/bioinfolabs/?org=群馬大学) ・ [競走馬理化学研究所](https://tonets.github.io/bioinfolabs/?org=公益財団法人競走馬理化学研究所) ・ [慶應義塾大学](https://tonets.github.io/bioinfolabs/?org=慶應義塾大学) ・ [高知大学](https://tonets.github.io/bioinfolabs/?org=高知大学) ・ [神戸大学](https://tonets.github.io/bioinfolabs/?org=神戸大学) ・ [国立遺伝学研究所](https://tonets.github.io/bioinfolabs/?org=大学共同利用機関法人情報・システム研究機構%20国立遺伝学研究所) ・ [国立医薬品食品衛生研究所](https://tonets.github.io/bioinfolabs/?org=国立医薬品食品衛生研究所) ・ [国立環境研究所](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人国立環境研究所) ・ [国立がん研究センター](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人国立がん研究センター) ・ [国立健康危機管理研究機構（JIHS）](https://tonets.github.io/bioinfolabs/?org=国立健康危機管理研究機構（JIHS）) ・ [国立循環器病研究センター](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人国立循環器病研究センター) ・ [国立情報学研究所](https://tonets.github.io/bioinfolabs/?org=大学共同利用機関法人情報・システム研究機構%20国立情報学研究所) ・ [国立成育医療研究センター](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人国立成育医療研究センター) ・ [国立精神・神経医療研究センター](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人国立精神・神経医療研究センター) ・ [国立長寿医療研究センター](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人国立長寿医療研究センター)
 
 〔さ行〕 [埼玉大学](https://tonets.github.io/bioinfolabs/?org=埼玉大学) ・ [佐賀大学](https://tonets.github.io/bioinfolabs/?org=佐賀大学) ・ [札幌医科大学](https://tonets.github.io/bioinfolabs/?org=札幌医科大学) ・ [産業技術総合研究所](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人産業技術総合研究所) ・ [滋賀医科大学](https://tonets.github.io/bioinfolabs/?org=滋賀医科大学) ・ [静岡県立静岡がんセンター](https://tonets.github.io/bioinfolabs/?org=静岡県立静岡がんセンター) ・ [静岡大学](https://tonets.github.io/bioinfolabs/?org=静岡大学) ・ [実中研](https://tonets.github.io/bioinfolabs/?org=公益財団法人実中研（旧称：公益財団法人実験動物中央研究所）) ・ [島根大学](https://tonets.github.io/bioinfolabs/?org=島根大学) ・ [順天堂大学](https://tonets.github.io/bioinfolabs/?org=順天堂大学) ・ [城西大学](https://tonets.github.io/bioinfolabs/?org=城西大学) ・ [信州大学](https://tonets.github.io/bioinfolabs/?org=信州大学) ・ [森林研究・整備機構 森林総合研究所](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人森林研究・整備機構%20森林総合研究所) ・ [水産研究・教育機構 水産資源研究所](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人水産研究・教育機構%20水産資源研究所) ・ [生理学研究所](https://tonets.github.io/bioinfolabs/?org=大学共同利用機関法人自然科学研究機構%20生理学研究所) ・ [摂南大学](https://tonets.github.io/bioinfolabs/?org=摂南大学) ・ [創価大学](https://tonets.github.io/bioinfolabs/?org=創価大学)
 
@@ -124,6 +124,7 @@
 - [微生物病研究所 システム生命医科学分野（神元研究室）](https://www.biken.osaka-u.ac.jp/laboratories/detail/72)（神元健児）｜シングルセルオミクス、遺伝子制御ネットワーク、細胞状態の予測
 - [微生物病研究所 バイオインフォマティクスセンター ゲノム解析室](https://www.biken.osaka-u.ac.jp/laboratories/detail/50)（山﨑晶・元岡大祐・後藤直久）｜次世代シーケンス、ゲノム解析支援
 - [ヒューマン・メタバース疾患研究拠点（PRIMe） 谷内江研究室](https://yachie-lab.org/?lang=JA)（谷内江望・森秀人）｜DNAイベント記録、シングルセル解析、合成生物学
+- [免疫学フロンティア研究センター（IFReC） 実験免疫学](https://www.ifrec.osaka-u.ac.jp/jpn/laboratory/shimon_sakaguchi/)（坂口志文・大倉永也）｜制御性T細胞のエピゲノム解析、自己免疫疾患におけるCD4陽性T細胞のシングルセル解析
 - [免疫学フロンティア研究センター（IFReC） ヒト免疫学（単一細胞ゲノミクス） 奥崎研究室](https://scg.ifrec.osaka-u.ac.jp/index.html)（奥崎大介）｜シングルセル解析、ヒト免疫応答の解析、環状RNAの同定
 - [情報科学研究科 バイオ情報工学専攻 ゲノム情報工学講座（瀬尾研究室）](https://www-gie.ist.osaka-u.ac.jp/index.html)・[痛みのデジタルヘルスサイエンス共同研究講座](https://www-pdhs.ist.osaka-u.ac.jp/)（瀬尾茂人・松本悠希・繁田浩功・松田秀雄）｜シングルセル・空間トランスクリプトーム解析、細胞動画像解析、生体信号処理、医療データマイニング
 - [情報科学研究科 バイオ情報工学専攻 代謝情報工学講座（清水研究室）](https://metabolic-engineering.jp/)（清水浩・戸谷吉博）｜代謝フラックス解析、代謝ネットワークのモデル化、代謝経路設計
@@ -252,6 +253,7 @@
 
 ### 九州大学
 
+- [医学研究院 先端医療医学部門 マルチオミクス解析分野](https://sls.kyushu-u.ac.jp/study/course/medical_molecular_cell_biology/multiomics/)（原田哲仁・前原一満）｜シングルセル解析、クロマチン構造の解析、細胞状態の動態解析手法の開発
 - [生体防御医学研究所 統合オミクス分野](https://www.sls.kyushu-u.ac.jp/study/course/medical_molecular_cell_biology/integrated_omics/)（久保田浩行）｜トランスオミクス、システム生物学
 - [生体防御医学研究所 情報生物学分野](https://www.bioreg.kyushu-u.ac.jp/labo/bioinfo/)（須山幹太）｜比較ゲノム、スプライシング、エピゲノム
 - [芸術工学部 芸術工学科 未来構想デザインコース 丸山研究室](https://www.df.design.kyushu-u.ac.jp/%E4%B8%B8%E5%B1%B1%E3%80%80%E4%BF%AE/)（丸山修）｜統計的機械学習、配列モチーフ、タンパク質間相互作用ネットワークからの複合体予測
@@ -269,6 +271,7 @@
 - [化学研究所 緒方研究室](https://cls.kuicr.kyoto-u.ac.jp/)（緒方博之）｜微生物生態進化学、ウイルスゲノム、メタゲノム
 - [iPS細胞研究所 藤渕研究室](https://www.stemcellinformatics.net/)（藤渕航）｜幹細胞情報学、シングルセル解析、細胞種同定
 - [情報学研究科 医療情報学講座（医学部附属病院 医療情報企画部）](https://www.soc.i.kyoto-u.ac.jp/course/medical_informatics/)（黒田知宏・森由希子・油谷暁）｜医療AI、臨床テキストマイニング、診療支援
+- [白眉センター・医生物学研究所 セルメカニクスとシングルセルゲノミクスの統合](https://www.hakubi.kyoto-u.ac.jp/mem/shiomi/)（塩見晃史）｜細胞の力学特性と遺伝子発現を統合するシングルセル解析技術（ELASTomics）の開発
 - [医生物学研究所 ゲノム生物物理学分野](https://www.infront.kyoto-u.ac.jp/laboratory/)（寺川剛）｜クロマチン構造の動態、タンパク質–DNA相互作用、粗視化分子動力学シミュレーション、1分子イメージング
 - [医生物学研究所 生命データサイエンス分野](https://www.infront.kyoto-u.ac.jp/laboratory/labo32/)（Alexis Vandenbon）｜シングルセル・空間トランスクリプトームの統合解析、DeepSpaceDBの開発、細胞間相互作用の推定（CellChat）
 - [医生物学研究所 数理生物学分野](https://www.infront.kyoto-u.ac.jp/laboratory/labo39/)（望月敦史・石川雅人）｜理論生物学、遺伝子制御ネットワークの数理解析、代謝系の構造感度解析
@@ -306,6 +309,10 @@
 
 - [医学系研究科・未来先端研究機構 多階層オミックス解析](https://www.gunma-u.ac.jp/outline/out008/g61460/g95710)（大日方英・川端麗香）｜機械学習、がん・動脈硬化の多階層オミクス解析
 
+### 公益財団法人競走馬理化学研究所
+
+- [遺伝子分析部](https://www.lrc.or.jp/research.php)（戸崎晃明）｜ウマの集団ゲノム解析、競走能力や健康に関連する遺伝子の探索
+
 ### 慶應義塾大学
 
 - [理工学部 生命情報学科 福永研究室](https://fukunagatsu.github.io/)（福永津嵩）｜機能性RNA、微生物ゲノム、配列解析
@@ -313,6 +320,7 @@
 - [理工学部 生命情報学科 舟橋研究室](https://www.keio.ac.jp/ja/faculty/k_100011810/)（舟橋啓）｜システム生物学、細胞シミュレーション、数理モデリング
 - [政策・メディア研究科 河野研究室](https://www.nkono.org/)（河野暢明）｜細菌ゲノム、タンパク質材料、マルチオミクス
 - [先端生命科学研究所 荒川グループ](https://bioinformatician.org/glab/)・[SFC研究所 システムバイオロジー・ラボ（鈴木治夫・内藤泰宏）](https://www.kri.sfc.keio.ac.jp/ja/lab/sys_bio/)（荒川和晴）｜ゲノム比較解析、マルチオミクス、システム生物学、数理モデリング
+- [ヒト生物学-微生物叢-量子計算研究センター（Bio2Q） 小嶋研究室](https://bio2q.keio.ac.jp/ja/news/new-member-kojima/)（小嶋将平）｜ヒトゲノムと微生物叢の統合解析、疾患関連変異の機能解析
 - [グローバルリサーチインスティテュート（KGRI） メディカルAIセンター](https://www.keio.ac.jp/ja/org/kgri/research-centers/2026/A26-02/)（陣崎雅弘）｜医療AI、胸部X線画像の読影支援、生成AIによる退院サマリー作成
 - [医学部 微生物学・免疫学教室 石垣研究室](https://immunogenetics.med.keio.ac.jp/)（石垣和慶）｜免疫疾患のリスク多型、シングルセル解析、マルチオミクス
 
@@ -499,6 +507,7 @@
 - [医学医療系 遺伝統計学研究室](https://www.md.tsukuba.ac.jp/basic-med/statgen/)（曽根原究人）｜統計遺伝学、ゲノム構造多型、疾患ゲノム解析
 - [医学医療系 医学数理情報学研究室](https://www.md.tsukuba.ac.jp/basic-med/mathinfo/global/theme.html)（讃岐勝・久米慶太郎）｜医療AI、臨床データ解析、電子カルテへの実装と評価
 - [計算科学研究センター 生命機能情報分野 生命物理研究グループ](https://www.ccs.tsukuba.ac.jp/depart_intro/depart_life/biological/)（重田育照・庄司光男・原田隆平）｜QM/MM法による酵素反応の解析、生体分子の分子動力学、構造探索手法の開発
+- [生命環境系 糸状菌相互応答講座](https://extreme-molecule.opal.ne.jp/urayama.html)（浦山俊一）｜RNAウイルスのメタゲノム解析、網羅的ウイルス検出法の開発
 - [つくば機能植物イノベーション研究センター 遺伝子実験センター 生物多様性情報学分野](https://gene.t-pirc.tsukuba.ac.jp/research/ytow/)（伊藤希）｜生物多様性データベース、分類情報の統合
 
 ### 大学共同利用機関法人情報・システム研究機構 データサイエンス共同利用基盤施設
@@ -553,9 +562,12 @@
 - [新領域創成科学研究科附属生命データサイエンスセンター メディカルオミクス解析分野](https://www.cbms.k.u-tokyo.ac.jp/labs/asuzuki/)（鈴木絢子）｜肺がんのロングリードゲノム解析、構造異常の検出、がんの多層オミクス解析
 - [農学生命科学研究科 生産・環境生物学専攻 生物測定学研究室](https://www.ut-biomet.org/)（岩田洋佳）｜作物のゲノミック予測、ゲノミックセレクション、ゲノム・環境・形質データの統合解析
 - [農学生命科学研究科 生命情報解析研究室](https://www.iu.a.u-tokyo.ac.jp/kadota/)（門田幸二）｜農学生命情報科学、次世代シーケンスデータ解析
+- [農学生命科学研究科 生圏システム学専攻 水域保全学研究室](https://www.suiiki.es.a.u-tokyo.ac.jp/)（安田仁奈・平瀬祥太朗）｜水生生物の集団ゲノム解析、海洋生物のゲノムアセンブリ、系統地理学
 - [農学生命科学研究科 生物情報工学研究室](https://www.bi.a.u-tokyo.ac.jp/)（寺田透・佐藤玄）｜タンパク質の構造と機能、分子動力学、粗視化モデル（CGRig）による自己組織化の解析
 - [医学系研究科 遺伝情報学教室](https://www.genome.m.u-tokyo.ac.jp/access_contact.html)（岡田随象）｜遺伝統計学、ヒトゲノム、免疫
 - [医学系研究科 医療AI・デジタルツイン開発学講座](https://ai-health.m.u-tokyo.ac.jp/)（大江和彦・美代賢吾・篠原恵美子）｜医療AI、電子カルテの自然言語処理、医学知識の構造化
+- [医学系研究科 先端循環器医科学講座](https://cardiovasc.m.u-tokyo.ac.jp/circulation/staff)（小室一成・野村征太郎）｜心不全・心筋症のシングルセルオミクス解析、機械学習による病態解析
+- [医学系研究科 疾患生命工学センター 臨床医工学部門 岡田・鄭研究室](https://grn.tokyo/med/)（岡田寛之・鄭雄一）｜骨の発生・再生や骨疾患のエピゲノム解析、シングルセル解析
 - [医学系研究科 薬理学講座 上田研究室](https://sys-pharm.m.u-tokyo.ac.jp/research.html)（上田泰己）｜個体システム生物学、睡眠・覚醒リズムの数理モデル、睡眠パターンの分類
 - [医学部 健康総合科学科 人類遺伝学教室](https://www.hn.m.u-tokyo.ac.jp/field/lab/jinruiiden/)（藤本明洋）｜ヒトゲノムの変異検出、集団史の推定、疾患関連エピゲノム解析
 - [薬学系研究科 高次生命情報学教室](https://www.u-tokyo.ac.jp/focus/ja/people/k0001_06045.html)（河口理紗）｜マルチオミクス、機械学習、細胞分化
@@ -679,7 +691,7 @@
 ### 名古屋大学
 
 - [情報学研究科 複雑系科学専攻 吉田研究室](https://tamatebako.i.nagoya-u.ac.jp/10284/)（吉田紀生）｜溶液理論（3D-RISM）、生体分子の分子認識、分子動力学、電子状態計算
-- [情報学研究科 山西研究室](https://yamanishi.cs.i.nagoya-u.ac.jp/index_J.html)（山西芳裕）｜AI創薬、ケモインフォマティクス、精密医療、タンパク質–リガンド相互作用の予測
+- [情報学研究科 山西研究室](https://yamanishi.cs.i.nagoya-u.ac.jp/index_J.html)（山西芳裕・難波里子）｜AI創薬、ケモインフォマティクス、精密医療、タンパク質–リガンド相互作用の予測
 - [情報学研究科 森研究室](https://tamatebako.i.nagoya-u.ac.jp/4247/)（森健策）｜医療AI、多次元医用画像処理、内視鏡手術支援
 - [工学研究科 応用物理学専攻 生体分子物理工学研究グループ](https://profs.provost.nagoya-u.ac.jp/html/100002130_ja.html)（寺田智樹・千見寺浄慈）｜タンパク質の構造転移、粗視化モデルの開発、自由エネルギー地形の解析
 - [理学研究科 理学専攻 異分野融合生物学研究室（iBLab）](https://iblab.bio.nagoya-u.ac.jp/)（岩見真吾・岩波翔也・吉村雷輝）｜数理生物学、遺伝子配列解析、数理モデルによる実験・臨床データの定量解析
@@ -878,7 +890,7 @@
 - [生命医科学研究センター システム遺伝学チーム](https://www.riken.jp/research/labs/ims/sys_genet/index.html)（岡田随象）｜ヒトゲノム、免疫、統計遺伝学
 - [生命医科学研究センター ヒト免疫遺伝研究チーム](https://www.riken.jp/research/labs/ims/respir_aller_dis/index.html)（石垣和慶）｜免疫疾患のゲノムワイド関連解析（GWAS）、免疫遺伝学
 - [生命医科学研究センター 基盤技術開発研究チーム](https://www.riken.jp/research/labs/ims/genotyping_dev/index.html)（桃沢幸秀）｜ゲノム解析、疾患関連バリアント
-- [生命医科学研究センター 遺伝子構造制御研究チーム](https://www.riken.jp/research/labs/ims/gene-struct/)（村川泰裕）｜シングルセル解析、遺伝子発現制御
+- [生命医科学研究センター 遺伝子構造制御研究チーム](https://www.riken.jp/research/labs/ims/gene-struct/)（村川泰裕・小口綾貴子）｜シングルセル解析、遺伝子発現制御
 - [生命医科学研究センター がんゲノム研究チーム](https://www.riken.jp/research/labs/ims/genome_seq_anl/index.html)（中川英刀）｜がんゲノム、体細胞変異
 - [生命医科学研究センター トランスクリプトーム研究チーム](https://www.riken.jp/research/labs/ims/transcript_tech/)（Piero Carninci）｜転写開始点、プロモーター、エンハンサー
 - [生命医科学研究センター 共生微生物叢研究チーム](https://www.riken.jp/research/labs/ims/symb_microbiome/index.html)（須田亙）｜腸内細菌叢、メタゲノム
