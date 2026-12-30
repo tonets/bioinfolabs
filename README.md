@@ -2,7 +2,7 @@
 
 国内の大学・高等専門学校・研究機関で、バイオインフォマティクス（生命情報科学・生物情報科学）、計算生物学、医療AIに取り組む研究室のリンク集です。進学先や共同研究先を探す際にご活用ください。
 
-137機関 ／ 研究室・研究グループ 458件 ／ 最終更新 2026-12-30
+137機関 ／ 研究室・研究グループ 463件 ／ 最終更新 2026-12-30
 
 [日本地図から研究室を探す](https://tonets.github.io/bioinfolabs/)
 
@@ -300,6 +300,7 @@
 ### 熊本大学
 
 - [先端科学研究部 医工学部門 知的医療画像メディア研究室](https://www.st.cs.kumamoto-u.ac.jp/imi/)（諸岡健一）｜医療AI、医用画像解析、仮想現実・複合現実による医療支援
+- [生命資源研究・支援センター 沖研究室](https://oki-lab.jp/)（沖真弥）｜エピゲノムデータ統合・解析基盤ChIP-Atlas、空間トランスクリプトーム解析
 
 ### 久留米大学
 
@@ -566,6 +567,7 @@
 - [農学生命科学研究科 生物情報工学研究室](https://www.bi.a.u-tokyo.ac.jp/)（寺田透・佐藤玄）｜タンパク質の構造と機能、分子動力学、粗視化モデル（CGRig）による自己組織化の解析
 - [医学系研究科 遺伝情報学教室](https://www.genome.m.u-tokyo.ac.jp/access_contact.html)（岡田随象）｜遺伝統計学、ヒトゲノム、免疫
 - [医学系研究科 医療AI・デジタルツイン開発学講座](https://ai-health.m.u-tokyo.ac.jp/)（大江和彦・美代賢吾・篠原恵美子）｜医療AI、電子カルテの自然言語処理、医学知識の構造化
+- [医学系研究科 衛生学教室](https://plaza.umin.ac.jp/prm/)（石川俊平）｜がんゲノム解析、免疫レパトア解析、空間トランスクリプトーム解析、病理画像解析
 - [医学系研究科 先端循環器医科学講座](https://cardiovasc.m.u-tokyo.ac.jp/circulation/staff)（小室一成・野村征太郎）｜心不全・心筋症のシングルセルオミクス解析、機械学習による病態解析
 - [医学系研究科 疾患生命工学センター 臨床医工学部門 岡田・鄭研究室](https://grn.tokyo/med/)（岡田寛之・鄭雄一）｜骨の発生・再生や骨疾患のエピゲノム解析、シングルセル解析
 - [医学系研究科 薬理学講座 上田研究室](https://sys-pharm.m.u-tokyo.ac.jp/research.html)（上田泰己）｜個体システム生物学、睡眠・覚醒リズムの数理モデル、睡眠パターンの分類
@@ -636,7 +638,7 @@
 ### 東北大学
 
 - [情報科学研究科 大林研究室](https://www.bio.is.tohoku.ac.jp/)（大林武）｜遺伝子共発現ネットワーク、植物の共発現データベース（ATTED-II）開発
-- [情報科学研究科 木下・西研究室](https://www.sb.ecei.tohoku.ac.jp/lab/research/)（木下賢吾・西羽美）｜ゲノム配列、遺伝子発現、タンパク質機能解析
+- [情報科学研究科 木下・西研究室](https://www.sb.ecei.tohoku.ac.jp/lab/research/)（木下賢吾・西羽美・川端猛）｜ゲノム配列、遺伝子発現、タンパク質機能解析、立体構造からの相互作用分子予測
 - [東北メディカル・メガバンク機構 ゲノム医科学情報学分野](https://www.igm.megabank.tohoku.ac.jp/)（荻島創一）｜ゲノム医療、システム生物学、医療情報
 - [東北メディカル・メガバンク機構 統合ゲノム予測医学分野](https://www.med.tohoku.ac.jp/lab/512/)（清水厚志）｜エピゲノム、DNAメチル化、生物学的年齢の推定
 - [東北メディカル・メガバンク機構 ゲノム遺伝統計学分野](https://www.megabank.tohoku.ac.jp/tommo/member/member05)（田宮元）｜ゲノムワイド関連解析（GWAS）、全ゲノム配列に基づく疾患リスク予測
@@ -659,6 +661,7 @@
 ### 鳥取大学
 
 - [農学部附属菌類きのこ遺伝資源研究センター 有用きのこ生産研究部門](https://muses.muses.tottori-u.ac.jp/about/staff/teacher-leas.php?id=1)（會見忠則）｜きのこのゲノム解析、子実体形成に関わる遺伝子探索
+- [医学部 保健学科 検査技術科学専攻 生体制御学講座](https://researchers.adm.tottori-u.ac.jp/html/100002714_ja.html)（岩田浩明）｜医療・創薬ビッグデータ解析、機械学習による疾患分類
 
 ### 富山大学
 
@@ -697,6 +700,7 @@
 - [理学研究科 理学専攻 異分野融合生物学研究室（iBLab）](https://iblab.bio.nagoya-u.ac.jp/)（岩見真吾・岩波翔也・吉村雷輝）｜数理生物学、遺伝子配列解析、数理モデルによる実験・臨床データの定量解析
 - [医学系研究科 統合画像情報解析寄附講座](https://www.med.nagoya-u.ac.jp/medical_J/laboratory/endowed-chair/integrated-image/)（長縄慎二・南本亮吾・太田康宣）｜医療AI、機能画像・形態画像の統合解析
 - [医学系研究科 総合保健学専攻 実社会情報健康医療学講座](https://www.pubhealthinfo.com/research.html)（中杤昌弘）｜疾患・体質のゲノムワイド関連解析（GWAS）、医療ビッグデータを用いた発症予測
+- [医学系研究科 総合保健学専攻 松井研究室](https://matsui-lab.github.io/matsui-lab-site/)（松井佑介）｜マルチオミクス解析、統計的因果推論、ニューロインフォマティクス
 - [医学系研究科 精神医学教室 ゲノム研究チーム](https://www.med.nagoya-u.ac.jp/medical_J/laboratory/clinical-med/clinical-neurosciences/psychiatry/)（池田匡志）｜精神疾患のゲノムワイド関連解析（GWAS）、全ゲノム解析、薬理ゲノム学
 - [医学系研究科附属神経疾患・腫瘍分子医学研究センター データ駆動生物学分野](https://www.med.nagoya-u.ac.jp/medical_J/laboratory/basic-med/neuroscience/data-driven-bio/)（本田直樹・矢田祐一郎）｜システム生物学、多細胞ダイナミクスの数理解析、オミクスと画像データの解析
 
@@ -848,6 +852,7 @@
 ### 山口大学
 
 - [医学部 システムバイオインフォマティクス講座](https://www.yamaguchi-u.ac.jp/med/chair/basic_10/)（浅井義之）｜システム生物学、医用AI、個別化医療
+- [情報・データ科学教育センター](https://www.dsc.yamaguchi-u.ac.jp/about-ds/staff/)（宇田新介）｜システム生物学、情報理論による酵素反応ネットワーク解析
 
 ### 山梨大学
 
