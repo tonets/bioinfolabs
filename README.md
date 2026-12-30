@@ -19,8 +19,6 @@
 | 医学・疾患 | [医療AI](https://tonets.github.io/bioinfolabs/?q=医療AI) ・ [がん](https://tonets.github.io/bioinfolabs/?q=がん) ・ [免疫](https://tonets.github.io/bioinfolabs/?q=免疫) |
 | 情報解析 | [機械学習](https://tonets.github.io/bioinfolabs/?q=機械学習) ・ [画像](https://tonets.github.io/bioinfolabs/?q=画像) ・ [データベース](https://tonets.github.io/bioinfolabs/?q=データベース) |
 
-相互作用は研究紹介や論文で確認できた対象を記載しています。地図では `cell-cell`、`PPI`、`protein-RNA`、`antibody-antigen` などの英語表記でも検索できます。細胞間相互作用にはシグナル伝達と力学的な相互作用を含みます。
-
 <details>
 <summary>掲載機関から地図を開く（五十音順）</summary>
 
