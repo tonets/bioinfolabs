@@ -2,7 +2,7 @@
 
 国内の大学・高等専門学校・研究機関で、バイオインフォマティクス（生命情報科学・生物情報科学）、計算生物学、医療AIに取り組む研究室のリンク集です。進学先や共同研究先を探す際にご活用ください。
 
-135機関 ／ 研究室・研究グループ 429件 ／ 最終更新 2026-12-30
+135機関 ／ 研究室・研究グループ 434件 ／ 最終更新 2026-12-30
 
 [日本地図から研究室を探す](https://tonets.github.io/bioinfolabs/)
 
@@ -11,6 +11,7 @@
 | 分野・手法 | 検索キーワード |
 | --- | --- |
 | ゲノム・遺伝 | [ゲノム](https://tonets.github.io/bioinfolabs/?q=ゲノム) ・ [GWAS](https://tonets.github.io/bioinfolabs/?q=GWAS) ・ [メタゲノム](https://tonets.github.io/bioinfolabs/?q=メタゲノム) ・ [進化](https://tonets.github.io/bioinfolabs/?q=進化) |
+| 植物・作物 | [植物ゲノム](https://tonets.github.io/bioinfolabs/?q=植物ゲノム) ・ [イネ](https://tonets.github.io/bioinfolabs/?q=イネ) ・ [ゲノミックセレクション](https://tonets.github.io/bioinfolabs/?q=ゲノミックセレクション) |
 | 海洋・水産 | [海洋生物](https://tonets.github.io/bioinfolabs/?q=海洋生物) ・ [環境DNA](https://tonets.github.io/bioinfolabs/?q=環境DNA) ・ [水産](https://tonets.github.io/bioinfolabs/?q=水産) ・ [海藻](https://tonets.github.io/bioinfolabs/?q=海藻) ・ [サンゴ](https://tonets.github.io/bioinfolabs/?q=サンゴ) |
 | 分子・細胞 | [RNA](https://tonets.github.io/bioinfolabs/?q=RNA) ・ [タンパク質](https://tonets.github.io/bioinfolabs/?q=タンパク質) ・ [シングルセル](https://tonets.github.io/bioinfolabs/?q=シングルセル) ・ [オミクス](https://tonets.github.io/bioinfolabs/?q=オミクス) |
 | 構造・創薬 | [構造](https://tonets.github.io/bioinfolabs/?q=構造) ・ [分子動力学](https://tonets.github.io/bioinfolabs/?q=分子動力学) ・ [創薬](https://tonets.github.io/bioinfolabs/?q=創薬) |
@@ -133,7 +134,8 @@
 
 ### 岡山大学
 
-- [環境生命自然科学研究科 ゲノム遺伝解析学](https://www.elst.okayama-u.ac.jp/education/mc/chikyu/areas02_plant/)（門田有希）｜倍数性作物の遺伝子型判定、遺伝子発現解析
+- [環境生命自然科学研究科 ゲノム遺伝解析学](https://www.elst.okayama-u.ac.jp/education/mc/chikyu/areas02_plant/)（門田有希）｜倍数性作物の遺伝子型判定法の開発、サツマイモの遺伝子発現解析
+- [資源植物科学研究所 ゲノム多様性グループ](https://www.rib.okayama-u.ac.jp/barley/research/)（久野裕・最相大輔・山森晃一）｜オオムギのゲノム解析、遺伝資源の多様性評価、形質データベース構築
 - [ヘルスシステム統合科学研究科 生体情報科学（森田研究室）](https://www.bilab.jp/research)（森田瑞樹）｜医療AI、ウェアラブル機器、臨床データ・生体信号の機械学習
 
 ### 沖縄科学技術大学院大学
@@ -273,6 +275,7 @@
 - [医学研究科 臨床系医療科学講座 臨床ゲノム解析学分野](https://matsuo-lab.hs.med.kyoto-u.ac.jp/research.html)（松尾英将）｜急性骨髄性白血病を中心とする血液腫瘍のゲノム解析、臨床データとの統合
 - [医学研究科 ファーマコメトリクス・システム薬理学分野](https://www.med.kyoto-u.ac.jp/research/field/doctoral_course/r-212)（水野知行）｜薬物動態・薬効の数理モデリング、個別化投与設計
 - [理学研究科 生物科学専攻 理論生物物理学分科](https://theory.biophys.kyoto-u.ac.jp/)（高田彰二）｜ゲノム構造と遺伝子発現制御、タンパク質の構造動態、マルチスケール分子シミュレーション、タンパク質–DNA相互作用（ヌクレオソーム）、タンパク質–脂質相互作用
+- [農学研究科 栽培植物起原学分野](https://www.crop-evolution.kais.kyoto-u.ac.jp/index.php/research/)（堺俊之・工藤葵）｜栽培植物と近縁野生種のゲノム配列解析、作物の起源と進化
 - [生態学研究センター 山内研究室](https://www.ecology.kyoto-u.ac.jp/~a-yama/yama_jp/index_jp.html)（山内淳）｜数理生態学、個体群動態と進化動態の相互作用
 
 ### 京都府立大学
@@ -328,6 +331,7 @@
 - [ゲノム・進化研究系 遺伝情報分析研究室](https://www.nig.ac.jp/researchers/laboratories/ikeo/)（池尾一穂）｜比較ゲノム、遺伝子発現解析、分子系統解析、メタゲノム
 - [ゲノム・進化研究系 分子生命史研究室](https://www.nig.ac.jp/researchers/laboratories/kuraku/)（工樂樹洋）｜脊椎動物のゲノム進化、分子系統解析
 - [ゲノム・進化研究系 比較ゲノム解析研究室](https://www.nig.ac.jp/researchers/laboratories/toyoda/)（豊田敦）｜ゲノムアセンブリ、比較ゲノム、マイクロバイオーム
+- [ゲノム・進化研究系 植物遺伝研究室](https://www.nig.ac.jp/researchers/laboratories/sato/)（佐藤豊）｜イネ科植物の比較ゲノム解析、植物の初期発生とゲノム進化
 - [新分野創造研究系 植物進化研究室](https://www.nig.ac.jp/researchers/laboratories/fukushima/)（福島健児）｜食虫植物の形質進化、比較ゲノム解析
 - [新分野創造研究系 理論生態進化研究室](https://www.nig.ac.jp/researchers/laboratories/yamamichi/)（山道真人）｜生態進化動態、数理モデル、メタ解析
 - [バイオデータ研究拠点 ライフサイエンス統合データベース部門（DBCLS）](https://dbcls.rois.ac.jp/)・[連携：東京大学 新領域創成科学研究科 メディカル情報生命専攻 五斗研究室](https://www.cbms.k.u-tokyo.ac.jp/labs/goto/)（五斗進）｜データベース統合、セマンティックウェブ、オープンサイエンス
@@ -540,6 +544,7 @@
 - [新領域創成科学研究科 メディカル情報生命専攻 鎌谷研究室（複雑形質ゲノム解析分野）](https://www.cbms.k.u-tokyo.ac.jp/labs/kamatani.yoichiro/)（鎌谷洋一郎）｜複雑形質のゲノムワイド関連解析（GWAS）、ポリジェニックリスクスコア
 - [新領域創成科学研究科 メディカル情報生命専攻 松田・谷川研究室（クリニカルシークエンス分野）](https://www.cbms.k.u-tokyo.ac.jp/labs/kmatsuda/)（松田浩一・谷川千津）｜希少がんのゲノム解析、疾患感受性遺伝子の探索、バイオバンク
 - [新領域創成科学研究科附属生命データサイエンスセンター メディカルオミクス解析分野](https://www.cbms.k.u-tokyo.ac.jp/labs/asuzuki/)（鈴木絢子）｜肺がんのロングリードゲノム解析、構造異常の検出、がんの多層オミクス解析
+- [農学生命科学研究科 生産・環境生物学専攻 生物測定学研究室](https://www.ut-biomet.org/)（岩田洋佳）｜作物のゲノミック予測、ゲノミックセレクション、ゲノム・環境・形質データの統合解析
 - [農学生命科学研究科 生命情報解析研究室](https://www.iu.a.u-tokyo.ac.jp/kadota/)（門田幸二）｜農学生命情報科学、次世代シーケンスデータ解析
 - [農学生命科学研究科 生物情報工学研究室](https://www.bi.a.u-tokyo.ac.jp/)（寺田透・佐藤玄）｜タンパク質の構造と機能、分子シミュレーション
 - [医学系研究科 遺伝情報学教室](https://www.genome.m.u-tokyo.ac.jp/access_contact.html)（岡田随象）｜遺伝統計学、ヒトゲノム、免疫
@@ -610,7 +615,7 @@
 
 ### 東北大学
 
-- [情報科学研究科 大林研究室](https://www.bio.is.tohoku.ac.jp/)（大林武）｜遺伝子共発現ネットワーク、データベース開発
+- [情報科学研究科 大林研究室](https://www.bio.is.tohoku.ac.jp/)（大林武）｜遺伝子共発現ネットワーク、植物の共発現データベース（ATTED-II）開発
 - [情報科学研究科 木下・西研究室](https://www.sb.ecei.tohoku.ac.jp/lab/research/)（木下賢吾・西羽美）｜ゲノム配列、遺伝子発現、タンパク質機能解析
 - [東北メディカル・メガバンク機構 ゲノム医科学情報学分野](https://www.igm.megabank.tohoku.ac.jp/)（荻島創一）｜ゲノム医療、システム生物学、医療情報
 - [東北メディカル・メガバンク機構 統合ゲノム予測医学分野](https://www.med.tohoku.ac.jp/lab/512/)（清水厚志）｜エピゲノム、DNAメチル化、生物学的年齢の推定
@@ -691,7 +696,7 @@
 
 ### 国立研究開発法人農業・食品産業技術総合研究機構（農研機構）
 
-- [高度分析研究センター ゲノム情報大規模解析グループ](https://www.naro.go.jp/laboratory/naac/introduction/chart/03/index.html)（川原善浩・矢野亮一・熊谷真彦・矢崎裕規）｜ゲノム・トランスクリプトーム解析、オミクスデータベース・可視化ツール開発
+- [高度分析研究センター ゲノム情報大規模解析グループ](https://www.naro.go.jp/laboratory/naac/introduction/chart/03/index.html)（川原善浩・矢野亮一・熊谷真彦・矢崎裕規）｜ゲノム・トランスクリプトーム解析、オミクスデータベース開発、イネなどのゲノム多型の比較・可視化（TASUKE+）
 - [高度分析研究センター 生理活性物質分析グループ](https://www.naro.go.jp/laboratory/naac/introduction/chart/05/index.html)（中川博之）｜メタボローム解析、質量分析イメージング、MRI画像解析
 - [農業情報研究センター 分析・探索グループ](https://www.naro.go.jp/laboratory/rcait/introduction/chart/0403/index.html)（藤岡宏樹・小谷野仁・孫建強）｜遺伝子情報に基づく作物の表現型予測、AI・データベースの活用
 - [農業情報研究センター 予測・制御グループ](https://www.naro.go.jp/laboratory/rcait/introduction/chart/0402/index.html)（森岡涼子）｜機械学習による農業データ解析、作物の3次元モデル、生物と作物の共生モデル
@@ -822,6 +827,7 @@
 
 - [生命医科学研究科 生命情報科学研究室](https://www.tsurumi.yokohama-cu.ac.jp/lab/bioinfo.html)（池口満徳・寺山慧）｜分子シミュレーション、タンパク質・核酸の構造、機械学習
 - [データサイエンス研究科 データサイエンス専攻](https://researcher.yokohama-cu.ac.jp/html/100001296_ja.html)（三澤計治）｜分子進化、集団遺伝学、配列アラインメント
+- [木原生物学研究所 植物ゲノム科学部門 川浦・一色グループ](https://www.yokohama-cu.ac.jp/kihara/labo/syokuge.html)（川浦香奈子・一色正之）｜パンコムギの倍数性ゲノム解析、同祖遺伝子の識別と発現解析
 - [医学研究科 遺伝学教室](https://www-user.yokohama-cu.ac.jp/~genome/?page_id=32)（松本直通）｜希少疾患のゲノム解析、原因遺伝子の同定
 
 ### 横浜薬科大学
