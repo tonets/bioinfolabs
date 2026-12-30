@@ -2,7 +2,7 @@
 
 国内の大学・高等専門学校・研究機関で、バイオインフォマティクス（生命情報科学・生物情報科学）、計算生物学、医療AIに取り組む研究室のリンク集です。進学先や共同研究先を探す際にご活用ください。
 
-138機関 ／ 研究室・研究グループ 470件 ／ 最終更新 2026-12-30
+140機関 ／ 研究室・研究グループ 479件 ／ 最終更新 2026-12-31
 
 [日本地図から研究室を探す](https://tonets.github.io/bioinfolabs/)
 
@@ -17,7 +17,7 @@
 | 構造・創薬 | [構造](https://tonets.github.io/bioinfolabs/?q=構造) ・ [分子動力学](https://tonets.github.io/bioinfolabs/?q=分子動力学) ・ [創薬](https://tonets.github.io/bioinfolabs/?q=創薬) |
 | 相互作用（細胞・タンパク質） | [細胞間](https://tonets.github.io/bioinfolabs/?q=cell-cell) ・ [タンパク質間（PPI）](https://tonets.github.io/bioinfolabs/?q=protein-protein) ・ [タンパク質–ペプチド](https://tonets.github.io/bioinfolabs/?q=protein-peptide) ・ [抗体–抗原](https://tonets.github.io/bioinfolabs/?q=antibody-antigen) |
 | 相互作用（核酸・脂質・低分子） | [タンパク質–RNA](https://tonets.github.io/bioinfolabs/?q=protein-RNA) ・ [タンパク質–DNA](https://tonets.github.io/bioinfolabs/?q=protein-DNA) ・ [タンパク質–脂質](https://tonets.github.io/bioinfolabs/?q=protein-lipid) ・ [タンパク質–リガンド](https://tonets.github.io/bioinfolabs/?q=protein-ligand) |
-| 生体分子の理論解析 | [粗視化](https://tonets.github.io/bioinfolabs/?q=粗視化) ・ [自由エネルギー計算](https://tonets.github.io/bioinfolabs/?q=自由エネルギー計算) ・ [QM/MM](https://tonets.github.io/bioinfolabs/?q=QM%2FMM) ・ [溶液理論](https://tonets.github.io/bioinfolabs/?q=溶液理論) ・ [天然変性タンパク質](https://tonets.github.io/bioinfolabs/?q=天然変性タンパク質) |
+| 生体分子の理論解析 | [粗視化](https://tonets.github.io/bioinfolabs/?q=粗視化) ・ [自由エネルギー計算](https://tonets.github.io/bioinfolabs/?q=自由エネルギー計算) ・ [QM/MM](https://tonets.github.io/bioinfolabs/?q=QM%2FMM) ・ [FMO](https://tonets.github.io/bioinfolabs/?q=FMO) ・ [溶液理論](https://tonets.github.io/bioinfolabs/?q=溶液理論) ・ [天然変性タンパク質](https://tonets.github.io/bioinfolabs/?q=天然変性タンパク質) |
 | 理論・システム | [理論生物学](https://tonets.github.io/bioinfolabs/?q=理論生物学) ・ [システム生物学](https://tonets.github.io/bioinfolabs/?q=システム生物学) |
 | 医学・疾患 | [医療AI](https://tonets.github.io/bioinfolabs/?q=医療AI) ・ [がん](https://tonets.github.io/bioinfolabs/?q=がん) ・ [免疫](https://tonets.github.io/bioinfolabs/?q=免疫) |
 | 情報解析 | [機械学習](https://tonets.github.io/bioinfolabs/?q=機械学習) ・ [画像](https://tonets.github.io/bioinfolabs/?q=画像) ・ [データベース](https://tonets.github.io/bioinfolabs/?q=データベース) |
@@ -33,7 +33,7 @@
 
 〔た行〕 [千葉工業大学](https://tonets.github.io/bioinfolabs/?org=千葉工業大学) ・ [千葉大学](https://tonets.github.io/bioinfolabs/?org=千葉大学) ・ [中央大学](https://tonets.github.io/bioinfolabs/?org=中央大学) ・ [筑波大学](https://tonets.github.io/bioinfolabs/?org=筑波大学) ・ [データサイエンス共同利用基盤施設](https://tonets.github.io/bioinfolabs/?org=大学共同利用機関法人情報・システム研究機構%20データサイエンス共同利用基盤施設) ・ [東海大学](https://tonets.github.io/bioinfolabs/?org=東海大学) ・ [東京医科大学](https://tonets.github.io/bioinfolabs/?org=東京医科大学) ・ [東京海洋大学](https://tonets.github.io/bioinfolabs/?org=東京海洋大学) ・ [東京科学大学](https://tonets.github.io/bioinfolabs/?org=東京科学大学) ・ [東京情報大学](https://tonets.github.io/bioinfolabs/?org=東京情報大学) ・ [東京大学](https://tonets.github.io/bioinfolabs/?org=東京大学) ・ [東京電機大学](https://tonets.github.io/bioinfolabs/?org=東京電機大学) ・ [東京都医学総合研究所](https://tonets.github.io/bioinfolabs/?org=公益財団法人東京都医学総合研究所) ・ [東京都立大学](https://tonets.github.io/bioinfolabs/?org=東京都立大学) ・ [東京農業大学](https://tonets.github.io/bioinfolabs/?org=東京農業大学) ・ [東京農工大学](https://tonets.github.io/bioinfolabs/?org=東京農工大学) ・ [東京薬科大学](https://tonets.github.io/bioinfolabs/?org=東京薬科大学) ・ [東京理科大学](https://tonets.github.io/bioinfolabs/?org=東京理科大学) ・ [統計数理研究所](https://tonets.github.io/bioinfolabs/?org=大学共同利用機関法人情報・システム研究機構%20統計数理研究所) ・ [東邦大学](https://tonets.github.io/bioinfolabs/?org=東邦大学) ・ [東北医科薬科大学](https://tonets.github.io/bioinfolabs/?org=東北医科薬科大学) ・ [東北大学](https://tonets.github.io/bioinfolabs/?org=東北大学) ・ [徳島大学](https://tonets.github.io/bioinfolabs/?org=徳島大学) ・ [鳥取大学](https://tonets.github.io/bioinfolabs/?org=鳥取大学) ・ [富山大学](https://tonets.github.io/bioinfolabs/?org=富山大学) ・ [豊橋技術科学大学](https://tonets.github.io/bioinfolabs/?org=豊橋技術科学大学)
 
-〔な行〕 [長崎大学](https://tonets.github.io/bioinfolabs/?org=長崎大学) ・ [長浜バイオ大学](https://tonets.github.io/bioinfolabs/?org=長浜バイオ大学) ・ [名古屋工業大学](https://tonets.github.io/bioinfolabs/?org=名古屋工業大学) ・ [名古屋大学](https://tonets.github.io/bioinfolabs/?org=名古屋大学) ・ [ナノ医療イノベーションセンター（iCONM）](https://tonets.github.io/bioinfolabs/?org=公益財団法人川崎市産業振興財団%20ナノ医療イノベーションセンター（iCONM）) ・ [奈良先端科学技術大学院大学](https://tonets.github.io/bioinfolabs/?org=奈良先端科学技術大学院大学) ・ [新潟大学](https://tonets.github.io/bioinfolabs/?org=新潟大学) ・ [日本大学](https://tonets.github.io/bioinfolabs/?org=日本大学) ・ [農業・食品産業技術総合研究機構（農研機構）](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人農業・食品産業技術総合研究機構（農研機構）)
+〔な行〕 [長崎大学](https://tonets.github.io/bioinfolabs/?org=長崎大学) ・ [長浜バイオ大学](https://tonets.github.io/bioinfolabs/?org=長浜バイオ大学) ・ [名古屋工業大学](https://tonets.github.io/bioinfolabs/?org=名古屋工業大学) ・ [名古屋市立大学](https://tonets.github.io/bioinfolabs/?org=名古屋市立大学) ・ [名古屋大学](https://tonets.github.io/bioinfolabs/?org=名古屋大学) ・ [ナノ医療イノベーションセンター（iCONM）](https://tonets.github.io/bioinfolabs/?org=公益財団法人川崎市産業振興財団%20ナノ医療イノベーションセンター（iCONM）) ・ [奈良先端科学技術大学院大学](https://tonets.github.io/bioinfolabs/?org=奈良先端科学技術大学院大学) ・ [新潟大学](https://tonets.github.io/bioinfolabs/?org=新潟大学) ・ [日本大学](https://tonets.github.io/bioinfolabs/?org=日本大学) ・ [農業・食品産業技術総合研究機構（農研機構）](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人農業・食品産業技術総合研究機構（農研機構）)
 
 〔は行〕 [浜松医科大学](https://tonets.github.io/bioinfolabs/?org=浜松医科大学) ・ [兵庫県立大学](https://tonets.github.io/bioinfolabs/?org=兵庫県立大学) ・ [弘前大学](https://tonets.github.io/bioinfolabs/?org=弘前大学) ・ [広島大学](https://tonets.github.io/bioinfolabs/?org=広島大学) ・ [福井県立大学](https://tonets.github.io/bioinfolabs/?org=福井県立大学) ・ [福井大学](https://tonets.github.io/bioinfolabs/?org=福井大学) ・ [藤田医科大学](https://tonets.github.io/bioinfolabs/?org=藤田医科大学) ・ [物質・材料研究機構（NIMS）](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人物質・材料研究機構（NIMS）) ・ [分子科学研究所](https://tonets.github.io/bioinfolabs/?org=大学共同利用機関法人自然科学研究機構%20分子科学研究所) ・ [放射線影響研究所](https://tonets.github.io/bioinfolabs/?org=公益財団法人放射線影響研究所) ・ [北陸先端科学技術大学院大学](https://tonets.github.io/bioinfolabs/?org=北陸先端科学技術大学院大学) ・ [星薬科大学](https://tonets.github.io/bioinfolabs/?org=星薬科大学) ・ [北海道大学](https://tonets.github.io/bioinfolabs/?org=北海道大学)
 
@@ -41,7 +41,7 @@
 
 〔や行〕 [山形大学](https://tonets.github.io/bioinfolabs/?org=山形大学) ・ [山口大学](https://tonets.github.io/bioinfolabs/?org=山口大学) ・ [山梨大学](https://tonets.github.io/bioinfolabs/?org=山梨大学) ・ [横浜市立大学](https://tonets.github.io/bioinfolabs/?org=横浜市立大学) ・ [横浜薬科大学](https://tonets.github.io/bioinfolabs/?org=横浜薬科大学)
 
-〔ら行〕 [理化学研究所](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人理化学研究所) ・ [立命館大学](https://tonets.github.io/bioinfolabs/?org=立命館大学) ・ [琉球大学](https://tonets.github.io/bioinfolabs/?org=琉球大学) ・ [龍谷大学](https://tonets.github.io/bioinfolabs/?org=龍谷大学) ・ [量子科学技術研究開発機構](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人量子科学技術研究開発機構)
+〔ら行〕 [理化学研究所](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人理化学研究所) ・ [立教大学](https://tonets.github.io/bioinfolabs/?org=立教大学) ・ [立命館大学](https://tonets.github.io/bioinfolabs/?org=立命館大学) ・ [琉球大学](https://tonets.github.io/bioinfolabs/?org=琉球大学) ・ [龍谷大学](https://tonets.github.io/bioinfolabs/?org=龍谷大学) ・ [量子科学技術研究開発機構](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人量子科学技術研究開発機構)
 
 〔わ行〕 [早稲田大学](https://tonets.github.io/bioinfolabs/?org=早稲田大学)
 
@@ -134,6 +134,7 @@
 - [基礎工学研究科 物質創成専攻 分子集合系化学工学グループ](https://www.cheng.es.osaka-u.ac.jp/matubayasi/)（松林伸幸）｜エネルギー表示溶液理論、タンパク質・脂質膜の分子動力学、溶媒和自由エネルギー計算（ERmod）
 - [医学系研究科 人工知能画像診断学共同研究講座](https://www.ai-radiol.med.osaka-u.ac.jp/)（堀雅敏・鈴木裕紀）｜医療AI、画像診断支援、医用画像データベース
 - [医学系研究科 精神医学教室 生物学的精神医学研究室](https://www.med.osaka-u.ac.jp/pub/psy/laboratories/lab05/)（橋本亮太・山森英長・藤本美智子）｜統合失調症などの中間表現型とゲノムの解析、認知ゲノム研究データベース
+- [薬学研究科 量子生命情報薬学分野](https://ryojo.phs.osaka-u.ac.jp/)（福澤薫・高谷大輔）｜フラグメント分子軌道法（FMO）、タンパク質–リガンド相互作用解析、創薬分子設計
 
 ### 岡山大学
 
@@ -183,6 +184,7 @@
 ### 鹿児島大学
 
 - [医歯学総合研究科 データサイエンス分野](https://www2.kufm.kagoshima-u.ac.jp/field/data-science/)（中岡博史）｜統計遺伝学、体細胞変異の空間解析、医療AI
+- [工学部 先進工学科 化学生命工学プログラム 生命計算化学研究室（石川研究室）](https://www.cb.kagoshima-u.ac.jp/ishikawa/)（石川岳志）｜フラグメント分子軌道法（FMO）、タンパク質間相互作用のドッキング解析、抗体–抗原相互作用とエピトープ予測
 
 ### 公益財団法人かずさDNA研究所
 
@@ -335,6 +337,7 @@
 
 - [農学研究科 生物化学研究室 林グループ](https://www.lab.kobe-u.ac.jp/ans-biologicalchemistry/research_13.html)（林大輝）｜脂質関連タンパク質の機能解析、分子動力学シミュレーション、タンパク質–脂質相互作用（ホスホリパーゼA2の基質特異性）
 - [人間発達環境学研究科 源研究室](https://www2.kobe-u.ac.jp/~minamoto/)（源利文）｜環境DNA分析手法の開発、海域・淡水域の生物多様性解析
+- [システム情報学研究科 システム情報学専攻 知的データ処理研究室（大川研究室）](https://www.lab.kobe-u.ac.jp/csi-ohkawa/)（大川剛直・小松瑞果・中田柊也）｜タンパク質立体構造のデータマイニング、タンパク質–リガンド複合体構造予測、化学言語モデル
 
 ### 大学共同利用機関法人情報・システム研究機構 国立遺伝学研究所
 
@@ -426,7 +429,7 @@
 
 ### 国立研究開発法人産業技術総合研究所
 
-- [細胞分子工学研究部門 生物データサイエンス研究グループ](https://unit.aist.go.jp/dlsbt/life_researcher/IMAI_Kenichiro.html)（今井賢一郎）｜タンパク質–リガンド相互作用、薬剤結合部位の予測、修飾RNA、医療データ解析
+- [細胞分子工学研究部門 生物データサイエンスグループ](https://unit.aist.go.jp/cmb5/ja/group/7-9Group.html)（今井賢一郎・本野千恵）｜タンパク質–リガンド相互作用、分子動力学と機械学習による薬剤結合部位の予測（CrypTothML）、修飾RNA、医療データ解析
 - [細胞分子工学研究部門 分子細胞マルチオミクス研究グループ](https://unit.aist.go.jp/cmb5/ja/group/1-9Group.html)（佐藤隆）｜糖鎖プロファイリング、グライコプロテオーム
 - [人工知能研究センター インテリジェントバイオインフォマティクス研究チーム](https://www.airc.aist.go.jp/ibrt/)・[連携：東京大学 新領域創成科学研究科 メディカル情報生命専攻 富井研究室](https://www.cbms.k.u-tokyo.ac.jp/labs/k-tomii/)・[連携：奈良先端科学技術大学院大学 先端科学技術研究科 情報科学領域 生体分子情報学研究室](https://isw3.naist.jp/Research/cl-mbi-ja.html)（富井健太郎・川田健太郎）｜タンパク質の構造・機能予測、分子間相互作用、計算生物学
 - [バイオものづくり研究センター バイオ情報工学研究チーム](https://bprc.aist.go.jp/bier)（平野悠）｜オミクス、細胞のモデル化、バイオものづくり
@@ -648,6 +651,7 @@
 
 - [情報科学研究科 大林研究室](https://www.bio.is.tohoku.ac.jp/)（大林武）｜遺伝子共発現ネットワーク、植物の共発現データベース（ATTED-II）開発
 - [情報科学研究科 木下・西研究室](https://www.sb.ecei.tohoku.ac.jp/lab/research/)（木下賢吾・西羽美・川端猛）｜ゲノム配列、遺伝子発現、タンパク質機能解析、立体構造からの相互作用分子予測
+- [工学研究科 応用物理学専攻 数理物理学分野](https://www.eng.tohoku.ac.jp/research/researchers/v-%2C-id%2C0cda96f1-4e61-4647-a98a-95f4ff5000f2.html)（吉留崇）｜深層学習によるタンパク質の水和分布推定、タンパク質–リガンド結合部位予測
 - [東北メディカル・メガバンク機構 ゲノム医科学情報学分野](https://www.igm.megabank.tohoku.ac.jp/)（荻島創一）｜ゲノム医療、システム生物学、医療情報
 - [東北メディカル・メガバンク機構 統合ゲノム予測医学分野](https://www.med.tohoku.ac.jp/lab/512/)（清水厚志）｜エピゲノム、DNAメチル化、生物学的年齢の推定
 - [東北メディカル・メガバンク機構 ゲノム遺伝統計学分野](https://www.megabank.tohoku.ac.jp/tommo/member/member05)（田宮元）｜ゲノムワイド関連解析（GWAS）、全ゲノム配列に基づく疾患リスク予測
@@ -700,6 +704,10 @@
 ### 名古屋工業大学
 
 - [工学部 情報工学科 烏山研究室](https://www-als.ics.nitech.ac.jp/~karasuyama/index_J.html)（烏山昌幸）｜統計的機械学習、生物データ解析
+
+### 名古屋市立大学
+
+- [データサイエンス研究科 安部研究室](https://www.ds.nagoya-cu.ac.jp/faculty/ambe/)（安部賀央里）｜医療ビッグデータ解析、医薬品の副作用解析、機械学習による毒性予測
 
 ### 名古屋大学
 
@@ -843,15 +851,18 @@
 ### 明治大学
 
 - [理工学部 電気電子生命学科 生命情報科学研究室](https://www.meijilsilab.com/)（池田（向井）有理）｜膜タンパク質、細胞内局在予測
+- [理工学部 物理学科 生物物理第一研究室](https://www.isc.meiji.ac.jp/~physics/research/mitsutake.html)（光武亜代理）｜分子動力学シミュレーション、タンパク質の構造変化と機能の解析
 
 ### 明治薬科大学
 
 - [薬学部 生命情報科学研究室](https://u-lab.my-pharm.ac.jp/~tominaga/)（富永大介）｜生物システムのモデル同定、非線形最適化
+- [薬学部 医療分子解析学研究室](https://u-lab.my-pharm.ac.jp/~mminfo/)（植沢芳広）｜計算毒性学、化学構造に基づく生理活性予測、副作用データマイニング
 
 ### 名城大学
 
 - [農学部 生物資源学科 分子生物情報学研究室](https://www-agr.meijo-u.ac.jp/cgi-bin/labo03/)（兒島孝明）｜転写制御ネットワーク、タンパク質構造解析
 - [情報工学部 情報工学科 医用画像情報工学研究室（寺本研究室）](https://sites.google.com/view/teralab-ai)（寺本篤司）｜医療AI、医用画像解析、コンピュータ支援診断
+- [薬学部 生物物理化学研究室](https://www-yaku.meijo-u.ac.jp/kenkyu/biophysical/study/)（小田彰史・仲吉朝希）｜構造ベース創薬、分子動力学シミュレーション、タンパク質–リガンドドッキング
 
 ## や行
 
@@ -923,6 +934,10 @@
 - [脳神経科学研究センター 数理脳科学研究チーム](https://www.riken.jp/research/labs/cbs/neur_comput_adapt/index.html)（豊泉太郎）｜神経回路の適応と学習、数理モデル、情報理論
 - [脳神経科学研究センター 脳型知能理論研究ユニット](https://www.riken.jp/research/labs/cbs/brain_intell_theor/index.html)（磯村拓哉）｜脳の生成モデル、神経回路の推論、シナプス可塑性
 - [環境資源科学研究センター メタボローム情報研究チーム](https://www.riken.jp/research/labs/csrs/metabolom_inf/)（有田正規）｜メタボローム、代謝ネットワーク
+
+### 立教大学
+
+- [理学部 化学科 望月研究室](https://univdb.rikkyo.ac.jp/view?l=ja&u=1267)（望月祐志）｜フラグメント分子軌道法（FMO）、ABINIT-MPの開発、生体分子の量子化学計算
 
 ### 立命館大学
 
