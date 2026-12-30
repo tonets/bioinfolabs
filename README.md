@@ -808,7 +808,7 @@
 
 ### 横浜薬科大学
 
-- [薬学部 iPSプロジェクト統括室](https://www.hamayaku.ac.jp/about/teachers/post_36.html)・[研究業績集](https://www.hamayaku.ac.jp/images/material/56/files/study_record_2024.pdf#page=231)（曽根秀子）｜iPS細胞、機械学習、毒性評価
+- [薬学部 iPSプロジェクト統括室](https://www.hamayaku.ac.jp/about/teachers/post_36.html)（曽根秀子）｜iPS細胞、機械学習、毒性評価
 
 ## ら行
 
