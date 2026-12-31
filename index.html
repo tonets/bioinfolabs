@@ -343,15 +343,17 @@ function parse(md){
  if(!m)continue;
  const links=Array.from(m[1].matchAll(/\[([^\]]+)\]\((https?:\/\/[^)]+)\)/g),x=>[x[1],x[2]]);
  if(!links.length)continue;
- const who=m[2],topics=m[3].replace(/\[([^\]]+)\]\([^)]+\)/g,'$1');
+ const [summary,extra='']=m[3].split(/\s*<!-- search: /);
+ const who=m[2],topics=summary.replace(/\[([^\]]+)\]\([^)]+\)/g,'$1');
  const key=org+'|'+who.split('・')[0].replace(/［[^］]*］$/,'');
  const site=lookup.get(norm(key+'|'+links[0][0]))||lookup.get(norm(key));
  const kind=/大学$|高等専門学校$/.test(org)?'大学・高専':'研究機関';
- const marine=/海洋生物|海洋微生物|海洋プランクトン|海洋生命科学部|海藻|海産|サンゴ|海域|魚介類|水産資源|クルマエビ|養殖魚/.test(links[0][0]+' '+topics);
- const subject=links[0][0]+' '+topics;
+ const keywords=topics+' '+extra.replace(/ -->$/,'');
+ const marine=/海洋生物|海洋微生物|海洋プランクトン|海洋生命科学部|海藻|海産|サンゴ|海域|魚介類|水産資源|クルマエビ|養殖魚/.test(links[0][0]+' '+keywords);
+ const subject=links[0][0]+' '+keywords;
  const plantGenome=/植物|作物|イネ|ダイズ|オオムギ|コムギ|樹木|針葉樹|果樹|農林水産物/.test(subject)
   && /ゲノム|ゲノミクス|ゲノミック|遺伝子型|遺伝子情報|形質関連遺伝子|共発現|GWAS/.test(subject);
- const text=[org,who,topics,topics.includes('分子動力学')?'分子シミュレーション':'',plantGenome?'植物ゲノム':'',marine?'海洋生物':'',...links.map(l=>l[0]),site?.pref,site?.name].filter(Boolean).map(searchNorm).join(' ');
+ const text=[org,who,keywords,keywords.includes('分子動力学')?'分子シミュレーション':'',plantGenome?'植物ゲノム':'',marine?'海洋生物':'',...links.map(l=>l[0]),site?.pref,site?.name].filter(Boolean).map(searchNorm).join(' ');
  const universityPartner=links.some(([title])=>title.startsWith('連携：')&&title.includes('大学'));
  rows.push({org,links,who,topics,site,kind,text,universityPartner})
  }

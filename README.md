@@ -184,7 +184,7 @@
 ### 鹿児島大学
 
 - [医歯学総合研究科 データサイエンス分野](https://www2.kufm.kagoshima-u.ac.jp/field/data-science/)（中岡博史）｜統計遺伝学、体細胞変異の空間解析、医療AI
-- [工学部 先進工学科 化学生命工学プログラム 生命計算化学研究室（石川研究室）](https://www.cb.kagoshima-u.ac.jp/ishikawa/)（石川岳志）｜フラグメント分子軌道法（FMO）、タンパク質間相互作用のドッキング解析、抗体–抗原相互作用とエピトープ予測
+- [工学部 先進工学科 化学生命工学プログラム 生命計算化学研究室（石川研究室）](https://www.cb.kagoshima-u.ac.jp/ishikawa/)（石川岳志）｜フラグメント分子軌道法（FMO）、タンパク質間ドッキング、エピトープ予測 <!-- search: タンパク質間相互作用、抗体–抗原相互作用 -->
 
 ### 公益財団法人かずさDNA研究所
 
@@ -275,8 +275,8 @@
 - [iPS細胞研究所 藤渕研究室](https://www.stemcellinformatics.net/)（藤渕航）｜幹細胞情報学、シングルセル解析、細胞種同定
 - [情報学研究科 医療情報学講座（医学部附属病院 医療情報企画部）](https://www.soc.i.kyoto-u.ac.jp/course/medical_informatics/)（黒田知宏・森由希子・油谷暁）｜医療AI、臨床テキストマイニング、診療支援
 - [白眉センター・医生物学研究所 セルメカニクスとシングルセルゲノミクスの統合](https://www.hakubi.kyoto-u.ac.jp/mem/shiomi/)（塩見晃史）｜細胞の力学特性と遺伝子発現を統合するシングルセル解析技術（ELASTomics）の開発
-- [医生物学研究所 ゲノム生物物理学分野](https://www.infront.kyoto-u.ac.jp/laboratory/)（寺川剛）｜クロマチン構造の動態、タンパク質–DNA相互作用、粗視化分子動力学シミュレーション、1分子イメージング
-- [医生物学研究所 生命データサイエンス分野](https://www.infront.kyoto-u.ac.jp/laboratory/labo32/)（Alexis Vandenbon）｜シングルセル・空間トランスクリプトームの統合解析、DeepSpaceDBの開発、細胞間相互作用の推定（CellChat）
+- [医生物学研究所 ゲノム生物物理学分野](https://www.infront.kyoto-u.ac.jp/laboratory/)（寺川剛）｜クロマチン構造の動態、粗視化分子動力学、1分子イメージング <!-- search: タンパク質–DNA相互作用 -->
+- [医生物学研究所 生命データサイエンス分野](https://www.infront.kyoto-u.ac.jp/laboratory/labo32/)（Alexis Vandenbon）｜シングルセル・空間トランスクリプトーム解析、細胞間相互作用の推定 <!-- search: DeepSpaceDB、CellChat -->
 - [医生物学研究所 数理生物学分野](https://www.infront.kyoto-u.ac.jp/laboratory/labo39/)（望月敦史・石川雅人）｜理論生物学、遺伝子制御ネットワークの数理解析、代謝系の構造感度解析
 - [医生物学研究所 バイオメカニクス分野](https://www.infront.kyoto-u.ac.jp/laboratory/labo25/)（安達泰治・牧功一郎）｜形態形成の数理モデリング、骨リモデリングのシミュレーション
 - [医学研究科附属ゲノム医学センター 統計遺伝学分野](https://www.med.kyoto-u.ac.jp/research/field/doctoral_course/r-233)（中込滋樹）｜古代人と現代人の集団ゲノム解析、遺伝的多様性と疾患リスク
@@ -284,7 +284,7 @@
 - [医学研究科 臨床系医療科学講座 臨床ゲノム解析学分野](https://matsuo-lab.hs.med.kyoto-u.ac.jp/research.html)（松尾英将）｜急性骨髄性白血病を中心とする血液腫瘍のゲノム解析、臨床データとの統合
 - [医学研究科 ファーマコメトリクス・システム薬理学分野](https://www.med.kyoto-u.ac.jp/research/field/doctoral_course/r-212)（水野知行）｜薬物動態・薬効の数理モデリング、個別化投与設計
 - [理学研究科 化学専攻 理論化学分科](https://www.kuchem.kyoto-u.ac.jp/tcs.html)（林重彦）｜分子動力学、QM/MM法による酵素反応の解析、分子モーター、自由エネルギー計算
-- [理学研究科 生物科学専攻 理論生物物理学分科](https://theory.biophys.kyoto-u.ac.jp/)（高田彰二）｜ゲノム構造と遺伝子発現制御、タンパク質の構造動態、粗視化分子動力学（CafeMol）、タンパク質–DNA相互作用（ヌクレオソーム）、タンパク質–脂質相互作用
+- [理学研究科 生物科学専攻 理論生物物理学分科](https://theory.biophys.kyoto-u.ac.jp/)（高田彰二）｜ゲノム構造と遺伝子発現制御、タンパク質の構造動態、粗視化分子動力学 <!-- search: CafeMol、タンパク質–DNA相互作用、ヌクレオソーム、タンパク質–脂質相互作用 -->
 - [農学研究科 栽培植物起原学分野](https://www.crop-evolution.kais.kyoto-u.ac.jp/index.php/research/)（堺俊之・工藤葵）｜栽培植物と近縁野生種のゲノム配列解析、作物の起源と進化
 - [生態学研究センター 山内研究室](https://www.ecology.kyoto-u.ac.jp/~a-yama/yama_jp/index_jp.html)（山内淳）｜数理生態学、個体群動態と進化動態の相互作用
 
@@ -321,7 +321,7 @@
 ### 慶應義塾大学
 
 - [理工学部 生命情報学科 福永研究室](https://fukunagatsu.github.io/)（福永津嵩）｜機能性RNA、微生物ゲノム、配列解析
-- [理工学部 システムデザイン工学科 山本研究室](https://yamamoto.sd.keio.ac.jp/)（山本詠士）｜生体膜の分子動力学、タンパク質間相互作用、タンパク質–脂質相互作用、タンパク質–リガンド相互作用と結合親和性予測
+- [理工学部 システムデザイン工学科 山本研究室](https://yamamoto.sd.keio.ac.jp/)（山本詠士）｜生体膜の分子動力学、タンパク質–脂質相互作用、結合親和性予測 <!-- search: タンパク質間相互作用、タンパク質–リガンド相互作用 -->
 - [理工学部 生命情報学科 舟橋研究室](https://www.keio.ac.jp/ja/faculty/k_100011810/)（舟橋啓）｜システム生物学、細胞シミュレーション、数理モデリング
 - [政策・メディア研究科 河野研究室](https://www.nkono.org/)（河野暢明）｜細菌ゲノム、タンパク質材料、マルチオミクス
 - [先端生命科学研究所 荒川グループ](https://bioinformatician.org/glab/)・[SFC研究所 システムバイオロジー・ラボ（鈴木治夫・内藤泰宏）](https://www.kri.sfc.keio.ac.jp/ja/lab/sys_bio/)（荒川和晴）｜ゲノム比較解析、マルチオミクス、システム生物学、数理モデリング
@@ -335,7 +335,7 @@
 
 ### 神戸大学
 
-- [農学研究科 生物化学研究室 林グループ](https://www.lab.kobe-u.ac.jp/ans-biologicalchemistry/research_13.html)（林大輝）｜脂質関連タンパク質の機能解析、分子動力学シミュレーション、タンパク質–脂質相互作用（ホスホリパーゼA2の基質特異性）
+- [農学研究科 生物化学研究室 林グループ](https://www.lab.kobe-u.ac.jp/ans-biologicalchemistry/research_13.html)（林大輝）｜脂質関連タンパク質の機能解析、分子動力学シミュレーション <!-- search: タンパク質–脂質相互作用、ホスホリパーゼA2 -->
 - [人間発達環境学研究科 源研究室](https://www2.kobe-u.ac.jp/~minamoto/)（源利文）｜環境DNA分析手法の開発、海域・淡水域の生物多様性解析
 - [システム情報学研究科 システム情報学専攻 知的データ処理研究室（大川研究室）](https://www.lab.kobe-u.ac.jp/csi-ohkawa/)（大川剛直・小松瑞果・中田柊也）｜タンパク質立体構造のデータマイニング、タンパク質–リガンド複合体構造予測、化学言語モデル
 
@@ -354,7 +354,7 @@
 - [ゲノム・進化研究系 植物遺伝研究室](https://www.nig.ac.jp/researchers/laboratories/sato/)（佐藤豊）｜イネ科植物の比較ゲノム解析、植物の初期発生とゲノム進化
 - [新分野創造研究系 植物進化研究室](https://www.nig.ac.jp/researchers/laboratories/fukushima/)（福島健児）｜食虫植物の形質進化、比較ゲノム解析
 - [新分野創造研究系 理論生態進化研究室](https://www.nig.ac.jp/researchers/laboratories/yamamichi/)（山道真人）｜生態進化動態、数理モデル、メタ解析
-- [バイオデータ研究拠点 ライフサイエンス統合データベース部門（DBCLS）](https://dbcls.rois.ac.jp/)・[連携：東京大学 新領域創成科学研究科 メディカル情報生命専攻 五斗研究室](https://www.cbms.k.u-tokyo.ac.jp/labs/goto/)（五斗進・藤原豊史）｜データベース統合、セマンティックウェブ、オープンサイエンス、希少疾患データベース（PubCaseFinder、NanbyoData）
+- [バイオデータ研究拠点 ライフサイエンス統合データベース部門（DBCLS）](https://dbcls.rois.ac.jp/)・[連携：東京大学 新領域創成科学研究科 メディカル情報生命専攻 五斗研究室](https://www.cbms.k.u-tokyo.ac.jp/labs/goto/)（五斗進・藤原豊史）｜データベース統合、セマンティックウェブ、希少疾患データベース <!-- search: オープンサイエンス、PubCaseFinder、NanbyoData -->
 
 ### 国立医薬品食品衛生研究所
 
@@ -382,7 +382,7 @@
 - [研究所 分子腫瘍学分野](https://www.ncch-accel.ncc.go.jp/jp/ri/division/molecular_oncology/index.html)（片岡圭亮）｜造血器腫瘍のゲノム解析、シングルセル解析
 - [研究所 免疫ゲノム解析部門](https://www.ncch-accel.ncc.go.jp/jp/ri/department_of_Immuno_genomic_medicine/index.html)（小山正平・小林民代）｜腫瘍微小環境の免疫解析、シングルセル遺伝子発現解析
 - [研究所 臨床ゲノム解析部門・先端医療開発センター ゲノムトランスレーショナルリサーチ分野（築地）](https://www.ncc.go.jp/jp/epoc/division/translational_genomics/tsukiji/index.html)（市川仁）｜臨床ゲノム検査、肉腫・白血病のバイオマーカー探索
-- [先端医療開発センター トランスレーショナルインフォマティクス分野（柏）](https://www.ncc.go.jp/jp/epoc/division/translational_informatics/kashiwa/index.html)・[連携：東京大学 新領域創成科学研究科 メディカル情報生命専攻 山下研究室](https://www.cbms.k.u-tokyo.ac.jp/labs/riuyamas/)（土原一哉・山下理宇・牧野嶋秀樹）｜医療AI、がんゲノム解析、臨床・オミクスデータの統合解析、空間オミクス、がんと微生物叢
+- [先端医療開発センター トランスレーショナルインフォマティクス分野（柏）](https://www.ncc.go.jp/jp/epoc/division/translational_informatics/kashiwa/index.html)・[連携：東京大学 新領域創成科学研究科 メディカル情報生命専攻 山下研究室](https://www.cbms.k.u-tokyo.ac.jp/labs/riuyamas/)（土原一哉・山下理宇・牧野嶋秀樹）｜医療AI、がんゲノム解析、臨床・オミクスデータの統合解析 <!-- search: 空間オミクス、がんと微生物叢 -->
 - [がん対策研究所 データサイエンス研究部](https://www.ncc.go.jp/jp/icc/surveill-policy-eval/index.html)（片野田耕太）｜がんの罹患・死亡統計、記述疫学、がん対策のシミュレーション
 - [がん対策研究所 生物統計研究部](https://www.ncc.go.jp/jp/icc/biostat/index.html)（口羽文）｜バイオマーカー評価、複数のデータソースを統合する統計手法の開発
 - [東病院 データサイエンス部](https://www.ncc.go.jp/jp/ncce/division/drug_diagnostic_development/data_science/index.html)（三角俊裕）｜がん臨床試験データの共有基盤、リアルワールドデータ解析、生物統計
@@ -429,7 +429,7 @@
 
 ### 国立研究開発法人産業技術総合研究所
 
-- [細胞分子工学研究部門 生物データサイエンスグループ](https://unit.aist.go.jp/cmb5/ja/group/7-9Group.html)（今井賢一郎・本野千恵）｜タンパク質–リガンド相互作用、分子動力学と機械学習による薬剤結合部位の予測（CrypTothML）、修飾RNA、医療データ解析
+- [細胞分子工学研究部門 生物データサイエンスグループ](https://unit.aist.go.jp/cmb5/ja/group/7-9Group.html)（今井賢一郎・本野千恵）｜薬剤結合部位の予測、修飾RNA、医療データ解析 <!-- search: タンパク質–リガンド相互作用、分子動力学、機械学習、CrypTothML -->
 - [細胞分子工学研究部門 分子細胞マルチオミクス研究グループ](https://unit.aist.go.jp/cmb5/ja/group/1-9Group.html)（佐藤隆）｜糖鎖プロファイリング、グライコプロテオーム
 - [人工知能研究センター インテリジェントバイオインフォマティクス研究チーム](https://www.airc.aist.go.jp/ibrt/)・[連携：東京大学 新領域創成科学研究科 メディカル情報生命専攻 富井研究室](https://www.cbms.k.u-tokyo.ac.jp/labs/k-tomii/)・[連携：奈良先端科学技術大学院大学 先端科学技術研究科 情報科学領域 生体分子情報学研究室](https://isw3.naist.jp/Research/cl-mbi-ja.html)（富井健太郎・川田健太郎）｜タンパク質の構造・機能予測、分子間相互作用、計算生物学
 - [バイオものづくり研究センター バイオ情報工学研究チーム](https://bprc.aist.go.jp/bier)（平野悠）｜オミクス、細胞のモデル化、バイオものづくり
@@ -540,7 +540,7 @@
 ### 東京科学大学
 
 - [情報理工学院 石田研究室](https://www.cb.cs.titech.ac.jp/)（石田貴士）｜タンパク質構造予測、タンパク質間相互作用予測、計算創薬、生命科学への機械学習の応用
-- [情報理工学院 大上研究室](https://www.li.comp.isct.ac.jp/)（大上雅史）｜構造バイオインフォマティクス、タンパク質間相互作用、AI創薬、結合自由エネルギー計算（FEP）、タンパク質–ペプチド相互作用（環状ペプチドの複合体構造予測）、タンパク質–リガンド相互作用、抗体–抗原相互作用と抗体設計
+- [情報理工学院 大上研究室](https://www.li.comp.isct.ac.jp/)（大上雅史）｜構造バイオインフォマティクス、AI創薬、抗体設計 <!-- search: タンパク質間相互作用、結合自由エネルギー計算（FEP）、タンパク質–ペプチド相互作用、環状ペプチドの複合体構造予測、タンパク質–リガンド相互作用、抗体–抗原相互作用 -->
 - [情報理工学院 柳澤研究室](https://www.bi.comp.isct.ac.jp/)（柳澤渓甫）｜構造バイオインフォマティクス、創薬、量子アニーリング
 - [情報理工学院 秋山研究室](https://www.bi.cs.titech.ac.jp/)（秋山泰）｜タンパク質間相互作用予測、配列解析、高性能計算
 - [情報理工学院 関嶋研究室](https://strdb.s.isct.ac.jp/html/100002201_ja.html)（関嶋政和）｜計算創薬、分子生成、機械学習
@@ -584,7 +584,7 @@
 - [医学部 健康総合科学科 人類遺伝学教室](https://www.hn.m.u-tokyo.ac.jp/field/lab/jinruiiden/)（藤本明洋）｜ヒトゲノムの変異検出、集団史の推定、疾患関連エピゲノム解析
 - [薬学系研究科 高次生命情報学教室](https://www.u-tokyo.ac.jp/focus/ja/people/k0001_06045.html)（河口理紗）｜マルチオミクス、機械学習、細胞分化
 - [薬学系研究科 分子薬物動態学教室](https://www.f.u-tokyo.ac.jp/research/index.html?id=1377181341)（楠原洋之・水野忠快）｜薬物動態予測、遺伝子発現データの細胞組成推定、言語モデルによる細胞間関係の抽出
-- [医科学研究所 健康医療インテリジェンス分野](https://www.ims.u-tokyo.ac.jp/imsut/jp/lab/hgclink/page_00072.html)・[医科学研究所 シークエンスデータ情報処理分野](https://www.ims.u-tokyo.ac.jp/imsut/jp/lab/hgclink/section05.html)（井元清哉）｜ヒトゲノム、マルチオミクス、医療データ解析、全ゲノム解析、シングルセル解析、高性能計算
+- [医科学研究所 健康医療インテリジェンス分野](https://www.ims.u-tokyo.ac.jp/imsut/jp/lab/hgclink/page_00072.html)・[医科学研究所 シークエンスデータ情報処理分野](https://www.ims.u-tokyo.ac.jp/imsut/jp/lab/hgclink/section05.html)（井元清哉）｜ヒト全ゲノム解析、マルチオミクス、医療データ解析 <!-- search: ヒトゲノム、シングルセル解析、高性能計算 -->
 - [医科学研究所 機能解析イン・シリコ分野](https://fais.hgc.jp/)（中井謙太）｜ゲノム機能解析、遺伝子発現制御
 - [医科学研究所 医療データ情報学分野](https://shibuyalab.hgc.jp/index-j.html)（渋谷哲朗）｜配列アルゴリズム、臨床ゲノム解析
 - [定量生命科学研究所 中戸研究室](https://nakatolab.iqb.u-tokyo.ac.jp/)（中戸隆一郎）｜エピゲノム、ゲノム立体構造、シングルセル解析
@@ -741,7 +741,7 @@
 
 ### 国立研究開発法人農業・食品産業技術総合研究機構（農研機構）
 
-- [高度分析研究センター ゲノム情報大規模解析グループ](https://www.naro.go.jp/laboratory/naac/introduction/chart/03/index.html)（川原善浩・矢野亮一・熊谷真彦・矢崎裕規）｜ゲノム・トランスクリプトーム解析、オミクスデータベース開発、イネなどのゲノム多型の比較・可視化（TASUKE+）
+- [高度分析研究センター ゲノム情報大規模解析グループ](https://www.naro.go.jp/laboratory/naac/introduction/chart/03/index.html)（川原善浩・矢野亮一・熊谷真彦・矢崎裕規）｜ゲノム・トランスクリプトーム解析、オミクスデータベース開発 <!-- search: イネ、ゲノム多型の比較・可視化、TASUKE+ -->
 - [高度分析研究センター 生理活性物質分析グループ](https://www.naro.go.jp/laboratory/naac/introduction/chart/05/index.html)（中川博之）｜メタボローム解析、質量分析イメージング、MRI画像解析
 - [農業情報研究センター 分析・探索グループ](https://www.naro.go.jp/laboratory/rcait/introduction/chart/0403/index.html)（藤岡宏樹・小谷野仁・孫建強）｜遺伝子情報に基づく作物の表現型予測、AI・データベースの活用
 - [農業情報研究センター 予測・制御グループ](https://www.naro.go.jp/laboratory/rcait/introduction/chart/0402/index.html)（森岡涼子）｜機械学習による農業データ解析、作物の3次元モデル、生物と作物の共生モデル
@@ -906,7 +906,7 @@
 - [生命機能科学研究センター 細胞システム動態予測研究チーム](https://www.bdr.riken.jp/ja/research/labs/shiroguchi-k/index.html)（城口克之）｜シングルセル解析、バイオイメージング、機械学習
 - [生命機能科学研究センター 発生幾何研究チーム](https://www.bdr.riken.jp/ja/research/labs/morishita-y/index.html)（森下喜弘）｜形態形成の数理モデル、組織変形の定量解析
 - [生命機能科学研究センター 多階層生命動態研究チーム](https://www.riken.jp/research/labs/bdr/multisc_biosyst_dyn/index.html)（古澤力）｜理論生物学、分化・進化のダイナミクス、表現型と遺伝子型の網羅的解析
-- [計算科学研究センター 粒子系生物物理研究チーム](https://www.riken.jp/research/labs/r-ccs/comput_biophys/index.html)（杉田有治）｜分子動力学（GENESIS）、膜タンパク質、粗視化モデル、QM/MM法、結合自由エネルギー計算（FEP）、タンパク質–脂質相互作用
+- [計算科学研究センター 粒子系生物物理研究チーム](https://www.riken.jp/research/labs/r-ccs/comput_biophys/index.html)（杉田有治）｜分子動力学（GENESIS）、膜タンパク質、自由エネルギー計算 <!-- search: 粗視化モデル、QM/MM法、結合自由エネルギー計算（FEP）、タンパク質–脂質相互作用 -->
 - [計算科学研究センター 計算構造生物学研究チーム](https://www.r-ccs.riken.jp/research/labs/csbrt/index.html)・[連携：名古屋大学 トランスフォーマティブ生命分子研究所 Tamaグループ](https://www.itbm.nagoya-u.ac.jp/ja/members/florence_tama/index.php)（Florence Tama）｜生体分子複合体の構造モデリング、分子動力学、構造動態解析
 - [計算科学研究センター バイオメディカル計算知能ユニット](https://www.r-ccs.riken.jp/research/ddpd/bciu/index.html)（奥野恭史）｜生体分子の構造・機能予測、疾患ネットワーク解析、創薬標的の推定
 - [計算科学研究センター AI創薬連携基盤ユニット](https://www.r-ccs.riken.jp/research/ddpd/aiddcu/index.html)（奥野恭史）｜創薬AI、分子シミュレーション、HPC・AI統合基盤
