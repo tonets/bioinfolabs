@@ -333,6 +333,11 @@ for(const part of 'UBfkUDfkUDfjUHfjUKfkUNfpURfoUWfrUZfwUlfyUnf0UwfpUwflUufnUrflU
 }
 let labs=[],results=[],selected=null,width,height,z,cx,cy,startZoom;
 const shown=()=>selected||results;
+// 英単語の途中に現れる AI や ML は略称として扱わない
+function matchesTerm(row,word){
+ if(word==='ai'||word==='ml')return row.abbreviations.has(word)||row.text.includes(word==='ai'?'人工知能':'機械学習');
+ return row.text.includes(word)
+}
 function parse(md){
  let org='',rows=[];
  for(const line of md.split(/\r?\n/)){
@@ -353,9 +358,11 @@ function parse(md){
  const subject=links[0][0]+' '+keywords;
  const plantGenome=/植物|作物|イネ|ダイズ|オオムギ|コムギ|樹木|針葉樹|果樹|農林水産物/.test(subject)
   && /ゲノム|ゲノミクス|ゲノミック|遺伝子型|遺伝子情報|形質関連遺伝子|共発現|GWAS/.test(subject);
- const text=[org,who,keywords,keywords.includes('分子動力学')?'分子シミュレーション':'',plantGenome?'植物ゲノム':'',marine?'海洋生物':'',...links.map(l=>l[0]),site?.pref,site?.name].filter(Boolean).map(searchNorm).join(' ');
+ const fields=[org,who,topics,extra.replace(/ -->$/,''),keywords.includes('分子動力学')?'分子シミュレーション':'',plantGenome?'植物ゲノム':'',marine?'海洋生物':'',...links.map(l=>l[0]),site?.pref,site?.name].filter(Boolean);
+ const text=fields.map(searchNorm).join(' ');
+ const abbreviations=new Set(fields.join(' ').normalize('NFKC').toLowerCase().match(/[a-z]+/g));
  const universityPartner=links.some(([title])=>title.startsWith('連携：')&&title.includes('大学'));
- rows.push({org,links,who,topics,site,kind,text,universityPartner})
+ rows.push({org,links,who,topics,site,kind,text,abbreviations,universityPartner})
  }
  if(!rows.length)throw Error('README');
  return rows
@@ -520,7 +527,7 @@ function render(){
 }
 function search(){
  const words=$('query').value.trim().split(/\s+/).map(searchNorm).map(w=>aliases.get(w)||w),p=$('pref').value,k=$('kind').value,o=$('org').value;
- results=labs.filter(r=>(!o||r.org===o)&&(!k||k===r.kind||(k==='大学・高専'&&r.universityPartner))&&(!p||(r.site?.pref||'位置未登録')===p)&&words.every(w=>r.text.includes(w)));
+ results=labs.filter(r=>(!o||r.org===o)&&(!k||k===r.kind||(k==='大学・高専'&&r.universityPartner))&&(!p||(r.site?.pref||'位置未登録')===p)&&words.every(w=>matchesTerm(r,w)));
  selected=null;render();fit(words[0]||p||k||o?results:[],words[0]||p||k||o?270:0)
 }
 const params=new URLSearchParams(location.search);
