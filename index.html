@@ -276,7 +276,10 @@ const el=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=
 const norm=s=>s.normalize('NFKC').toLowerCase().replace(/\s/g,'');
 // Keep location keys unchanged when normalizing search terms.
 const searchNorm=s=>norm(s).replace(/蛋白質|たんぱく質/g,'タンパク質').replace(/オミックス/g,'オミクス')
- .replace(/単一細胞|一細胞/g,'シングルセル').replace(/ゲノムワイド関連解析/g,'gwas')
+ .replace(/単一細胞|一細胞|1細胞|single-cell/g,'シングルセル').replace(/ゲノムワイド関連解析|全ゲノム関連解析|全ゲノム相関解析|genome-wideassociation(?:study|studies)?/g,'gwas')
+ .replace(/ディープラーニング/g,'深層学習').replace(/統計遺伝学/g,'遺伝統計学')
+ .replace(/医用ai/g,'医療ai').replace(/癌/g,'がん').replace(/多層オミクス/g,'マルチオミクス').replace(/multi-omics/g,'multiomics')
+ .replace(/システムズバイオロジー/g,'システム生物学')
  .replace(/メタゲノミクス/g,'メタゲノム').replace(/[・･]/g,'')
  .replace(/[‐‑‒–—―−]/g,'-')
  .replace(/(タンパク質|抗体|抗原|細胞)-(タンパク質|ペプチド|rna|dna|脂質|低分子|リガンド|抗原|抗体|細胞)/g,'$1$2')
@@ -310,6 +313,8 @@ aliases.set('自由エネルギー摂動','fep');
 aliases.set('edna','環境dna');
 aliases.set('海洋大','東京海洋大学');
 aliases.set('フラグメント分子軌道法','fmo');
+aliases.set('dl','深層学習');
+aliases.set('ml','機械学習');
 aliases.set('ppi','タンパク質間相互作用');
 aliases.set('ab-ag','抗体抗原相互作用');
 const lookup=new Map();
@@ -333,9 +338,17 @@ for(const part of 'UBfkUDfkUDfjUHfjUKfkUNfpURfoUWfrUZfwUlfyUnf0UwfpUwflUufnUrflU
 }
 let labs=[],results=[],selected=null,width,height,z,cx,cy,startZoom;
 const shown=()=>selected||results;
-// 英単語の途中に現れる AI や ML は略称として扱わない
+function queryWords(query){
+ return query.normalize('NFKC').trim().replace(/\bsingle\s+cells?\b/gi,'シングルセル')
+  .split(/\s+/).map(searchNorm).map(w=>aliases.get(w)||w)
+}
 function matchesTerm(row,word){
- if(word==='ai'||word==='ml')return row.abbreviations.has(word)||row.text.includes(word==='ai'?'人工知能':'機械学習');
+ // 英単語の途中に現れる AI や ML は略称として扱わない
+ if(word==='ai'||word==='人工知能')return row.abbreviations.has('ai')||row.text.includes('人工知能');
+ if(word==='機械学習')return row.abbreviations.has('ml')||/機械学習|深層学習|強化学習|machinelearning/.test(row.text);
+ if(word==='疫学')return /(^|[^免])疫学/.test(row.text);
+ if(word==='omics'||word==='オミクス')return row.abbreviations.has('omics')||/オミクス|multiomics/.test(row.text);
+ if(word==='interaction'||word==='interactions')return /相互作用|interaction/.test(row.text);
  return row.text.includes(word)
 }
 function parse(md){
@@ -355,10 +368,23 @@ function parse(md){
  const kind=/大学$|高等専門学校$/.test(org)?'大学・高専':'研究機関';
  const keywords=topics+' '+extra.replace(/ -->$/,'');
  const marine=/海洋生物|海洋微生物|海洋プランクトン|海洋生命科学部|海藻|海産|サンゴ|海域|魚介類|水産資源|クルマエビ|養殖魚/.test(links[0][0]+' '+keywords);
- const subject=links[0][0]+' '+keywords;
+ const subject=links[0][0].replace(/動植物/g,'')+' '+keywords;
  const plantGenome=/植物|作物|イネ|ダイズ|オオムギ|コムギ|樹木|針葉樹|果樹|農林水産物/.test(subject)
   && /ゲノム|ゲノミクス|ゲノミック|遺伝子型|遺伝子情報|形質関連遺伝子|共発現|GWAS/.test(subject);
- const fields=[org,who,topics,extra.replace(/ -->$/,''),keywords.includes('分子動力学')?'分子シミュレーション':'',plantGenome?'植物ゲノム':'',marine?'海洋生物':'',...links.map(l=>l[0]),site?.pref,site?.name].filter(Boolean);
+ const synonyms=[];
+ if(/シングルセル|一細胞|単一細胞|1細胞|single cell/.test(keywords))synonyms.push('single cell','シングルセル');
+ if(/マルチオミクス|多層オミクス|multiomics/.test(keywords))synonyms.push('multiomics','マルチオミクス');
+ if(/深層学習|ディープラーニング/.test(keywords))synonyms.push('deep learning');
+ if(/機械学習|深層学習|強化学習|ディープラーニング/.test(keywords))synonyms.push('machine learning');
+ if(/空間トランスクリプトーム/.test(keywords))synonyms.push('空間トランスクリプトミクス','spatial transcriptomics');
+ if(/分子動力学/.test(keywords))synonyms.push('molecular dynamics');
+ if(/創薬/.test(keywords))synonyms.push('drug discovery');
+ if(/バイオインフォマティクス/.test(keywords))synonyms.push('bioinformatics');
+ if(/構造バイオインフォマティクス/.test(keywords))synonyms.push('structural bioinformatics');
+ if(/システム生物学|システムズバイオロジー/.test(keywords))synonyms.push('systems biology');
+ if(/がん|癌/.test(keywords))synonyms.push('cancer');
+ if(/ゲノムワイド関連解析|GWAS/.test(keywords))synonyms.push('genome wide association study','ゲノム関連解析');
+ const fields=[org,who,topics,...extra.replace(/ -->$/,'').split('、'),...synonyms,keywords.includes('分子動力学')?'分子シミュレーション':'',plantGenome?'植物ゲノム':'',marine?'海洋生物':'',...links.map(l=>l[0]),site?.pref,site?.name].filter(Boolean);
  const text=fields.map(searchNorm).join(' ');
  const abbreviations=new Set(fields.join(' ').normalize('NFKC').toLowerCase().match(/[a-z]+/g));
  const universityPartner=links.some(([title])=>title.startsWith('連携：')&&title.includes('大学'));
@@ -526,7 +552,7 @@ function render(){
  list.scrollTop=0
 }
 function search(){
- const words=$('query').value.trim().split(/\s+/).map(searchNorm).map(w=>aliases.get(w)||w),p=$('pref').value,k=$('kind').value,o=$('org').value;
+ const words=queryWords($('query').value),p=$('pref').value,k=$('kind').value,o=$('org').value;
  results=labs.filter(r=>(!o||r.org===o)&&(!k||k===r.kind||(k==='大学・高専'&&r.universityPartner))&&(!p||(r.site?.pref||'位置未登録')===p)&&words.every(w=>matchesTerm(r,w)));
  selected=null;render();fit(words[0]||p||k||o?results:[],words[0]||p||k||o?270:0)
 }
