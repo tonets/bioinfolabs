@@ -46,12 +46,13 @@ header,.bar,.line,footer,.brand,.actions,.filters{display:flex;align-items:cente
 // 未登録の組み合わせは「位置未登録」として一覧に残す。
 const locations=[
 ["愛知県がんセンター","山口類,松尾恵太郎,山西芳裕","愛知県","名古屋市千種区・鹿子殿",35.176,136.973],
+["会津大学","陳文西","福島県","会津若松市・一箕町",37.524,139.939],
 ["青山学院大学","諏訪牧子","神奈川県","相模原キャンパス",35.567,139.402],
 ["秋田大学","Szilard Zsolt Fazekas","秋田県","手形キャンパス",39.728,140.135],
 ["旭川医科大学","沖崎貴琢","北海道","旭川市・緑が丘",43.73,142.386],
 ["茨城大学","西澤智康","茨城県","阿見キャンパス",36.036,140.214],
 ["国立研究開発法人医薬基盤・健康・栄養研究所","夏目やよい,李秀栄","大阪府","摂津市・J.NODE Lab 健都",34.781,135.544],
-["岩手医科大学","須藤洋一","岩手県","矢巾キャンパス",39.615,141.16],
+["岩手医科大学","須藤洋一,和田学","岩手県","矢巾キャンパス",39.615,141.16],
 ["公益財団法人岩手生物工学研究センター","阿部陽","岩手県","北上市・成田",39.353,141.112],
 ["岩手大学","鄒敏","岩手県","上田キャンパス",39.716,141.136],
 ["宇都宮大学","深沢嘉紀","栃木県","峰キャンパス",36.549,139.912],
@@ -84,17 +85,17 @@ const locations=[
 ["北里大学","齋藤裕,河野信,榊原康文,鎌田真由美,岡浩太郎,渡辺豪,小寺義男,吉武和敏","神奈川県","相模原キャンパス",35.538,139.394],
 ["北里大学","志鷹真由子,田中信忠","東京都","白金キャンパス",35.643,139.726],
 ["北見工業大学","近藤寛子","北海道","北見市・公園町",43.824,143.904],
-["岐阜大学","原武史","岐阜県","柳戸キャンパス",35.465,136.737],
+["岐阜大学","原武史,手塚建一","岐阜県","柳戸キャンパス",35.465,136.737],
 ["九州工業大学","濱野桃子,倉田博之,前田和勲,岩田通夫,竹本和広,徳永旭将","福岡県","飯塚キャンパス",33.654,130.672],
 ["九州大学","中野晴之,佐竹暁子,手島康介,平川英樹,花井泰三,吉田寛","福岡県","伊都キャンパス",33.596,130.22],
-["九州大学","久保田浩行,須山幹太,原田哲仁","福岡県","病院キャンパス",33.609,130.416],
+["九州大学","大川恭行,久保田浩行,落合博,長﨑正朗,富松航佑,須山幹太,原田哲仁","福岡県","病院キャンパス",33.609,130.416],
 ["九州大学","丸山修","福岡県","大橋キャンパス",33.559,130.43],
 ["京都工芸繊維大学","梅村舞子","京都府","松ヶ崎キャンパス",35.048,135.782],
 ["京都大学","津川裕司","京都府","吉田キャンパス・薬学部構内",35.017,135.776],
 ["京都大学","堺俊之","京都府","向日市・物集女町",34.963,135.695],
 ["京都大学","山内淳","滋賀県","大津市・生態学研究センター",34.95,135.903],
 ["京都大学","林重彦,高田彰二","京都府","吉田キャンパス・北部構内",35.03,135.785],
-["京都大学","寺川剛,Alexis Vandenbon,塩見晃史,望月敦史,安達泰治,齊藤博英,中込滋樹,松尾英将,奥野恭史","京都府","吉田キャンパス・病院西構内",35.018,135.774],
+["京都大学","寺川剛,Alexis Vandenbon,塩見晃史,望月敦史,安達泰治,齊藤博英,川口喬久,中込滋樹,松尾英将,奥野恭史","京都府","吉田キャンパス・病院西構内",35.018,135.774],
 ["京都大学","阿久津達也,馬見塚拓,緒方博之","京都府","宇治キャンパス",34.911,135.8],
 ["京都大学","水野知行,小川誠司,東樹宏和","京都府","吉田キャンパス・医学部地区",35.019,135.778],
 ["京都大学","黒田知宏","京都府","吉田キャンパス・病院東構内",35.017,135.778],
@@ -111,12 +112,12 @@ const locations=[
 ["群馬大学","大日方英","群馬県","昭和キャンパス",36.405,139.061],
 ["慶應義塾大学","福永津嵩,山本詠士,舟橋啓,堀豊","神奈川県","矢上キャンパス",35.555,139.655],
 ["慶應義塾大学","荒川和晴,河野暢明","山形県","鶴岡メタボロームキャンパス",38.747,139.825],
-["慶應義塾大学","陣崎雅弘,石垣和慶,小嶋将平","東京都","信濃町キャンパス",35.682,139.718],
+["慶應義塾大学","陣崎雅弘,石垣和慶","東京都","信濃町キャンパス",35.682,139.718],
 ["高知大学","櫻井哲也","高知県","物部キャンパス",33.55,133.68],
 ["神戸大学","源利文","兵庫県","鶴甲第2キャンパス",34.735,135.232],
 ["神戸大学","林大輝,大川剛直","兵庫県","六甲台第2キャンパス",34.727,135.235],
 ["神戸大学","蓮沼誠久","兵庫県","ポートアイランド・統合研究拠点",34.654,135.221],
-["国立医薬品食品衛生研究所","増村健一,荒川憲昭,齊藤公亮,田中庸一,加納和彦","神奈川県","川崎市・殿町",35.54,139.761],
+["国立医薬品食品衛生研究所","増村健一,荒川憲昭,橋本晨,田中庸一,加納和彦","神奈川県","川崎市・殿町",35.54,139.761],
 ["大学共同利用機関法人情報・システム研究機構 国立遺伝学研究所","黒川顕,森宙史,有田正規,河合洋介,川本祥子,中村保一,明石裕,池尾一穂,工樂樹洋,豊田敦,佐藤豊,福島健児,山道真人,北野潤","静岡県","三島市・谷田",35.117,138.94],
 ["大学共同利用機関法人情報・システム研究機構 国立遺伝学研究所","五斗進","千葉県","柏の葉駅前サテライト",35.894,139.952],
 ["独立行政法人国立科学博物館","神澤秀明","茨城県","筑波研究施設",36.102,140.111],
@@ -165,9 +166,9 @@ const locations=[
 ["東京科学大学","石田貴士,柳澤渓甫,秋山泰,佐藤健吾,山田拓司,北尾彰朗,畠山哲央,二階堂雅人,伊藤武彦","東京都","大岡山キャンパス",35.605,139.683],
 ["東京科学大学","大上雅史,関嶋政和,二井手哲平,平沢敬","神奈川県","横浜キャンパス（すずかけ台）",35.514,139.484],
 ["東京科学大学","島村徹平,神田元紀,石谷隆一郎,二階堂愛,高地雄太","東京都","湯島キャンパス",35.702,139.764],
-["東京科学大学","宮野悟,清水秀幸","東京都","駿河台キャンパス",35.698,139.765],
+["東京科学大学","宮野悟,Xin Zhu,髙橋邦彦,坂内英夫,清水秀幸","東京都","駿河台キャンパス",35.698,139.765],
 ["東京情報大学","村上洋一","千葉県","千葉市若葉区・御成台",35.637,140.202],
-["東京大学","黒田真也,杉村薫,豊島有","東京都","本郷キャンパス・浅野地区",35.715,139.764],
+["東京大学","黒田真也,角田達彦,杉村薫,豊島有","東京都","本郷キャンパス・浅野地区",35.715,139.764],
 ["東京大学","石原秀至,澤井哲,若本祐一,新井宗仁","東京都","駒場Ⅰキャンパス",35.66,139.685],
 ["東京大学","石北央","東京都","駒場Ⅱキャンパス（先端科学技術研究センター）",35.661,139.677],
 ["東京大学","小林徹也,坪山幸太郎","東京都","駒場Ⅱキャンパス（生産技術研究所）",35.661,139.677],
@@ -189,8 +190,8 @@ const locations=[
 ["東北医科薬科大学","村井ユリ子","宮城県","小松島キャンパス",38.283,140.89],
 ["東北大学","近藤倫生,William DeGrado","宮城県","片平キャンパス",38.254,140.874],
 ["東北大学","吉留崇,牧野能士,大林武,木下賢吾,青木孝文,片山知史,梅津光央","宮城県","青葉山キャンパス",38.254,140.836],
-["東北大学","荻島創一,栗山進一,清水厚志,布施昇男,清水律子,小柴生造,元池育子,櫻井美佳,山本陽一朗,田宮元,植田琢也","宮城県","星陵キャンパス",38.272,140.859],
-["徳島大学","夏目やよい","徳島県","摂津市・J.NODE Lab 健都",34.781,135.544],
+["東北大学","荻島創一,栗山進一,小原拓,清水厚志,布施昇男,清水律子,小柴生造,元池育子,櫻井美佳,山本陽一朗,田宮元,本間経康,岡本嘉一","宮城県","星陵キャンパス",38.272,140.859],
+["徳島大学","渡邊謙吾,芳賀昭弘","徳島県","蔵本キャンパス",34.074,134.518],
 ["鳥取大学","岩田浩明","鳥取県","米子キャンパス",35.43,133.353],
 ["鳥取大学","會見忠則","鳥取県","鳥取キャンパス",35.515,134.173],
 ["豊橋技術科学大学","後藤仁志","愛知県","豊橋市・天伯町",34.702,137.408],
@@ -220,7 +221,8 @@ const locations=[
 ["広島大学","久米広大","広島県","霞キャンパス",34.381,132.48],
 ["福井県立大学","西辻光希,奥澤公一","福井県","かつみキャンパス",35.539,135.719],
 ["福井大学","水野賀史","福井県","松岡キャンパス",36.109,136.295],
-["福井大学","梶田真司","福井県","文京キャンパス",36.075,136.212],
+["福井大学","梶田真司,中江健","福井県","文京キャンパス",36.075,136.212],
+["福島県立医科大学","田中紀子","福島県","光が丘キャンパス",37.689,140.47],
 ["藤田医科大学","大野良治,寺尾知可史,岩田仲生,吉本潤一郎,中野高志,国田勝行,嘉田晃子","愛知県","豊明キャンパス",35.07,136.902],
 ["国立研究開発法人物質・材料研究機構（NIMS）","吉川元起,岡本章玄","茨城県","つくば市・並木地区",36.07,140.132],
 ["大学共同利用機関法人自然科学研究機構 分子科学研究所","岡崎圭一","愛知県","岡崎市・明大寺地区",34.949,137.166],
@@ -251,7 +253,7 @@ const locations=[
 // 同じ研究者に複数の拠点がある場合は「研究者名|部局名 研究室名」で照合
 ["国立研究開発法人理化学研究所","泰地真弘人|生命機能科学研究センター 計算分子設計研究チーム","兵庫県","神戸地区",34.655,135.218],
 ["国立研究開発法人理化学研究所","泰地真弘人|生命機能科学研究センター 創薬先端計算科学基盤ユニット","兵庫県","神戸地区",34.655,135.218],
-["国立研究開発法人理化学研究所","本間光貴|生命機能科学研究センター 制御分子設計研究チーム","神奈川県","横浜地区",35.485,139.682],
+["国立研究開発法人理化学研究所","本間光貴|生命医科学研究センター 制御分子設計研究チーム","神奈川県","横浜地区",35.485,139.682],
 ["国立研究開発法人理化学研究所","小島諒介|生命機能科学研究センター マルチモーダルAI基盤技術研究チーム","兵庫県","神戸地区",34.655,135.218],
 ["国立研究開発法人理化学研究所","城口克之|生命機能科学研究センター 細胞システム動態予測研究チーム","兵庫県","神戸地区",34.655,135.218],
 ["国立研究開発法人理化学研究所","森下喜弘|生命機能科学研究センター 発生幾何研究チーム","兵庫県","神戸地区",34.655,135.218],
@@ -266,8 +268,8 @@ const locations=[
 ["国立研究開発法人理化学研究所","川上英良|生命医科学研究センター 医療データ数理推論特別チーム","神奈川県","横浜地区",35.485,139.682],
 ["国立研究開発法人理化学研究所","清田純|生命医科学研究センター 医療データ深層学習特別チーム","東京都","東京地区（日本橋）",35.682,139.774],
 ["国立研究開発法人理化学研究所","清田純|数理創造研究センター 医科学深層学習チーム","東京都","東京地区（日本橋）",35.682,139.774],
-["国立研究開発法人理化学研究所","岩崎信太郎,古澤力","埼玉県","和光地区",35.779,139.613],
-["国立研究開発法人理化学研究所","杉田有治,尾崎遼,大浪修一,柴田達夫,高橋恒一","兵庫県","神戸地区",34.655,135.218],
+["国立研究開発法人理化学研究所","岩崎信太郎","埼玉県","和光地区",35.779,139.613],
+["国立研究開発法人理化学研究所","杉田有治,尾崎遼,大浪修一,柴田達夫,高橋恒一,古澤力","兵庫県","神戸地区",34.655,135.218],
 ["国立研究開発法人理化学研究所","二階堂愛","埼玉県","和光地区",35.779,139.613],
 ["国立研究開発法人理化学研究所","岡田随象,桃沢幸秀,石垣和慶,村川泰裕,中川英刀,Piero Carninci,須田亙,有田誠,有田正規,平井優美,新津藍","神奈川県","横浜地区",35.485,139.682],
 ["国立研究開発法人理化学研究所","浜本隆二","東京都","築地キャンパス",35.665,139.767],
@@ -290,10 +292,13 @@ const $=id=>document.getElementById(id), map=$('map'), canvas=map.querySelector(
 const el=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e};
 const norm=s=>s.normalize('NFKC').toLowerCase().replace(/\s/g,'');
 // Keep location keys unchanged when normalizing search terms.
-const searchNorm=s=>norm(s).replace(/髙/g,'高').replace(/﨑/g,'崎').replace(/[邉邊]/g,'辺').replace(/澤/g,'沢').replace(/[齋齊斉]藤/g,'斎藤')
+const searchNorm=s=>norm(s).normalize('NFD').replace(/(\p{Script=Latin})\p{M}+/gu,'$1').normalize('NFC')
+ .replace(/德/g,'徳').replace(/[濵濱]/g,'浜').replace(/髙/g,'高').replace(/﨑/g,'崎').replace(/[邉邊]/g,'辺').replace(/澤/g,'沢').replace(/[齋齊斉]藤/g,'斎藤')
  .replace(/蛋白質|たんぱく質/g,'タンパク質').replace(/オミックス/g,'オミクス')
- .replace(/単一細胞|一細胞|1細胞|single-cell/g,'シングルセル').replace(/ゲノムワイド関連解析|全ゲノム関連解析|全ゲノム相関解析|genome-wideassociation(?:study|studies)?/g,'gwas')
+ .replace(/単一細胞|一細胞|1細胞|single-cell/g,'シングルセル').replace(/(?:ゲノムワイド|全ゲノム|ゲノム)(?:関連|相関)解析|genome-?wideassociation(?:study|studies)?/g,'gwas')
  .replace(/ディープラーニング/g,'深層学習').replace(/統計遺伝学/g,'遺伝統計学')
+ .replace(/創薬ai/g,'ai創薬').replace(/タンパク質の?(?:立体)?構造予測/g,'タンパク質構造予測')
+ .replace(/(rna|atac|chip)-?seq(?:uencing)?/g,'$1-seq').replace(/稀少疾患/g,'希少疾患')
  .replace(/医用ai/g,'医療ai').replace(/癌/g,'がん').replace(/多層オミクス/g,'マルチオミクス').replace(/multi-omics/g,'multiomics')
  .replace(/システムズバイオロジー/g,'システム生物学')
  .replace(/メタゲノミクス/g,'メタゲノム').replace(/[・･]/g,'')
@@ -303,9 +308,11 @@ const searchNorm=s=>norm(s).replace(/髙/g,'高').replace(/﨑/g,'崎').replace(
  .replace(/抗原抗体/g,'抗体抗原').replace(/タンパク質低分子/g,'タンパク質リガンド');
 const aliases=new Map(Object.entries({
  '東大':'東京大学','京大':'京都大学','阪大':'大阪大学','北大':'北海道大学','名大':'名古屋大学','九大':'九州大学',
- '東北大':'東北大学','東工大':'東京科学大学','科学大':'東京科学大学','東科大':'東京科学大学','東京医科歯科大学':'東京科学大学',
+ '東北大':'東北大学','東工大':'東京科学大学','東京工業大学':'東京科学大学','東医歯大':'東京科学大学','sciencetokyo':'東京科学大学','isct':'東京科学大学','科学大':'東京科学大学','東科大':'東京科学大学','東京医科歯科大学':'東京科学大学',
  '慶応':'慶應','慶応大':'慶應義塾大学','慶應大':'慶應義塾大学','早大':'早稲田大学','都立大':'東京都立大学',
- '九工大':'九州工業大学','阪公大':'大阪公立大学','名工大':'名古屋工業大学','農工大':'東京農工大学',
+ '九工大':'九州工業大学','阪公大':'大阪公立大学','名工大':'名古屋工業大学','農工大':'東京農工大学','東京理科大':'東京理科大学','理科大':'東京理科大学',
+ '慶応義塾大学':'慶應義塾大学','慶応義塾':'慶應義塾','横市大':'横浜市立大学','名市大':'名古屋市立大学','広大':'広島大学','岡大':'岡山大学',
+ '福島医大':'福島県立医科大学','九大生医研':'生体防御医学研究所','国立衛研':'国立医薬品食品衛生研究所','nihs':'国立医薬品食品衛生研究所',
  '統数研':'統計数理研究所','cira':'ips細胞研究所','医生研':'医生物学研究所','難治研':'難治疾患研究所',
  '微研':'微生物病研究所','蛋白研':'タンパク質研究所','医薬健栄研':'医薬基盤健康栄養研究所','nibn':'医薬基盤健康栄養研究所',
  '理研':'理化学研究所','riken':'理化学研究所','産総研':'産業技術総合研究所','aist':'産業技術総合研究所',
@@ -335,7 +342,13 @@ aliases.set('海洋大','東京海洋大学');
 aliases.set('フラグメント分子軌道法','fmo');
 aliases.set('dl','深層学習');
 aliases.set('ml','機械学習');
-aliases.set('ppi','タンパク質間相互作用');
+for(const term of ['ppi','ppis'])aliases.set(term,'タンパク質間相互作用');
+for(const term of ['次世代シーケンス','次世代シーケンシング','次世代シーケンサー','次世代シークエンサー'])aliases.set(term,'ngs');
+for(const term of ['llm','llms'])aliases.set(term,'大規模言語モデル');
+aliases.set('ms','質量分析');
+aliases.set('snps','snp');
+aliases.set('ラジオミクス','radiomics');
+aliases.set('レディオミクス','radiomics');
 aliases.set('ab-ag','抗体抗原相互作用');
 const lookup=new Map();
 function project(lat,lon){
@@ -359,7 +372,19 @@ for(const part of 'UBfkUDfkUDfjUHfjUKfkUNfpURfoUWfrUZfwUlfyUnf0UwfpUwflUufnUrflU
 let labs=[],results=[],selected=null,width,height,z,cx,cy,startZoom;
 const shown=()=>selected||results;
 function queryWords(query){
- return query.normalize('NFKC').trim().replace(/\bsingle\s+cells?\b/gi,'シングルセル')
+ return query.normalize('NFKC').trim().replace(/[‐‑‒–—―−]/g,'-')
+  .replace(/\bscience\s+tokyo\b/gi,'東京科学大学')
+  .replace(/\bgenome[-\s]+wide\s+association(?:\s+(?:study|studies|analysis))?\b/gi,'GWAS')
+  .replace(/\bnext[-\s]+generation\s+sequencing\b/gi,'NGS')
+  .replace(/\b(single[-\s]+cell|sc)[-\s]*rna[-\s]*seq(?:uencing)?\b/gi,'scRNA-seq')
+  .replace(/\bsingle[-\s]+cells?\b/gi,'シングルセル')
+  .replace(/\b(rna|atac|chip)[-\s]+seq(?:uencing)?\b/gi,'$1-seq')
+  .replace(/\bprotein[-\s]+(protein|dna|rna|lipid|ligand|peptide)\s+interactions?\b/gi,'protein-$1')
+  .replace(/\bcomputed\s+tomography\b/gi,'CT').replace(/\bmagnetic\s+resonance\s+imaging\b/gi,'MRI')
+  .replace(/\bmass\s+spectrometry\b/gi,'質量分析').replace(/\blarge\s+language\s+models?\b/gi,'大規模言語モデル')
+  .replace(/\bartificial\s+intelligence\b/gi,'AI').replace(/\bmachine\s+learning\b/gi,'機械学習')
+  .replace(/\bdeep\s+learning\b/gi,'深層学習').replace(/\bmedical\s+ai\b/gi,'医療AI')
+  .replace(/\bai[-\s]+drug\s+discovery\b/gi,'AI創薬').replace(/\bdrug\s+discovery\b/gi,'創薬')
   .replace(/\bstructural\s+bioinformatics\b/gi,'構造バイオインフォマティクス')
   .replace(/\bstatistical\s+genetics\b/gi,'遺伝統計学').replace(/\bmolecular\s+dynamics\b/gi,'分子動力学')
   .replace(/\bsystems\s+biology\b/gi,'システム生物学')
@@ -369,8 +394,16 @@ function queryWords(query){
   .split(/\s+/).map(searchNorm).map(w=>aliases.get(w)||w)
 }
 function matchesTerm(row,word){
- // 英単語の途中に現れる AI や ML は略称として扱わない
- if(word==='ai'||word==='人工知能')return row.abbreviations.has('ai')||row.text.includes('人工知能');
+ // 他機関の正式名や英単語の一部に一致する略称を除く。
+ if(word==='理化学研究所')return row.org==='国立研究開発法人理化学研究所';
+ if(word==='東京理科大学')return row.org==='東京理科大学';
+ if(word==='大規模言語モデル')return row.abbreviations.has('llm')||/大規模言語モデル|largelanguagemodel/.test(row.text);
+ if(word==='質量分析')return /質量分析|massspectrometry/.test(row.text);
+ if(word==='ngs')return row.abbreviations.has('ngs')||/次世代シー[クケ]エ?ン|next-?generationsequencing/.test(row.text);
+ if(word==='scrna-seq')return /(?:sc|シングルセル)rna-seq/.test(row.text);
+ if(word==='mri')return row.abbreviations.has('mri')||row.abbreviations.has('fmri');
+ if(/^(?:ct|pet|spect|snp|hla|wgs|wes|prs|pgs|hpc|fmo|nmr|nlp)$/.test(word))return row.abbreviations.has(word);
+ if(word==='ai'||word==='人工知能')return row.abbreviations.has('ai')||/人工知能|artificialintelligence/.test(row.text);
  if(word==='機械学習')return row.abbreviations.has('ml')||/機械学習|深層学習|強化学習|machinelearning/.test(row.text);
  if(word==='疫学')return /(^|[^免])疫学/.test(row.text);
  if(word==='omics'||word==='オミクス')return row.abbreviations.has('omics')||/オミクス|multiomics/.test(row.text);
@@ -410,16 +443,17 @@ function parse(md){
  if(/集団遺伝学|population genetics/i.test(subject))synonyms.push('集団遺伝学','population genetics');
  if(/シングルセル|一細胞|単一細胞|1細胞|single cell/.test(keywords))synonyms.push('single cell','シングルセル');
  if(/マルチオミクス|多層オミクス|multiomics/.test(keywords))synonyms.push('multiomics','マルチオミクス');
- if(/深層学習|ディープラーニング/.test(keywords))synonyms.push('deep learning');
+ if(/深層学習|ディープラーニング|deep learning/i.test(subject))synonyms.push('深層学習','deep learning');
+  if(/医療AI|医用AI|medical AI/i.test(subject))synonyms.push('医療AI','medical AI');
  if(/機械学習|深層学習|強化学習|ディープラーニング/.test(keywords))synonyms.push('machine learning');
  if(/空間トランスクリプトーム/.test(keywords))synonyms.push('空間トランスクリプトミクス','spatial transcriptomics');
  if(/分子動力学|molecular dynamics/i.test(subject))synonyms.push('分子動力学','molecular dynamics');
- if(/創薬/.test(keywords))synonyms.push('drug discovery');
+ if(/創薬|drug discovery/i.test(subject))synonyms.push('創薬','drug discovery');
  if(/バイオインフォマティクス|bioinformatics/i.test(subject))synonyms.push('バイオインフォマティクス','bioinformatics');
  if(/構造バイオインフォマティクス|structural bioinformatics/i.test(subject))synonyms.push('構造バイオインフォマティクス','structural bioinformatics');
  if(/システム生物学|システムズバイオロジー|systems biology/i.test(subject))synonyms.push('システム生物学','systems biology');
  if(/がん|癌/.test(keywords))synonyms.push('cancer');
- if(/ゲノムワイド関連解析|GWAS/.test(keywords))synonyms.push('genome wide association study','ゲノム関連解析');
+ if(/ゲノムワイド関連解析|GWAS/.test(keywords))synonyms.push('GWAS','genome wide association study','ゲノム関連解析');
  const fields=[org,who,topics,...extra.replace(/ -->$/,'').split('、'),...synonyms,keywords.includes('分子動力学')?'分子シミュレーション':'',plantGenome?'植物ゲノム':'',marine?'海洋生物':'',...links.map(l=>l[0]),site?.pref,site?.name].filter(Boolean);
  const text=fields.map(searchNorm).join(' ');
  const abbreviations=new Set(fields.join(' ').normalize('NFKC').toLowerCase().match(/[a-z]+/g));
