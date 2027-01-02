@@ -2,7 +2,7 @@
 
 国内の大学・高等専門学校・研究機関で、バイオインフォマティクス（生命情報科学・生物情報科学）、計算生物学、医療AIに取り組む研究室のリンク集です。進学先や共同研究先を探す際にご活用ください。
 
-140機関 ／ 研究室・研究グループ 479件 ／ 最終更新 2026-12-31
+140機関 ／ 研究室・研究グループ 493件 ／ 最終更新 2027-01-02
 
 [🗾 日本地図から研究室を探す](https://tonets.github.io/bioinfolabs/)
 
@@ -114,6 +114,7 @@
 ### 大阪大学
 
 - [蛋白質研究所 蛋白質構造データバンク構築研究室](https://www.protein.osaka-u.ac.jp/rcsfp/databases/index.html.ja)（栗栖源嗣）｜タンパク質の立体構造データベース、PDBj <!-- search: 蛋白質構造データバンク、Protein Data Bank、database、蛋白質構造情報、structural bioinformatics、protein structure、structural database、タンパク質科学、構造生物学、タンパク質立体構造 -->
+- [蛋白質研究所 蛋白質デザイン研究室](https://www.protein.osaka-u.ac.jp/protein_design/index.html)（古賀信康）｜タンパク質の立体構造・アミノ酸配列の計算設計、構造形成と機能発現の解析 <!-- search: タンパク質設計、タンパク質デザイン、配列設計、フォールディング、構造生物学、protein design、de novo、protein folding、protein structure、sequence design -->
 - [蛋白質研究所 計算生物学研究室](https://www.chem.sci.osaka-u.ac.jp/graduate/chem/lab/023.html)（水口賢司）｜構造バイオインフォマティクス、計算創薬、タンパク質–リガンド相互作用の構造解析 <!-- search: 分子認識、リガンド結合、structural bioinformatics、protein structure、ligand、drug discovery、CADD、molecular recognition、生命情報科学、タンパク質科学 -->
 - [蛋白質研究所 細胞システム研究室](https://www.protein.osaka-u.ac.jp/cell_systems/project_ja.html)（岡田眞里子）｜システム生物学、シグナル伝達・転写制御ネットワークの数理モデリング <!-- search: 数理モデル、シグナル伝達経路、細胞シグナリング、transcription、gene regulation、GRN、mathematical modeling、systems biology、network analysis、signal transduction -->
 - [微生物病研究所 ゲノム進化医科学グループ](https://www.biken.osaka-u.ac.jp/laboratories/detail/70)（中谷洋一郎）｜ゲノム進化、医学ゲノミクス <!-- search: 進化ゲノム、マルチオミクス、がんゲノム、アルゴリズム開発、genomics、evolution、genome evolution、進化生物学、進化ゲノミクス、genome -->
@@ -262,6 +263,10 @@
 - [芸術工学部 芸術工学科 未来構想デザインコース 丸山研究室](https://www.df.design.kyushu-u.ac.jp/%E4%B8%B8%E5%B1%B1%E3%80%80%E4%BF%AE/)（丸山修）｜統計的機械学習、配列モチーフ、タンパク質間相互作用ネットワークからの複合体予測 <!-- search: 数理モデル、深層学習、モチーフ探索、タンパク質複合体、sequence analysis、machine learning、prediction、network analysis、protein、protein-protein interaction -->
 - [理学研究院 化学部門 理論化学研究室](https://www.scc.kyushu-u.ac.jp/TheoChem/research.html)（中野晴之・渡邉宙志・渡邉祥弘）｜分子動力学と溶液理論（3D-RISM）によるタンパク質–リガンド相互作用と水和構造の解析 <!-- search: 分子認識、統計力学、protein、protein structure、molecular dynamics、molecular simulation、ligand、molecular recognition、タンパク質科学、タンパク質立体構造 -->
 - [理学研究院 生物科学部門 数理生物学研究室](https://bio-math10.biology.kyushu-u.ac.jp/)（佐竹暁子・佐々木江理子・野下浩司）｜開花時期の予測モデル、植物のゲノムと形質の関連解析、理論形態学 <!-- search: 適応進化、数理生物学、数理モデル、植物ゲノム、表現型予測、genomics、plant science、prediction、ゲノミクス、植物科学 -->
+- [理学研究院 進化遺伝学研究室](https://www.biology.kyushu-u.ac.jp/~kteshima/)（手島康介・早川敏之）｜集団ゲノム解析手法の開発、理論集団遺伝学、人類進化 <!-- search: 進化医学、遺伝的多様性、ゲノム多様性、精神疾患、集団ゲノム学、population genetics、population genomics、human evolution、genetic diversity、進化シミュレーション -->
+- [農学研究院 遺伝子制御学研究室](https://ag.kyushu-u.ac.jp/organization/teacher/lab/post_65/index.html)（平川英樹）｜ゲノム解読、オミクスデータを用いた遺伝子機能推定と発現制御解析 <!-- search: 遺伝子機能予測、トランスクリプトーム、メタボローム、NGS、植物ゲノム、微生物ゲノム、ゲノミクス、gene expression、transcriptomics、metabolomics -->
+- [農学研究院 合成生物学研究室](https://ag.kyushu-u.ac.jp/organization/teacher/lab/post_63/index.html)（花井泰三）｜大腸菌の代謝系の数理解析、合成代謝経路の最適化、人工遺伝子回路 <!-- search: 代謝工学、代謝ネットワーク、微生物生産、バイオリファイナリー、遺伝子発現制御、synthetic biology、metabolic engineering、gene circuit、E. coli、metabolic pathway -->
+- [数理学研究院 解析部門（数理生物学）](https://www.math.kyushu-u.ac.jp/teachers/237/)（吉田寛）｜再生現象と細胞集団の数理モデル、多項式系による解析 <!-- search: 数理生物学、理論生物学、形態形成、セグメント再生、細胞共存、多項式生命モデル、mathematical biology、regeneration、mathematical modeling、polynomial-life model -->
 
 ### 京都工芸繊維大学
 
@@ -285,6 +290,7 @@
 - [医学研究科 ファーマコメトリクス・システム薬理学分野](https://www.med.kyoto-u.ac.jp/research/field/doctoral_course/r-212)（水野知行）｜薬物動態・薬効の数理モデリング、個別化投与設計 <!-- search: PK/PD、薬力学、投与量最適化、pharmacology、pharmacokinetics、mathematical modeling、薬理学、PK解析、数理モデル、薬学 -->
 - [理学研究科 化学専攻 理論化学分科](https://www.kuchem.kyoto-u.ac.jp/tcs.html)（林重彦）｜分子動力学、QM/MM法による酵素反応の解析、分子モーター、自由エネルギー計算 <!-- search: enzyme reaction、酵素触媒、molecular dynamics、molecular simulation、free energy、quantum chemistry、MDシミュレーション、分子モデリング、自由エネルギー解析、量子化学 -->
 - [理学研究科 生物科学専攻 理論生物物理学分科](https://theory.biophys.kyoto-u.ac.jp/)（高田彰二）｜ゲノム構造と遺伝子発現制御、タンパク質の構造動態、粗視化分子動力学 <!-- search: CafeMol、タンパク質–DNA相互作用、ヌクレオソーム、タンパク質–脂質相互作用、分子シミュレーション、genomics、gene expression、gene regulation、molecular dynamics、coarse grained -->
+- [薬学研究科 薬品機能解析学分野](https://systemsomicslab.github.io/)（津川裕司）｜質量分析情報科学、メタボロミクス・リピドミクスの解析手法開発 <!-- search: MS-DIAL、化学情報学、ケモインフォマティクス、メタボローム、リピドーム、脂質解析、天然物、mass spectrometry、metabolomics、lipidomics -->
 - [農学研究科 栽培植物起原学分野](https://www.crop-evolution.kais.kyoto-u.ac.jp/index.php/research/)（堺俊之・工藤葵）｜栽培植物と近縁野生種のゲノム配列解析、作物の起源と進化 <!-- search: ゲノムアセンブリ、GWAS、QTL、自然選択、作物進化、栽培化、genomics、evolution、plant science、breeding -->
 - [生態学研究センター 山内研究室](https://www.ecology.kyoto-u.ac.jp/~a-yama/yama_jp/index_jp.html)（山内淳）｜数理生態学、個体群動態と進化動態の相互作用 <!-- search: evolution、mathematical modeling、mathematical biology、進化生物学、数理モデル、数理生物学、evolutionary biology、モデリング、理論生物学、計算モデル -->
 
@@ -514,6 +520,7 @@
 - [医学医療系 遺伝統計学研究室](https://www.md.tsukuba.ac.jp/basic-med/statgen/)（曽根原究人）｜統計遺伝学、ゲノム構造多型、疾患ゲノム解析 <!-- search: 遺伝子多型、structural variant、genomics、variant、statistical genetics、disease、statistics、ゲノミクス、遺伝的変異、疾患研究 -->
 - [医学医療系 医学数理情報学研究室](https://www.md.tsukuba.ac.jp/basic-med/mathinfo/global/theme.html)（讃岐勝・久米慶太郎）｜医療AI、臨床データ解析、電子カルテへの実装と評価 <!-- search: 機械学習、アルゴリズム開発、medical AI、medical informatics、EHR、clinical、artificial intelligence、clinical data、医療情報学、electronic health records -->
 - [計算科学研究センター 生命機能情報分野 生命物理研究グループ](https://www.ccs.tsukuba.ac.jp/depart_intro/depart_life/biological/)（重田育照・庄司光男・原田隆平）｜QM/MM法による酵素反応の解析、生体分子の分子動力学、構造探索手法の開発 <!-- search: 酵素反応機構、molecular dynamics、molecular simulation、quantum chemistry、MDシミュレーション、分子モデリング、量子化学、分子シミュレーション、計算化学、計算生物物理学 -->
+- [計算科学研究センター 生命科学研究部門 分子進化分野](https://www.ccs.tsukuba.ac.jp/depart_intro/depart_life/biological-science/)（稲垣祐司）｜真核生物の分子系統解析、オルガネラのゲノム進化、系統樹探索 <!-- search: 系統ゲノミクス、分子進化、葉緑体、ミトコンドリア、原生生物、最尤法、phylogenetics、phylogenomics、eukaryotes、molecular evolution -->
 - [生命環境系 糸状菌相互応答講座](https://extreme-molecule.opal.ne.jp/urayama.html)（浦山俊一）｜RNAウイルスのメタゲノム解析、網羅的ウイルス検出法の開発 <!-- search: ウイルス探索、ウイルスメタゲノム、ウイルスゲノム、metagenomics、virology、viral metagenomics、ゲノミクス、virus detection、ウイルス学、RNA virus -->
 - [つくば機能植物イノベーション研究センター 遺伝子実験センター 生物多様性情報学分野](https://gene.t-pirc.tsukuba.ac.jp/research/ytow/)（伊藤希）｜生物多様性データベース、分類情報の統合 <!-- search: 生物分類学、taxonomy、生物情報統合、生物種データベース、biodiversity、database、integration、生物種多様性、生物分類情報、データ統合 -->
 
@@ -571,6 +578,7 @@
 - [新領域創成科学研究科 メディカル情報生命専攻 鎌谷研究室（複雑形質ゲノム解析分野）](https://www.cbms.k.u-tokyo.ac.jp/labs/kamatani.yoichiro/)（鎌谷洋一郎）｜複雑形質のゲノムワイド関連解析（GWAS）、ポリジェニックリスクスコア <!-- search: 複雑形質遺伝学、genomics、genome wide association、PRS、ゲノミクス、多遺伝子スコア、polygenic risk score、統計遺伝学、遺伝的リスク、多遺伝子リスクスコア -->
 - [新領域創成科学研究科 メディカル情報生命専攻 松田・谷川研究室（クリニカルシークエンス分野）](https://www.cbms.k.u-tokyo.ac.jp/labs/kmatsuda/)（松田浩一・谷川千津）｜希少がんのゲノム解析、疾患感受性遺伝子の探索、バイオバンク <!-- search: genomics、disease、cancer、cancer genomics、ゲノミクス、疾患研究、oncology、がんゲノミクス、genome、腫瘍学 -->
 - [新領域創成科学研究科附属生命データサイエンスセンター メディカルオミクス解析分野](https://www.cbms.k.u-tokyo.ac.jp/labs/asuzuki/)（鈴木絢子）｜肺がんのロングリードゲノム解析、構造異常の検出、がんの多層オミクス解析 <!-- search: 長鎖シーケンス、構造変異、genomics、omics、multiomics、cancer、ゲノミクス、oncology、genome、統合オミクス -->
+- [新領域創成科学研究科附属生命データサイエンスセンター 生命システム観測分野](https://www.cbms.k.u-tokyo.ac.jp/labs/ysuzuki/)（鈴木穣）｜がん・精神神経疾患・感染症のゲノム解析、空間遺伝子発現解析とシステムモデル構築 <!-- search: 疾患ゲノム、がんゲノム、精神疾患、空間トランスクリプトーム、空間オミクス、トランスクリプトミクス、genomics、gene expression、spatial transcriptomics、infectious disease -->
 - [農学生命科学研究科 生産・環境生物学専攻 生物測定学研究室](https://www.ut-biomet.org/)（岩田洋佳）｜作物のゲノミック予測、ゲノミックセレクション、ゲノム・環境・形質データの統合解析 <!-- search: ゲノム育種、genomic selection、選抜育種、genomics、plant science、breeding、integration、prediction、ゲノミクス、植物科学 -->
 - [農学生命科学研究科 生命情報解析研究室](https://www.iu.a.u-tokyo.ac.jp/kadota/)（門田幸二）｜農学生命情報科学、次世代シーケンスデータ解析 <!-- search: 農業情報学、agricultural bioinformatics、NGS、bioinformatics、next generation sequencing、シークエンス、生物情報学、シーケンシング、バイオインフォマティクス、配列解析 -->
 - [農学生命科学研究科 生圏システム学専攻 水域保全学研究室](https://www.suiiki.es.a.u-tokyo.ac.jp/)（安田仁奈・平瀬祥太朗）｜水生生物の集団ゲノム解析、海洋生物のゲノムアセンブリ、系統地理学 <!-- search: phylogeography、集団ゲノミクス、population genomics、marine biology、genome assembly、ゲノミクス、集団遺伝学、海洋生物学、ゲノム配列構築、水生生物ゲノム -->
@@ -651,6 +659,7 @@
 
 - [情報科学研究科 大林研究室](https://www.bio.is.tohoku.ac.jp/)（大林武）｜遺伝子共発現ネットワーク、植物の共発現データベース（ATTED-II）開発 <!-- search: 共発現解析、coexpression、plant science、gene expression、database、network analysis、植物科学、発現解析、データベース構築、ネットワーク解析 -->
 - [情報科学研究科 木下・西研究室](https://www.sb.ecei.tohoku.ac.jp/lab/research/)（木下賢吾・西羽美・川端猛）｜ゲノム配列、遺伝子発現、タンパク質機能解析、立体構造からの相互作用分子予測 <!-- search: genomics、genome sequencing、sequence analysis、gene expression、prediction、protein、structural bioinformatics、protein structure、ゲノミクス、塩基配列解析 -->
+- [情報科学研究科 情報基礎科学専攻 計算機構論分野（青木・伊藤（康）研究室）](https://www.aoki.ecei.tohoku.ac.jp/research/bioinfo/)（青木孝文・伊藤康一）｜核酸アプタマーの探索、HT-SELEXデータの配列クラスタリング <!-- search: 核酸設計、結合配列、核酸医薬、分子センシング、配列解析、FSBC、aptamer、sequence clustering、oligonucleotide、バイオインフォマティクス -->
 - [工学研究科 応用物理学専攻 数理物理学分野](https://www.eng.tohoku.ac.jp/research/researchers/v-%2C-id%2C0cda96f1-4e61-4647-a98a-95f4ff5000f2.html)（吉留崇）｜深層学習によるタンパク質の水和分布推定、タンパク質–リガンド結合部位予測 <!-- search: 水和解析、machine learning、deep learning、タンパク質–リガンド相互作用、protein、ligand、ML、hydration、結合ポケット、タンパク質科学 -->
 - [東北メディカル・メガバンク機構 ゲノム医科学情報学分野](https://www.igm.megabank.tohoku.ac.jp/)（荻島創一）｜ゲノム医療、システム生物学、医療情報 <!-- search: 機械学習、genomics、genomic medicine、medical informatics、systems biology、ゲノミクス、医学ゲノミクス、医療情報学、ゲノム情報学、genome -->
 - [東北メディカル・メガバンク機構 統合ゲノム予測医学分野](https://www.med.tohoku.ac.jp/lab/512/)（清水厚志）｜エピゲノム、DNAメチル化、生物学的年齢の推定 <!-- search: エピゲノム時計、加齢、老化、genomics、epigenomics、ゲノミクス、エピジェネティクス、genome、epigenetics、ゲノム情報 -->
@@ -729,6 +738,8 @@
 ### 奈良先端科学技術大学院大学
 
 - [先端科学技術研究科 情報科学領域 ソーシャル・コンピューティング研究室](https://isw3.naist.ac.jp/Research/mi-sociocom-ja.html)（荒牧英治・若宮翔子）｜医療AI、電子カルテの自然言語処理、医療テキストマイニング <!-- search: medical AI、medical informatics、EHR、NLP、artificial intelligence、clinical text mining、医療情報学、electronic health records、人工知能、医療データ解析 -->
+- [先端科学技術研究科 情報科学領域 計算システムズ生物学研究室](https://isw3.naist.jp/Research/ai-csb-ja.html)（金谷重彦）｜天然物・二次代謝物データベース（KNApSAcK）、ケモインフォマティクス <!-- search: システム生物学、植物代謝、化学情報学、天然化合物、バイオインフォマティクス、natural products、secondary metabolites、cheminformatics、database、systems biology -->
+- [先端科学技術研究科 バイオサイエンス領域 脳神経機能再生学研究室](https://bsw3.naist.jp/matsuda/)（松田泰斗）｜神経細胞への分化転換、シングルセル解析（scRNA-seq・scATAC-seq） <!-- search: リプログラミング、ミクログリア、神経再生、ChIP-seq、遺伝子発現、クロマチンアクセス性、神経科学、single cell、reprogramming、microglia -->
 - [先端科学技術研究科 情報科学領域 生体医用画像研究室](https://isw3.naist.jp/Research/ai-icb-ja.html)（佐藤嘉伸）｜医療AI、3次元医用画像解析、手術データサイエンス <!-- search: 画像認識、画像処理、深層学習、機械学習、手術支援、medical AI、medical imaging、image analysis、artificial intelligence、surgical data science -->
 
 ### 新潟大学
@@ -920,6 +931,7 @@
 - [生命医科学研究センター がんゲノム研究チーム](https://www.riken.jp/research/labs/ims/genome_seq_anl/index.html)（中川英刀）｜がんゲノム、体細胞変異 <!-- search: 個別化医療、genomics、variant、somatic mutation、がんゲノミクス、cancer genomics、腫瘍ゲノム、ゲノミクス、遺伝的変異、体細胞バリアント -->
 - [生命医科学研究センター トランスクリプトーム研究チーム](https://www.riken.jp/research/labs/ims/transcript_tech/)（Piero Carninci）｜転写開始点、プロモーター、エンハンサー <!-- search: シングルセル、ノンコーディングRNA、lncRNA、mRNA、転写開始部位、TSS、遺伝子発現制御、調節配列、転写調節領域、transcription -->
 - [生命医科学研究センター 共生微生物叢研究チーム](https://www.riken.jp/research/labs/ims/symb_microbiome/index.html)（須田亙）｜腸内細菌叢、メタゲノム <!-- search: 微生物叢、マイクロバイオーム、腸内微生物叢、metagenomics、microbiome、gut microbiome、microbiology、bacterial、ゲノミクス、腸内フローラ -->
+- [生命医科学研究センター メタボローム研究チーム](https://www.riken.jp/research/labs/ims/metabolom/)（有田誠）｜リピドミクス解析技術の開発、脂質の分布・局在を収録するリピドームアトラスの構築 <!-- search: 脂質代謝、脂質多様性、脂質修飾、リポクオリティ、メタボロミクス、lipidomics、lipidome、lipid metabolism、lipid diversity、metabolomics -->
 - [生命医科学研究センター AI駆動実験医学研究チーム](https://www.riken.jp/research/labs/ims/ai-exp-med/)（清田純）｜強化学習、世界モデル、生命医科学実験の自動化 <!-- search: 深層学習、実験自動化、lab automation、強化学習モデル、環境モデル、reinforcement learning、machine learning、ML、人工知能、AI -->
 - [生命医科学研究センター 生命医科学大容量データ技術研究チーム](https://www.riken.jp/research/labs/ims/large_scale_data/index.html)（粕川雄也）｜大規模シーケンスデータ解析、データセットの比較・検索 <!-- search: データ検索、配列データ、シーケンシングデータ、バイオデータ、配列情報、大規模データ解析、データセット検索、NGS、next generation sequencing、シークエンス -->
 - [生命医科学研究センター 開放系情報科学特別チーム](https://www.riken.jp/research/labs/ims/pmsp/open-sys-inf-sci-sp/index.html)（桜田一洋）｜生体機能の変化の数理モデル、老化、予防医療 <!-- search: 加齢、高齢化、aging、健康科学、予防医学、生体シミュレーション、生体モデル、preventive medicine、mathematical modeling、モデリング -->
@@ -932,8 +944,10 @@
 - [革新知能統合研究センター 生命空間医科学チーム](https://www.riken.jp/research/labs/aip/domain/bio_spat/index.html)（山本陽一朗）｜医療データの空間的統合解析、数理モデル、医療AI <!-- search: medical AI、medical informatics、integration、artificial intelligence、mathematical modeling、spatial integration、医療情報学、データ統合、人工知能、医療データ解析 -->
 - [脳神経科学研究センター 学習理論・社会脳研究チーム](https://www.riken.jp/research/labs/cbs/integr_theor_neurosci/index.html)（中原裕之）｜意思決定・学習の計算モデル、社会知性、計算神経科学 <!-- search: MRI、fMRI、強化学習、neuro、computational neuroscience、mathematical modeling、脳科学、数理モデル、神経情報学、モデリング -->
 - [脳神経科学研究センター 数理脳科学研究チーム](https://www.riken.jp/research/labs/cbs/neur_comput_adapt/index.html)（豊泉太郎）｜神経回路の適応と学習、数理モデル、情報理論 <!-- search: 統計力学、計算神経科学、neuro、computational neuroscience、mathematical modeling、information theory、脳科学、情報科学、神経科学、神経情報学 -->
+- [脳神経科学研究センター 神経回路計算研究ユニット](https://www.riken.jp/research/labs/cbs/neur_circ_comput/index.html)（Louis Kang）｜海馬の神経回路シミュレーション、記憶・空間認識の数理解析、機械学習 <!-- search: 計算神経科学、数理脳科学、神経疾患、神経回路モデル、脳科学、hippocampus、memory、spatial cognition、computational neuroscience、neural circuits -->
 - [脳神経科学研究センター 脳型知能理論研究ユニット](https://www.riken.jp/research/labs/cbs/brain_intell_theor/index.html)（磯村拓哉）｜脳の生成モデル、神経回路の推論、シナプス可塑性 <!-- search: 神経可塑性、neural circuits、neuro、computational neuroscience、脳科学、計算神経科学、神経科学、神経情報学、neuroscience、神経モデル -->
 - [環境資源科学研究センター メタボローム情報研究チーム](https://www.riken.jp/research/labs/csrs/metabolom_inf/)（有田正規）｜メタボローム、代謝ネットワーク <!-- search: omics、metabolomics、metabolism、systems biology、network analysis、オミクス解析、メタボロミクス、代謝経路、システムズバイオロジー、ネットワーク解析 -->
+- [環境資源科学研究センター 代謝システム研究チーム](https://metabolicsystem.riken.jp/)（平井優美）｜植物のトランスクリプトミクスとメタボロミクスの統合解析、代謝関連遺伝子の同定 <!-- search: シロイヌナズナ、植物代謝、質量分析、特化代謝産物、マルチオミクス、メタボローム、Arabidopsis、transcriptomics、metabolomics、plant metabolism -->
 
 ### 立教大学
 
