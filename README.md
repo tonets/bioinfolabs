@@ -2,7 +2,7 @@
 
 国内の大学・高等専門学校・研究機関で、バイオインフォマティクス（生命情報科学・生物情報科学）、計算生物学、医療AIに取り組む研究室のリンク集です。進学先や共同研究先を探す際にご活用ください。
 
-47都道府県 ／ 149機関 ／ 研究室・研究グループ 554件 ／ 最終更新 2027-01-02
+47都道府県 ／ 149機関 ／ 研究室・研究グループ 563件 ／ 最終更新 2027-01-02
 
 [🗾 日本地図から研究室を探す](https://tonets.github.io/bioinfolabs/)
 
@@ -600,11 +600,20 @@
 - [生命理工学院 生命理工学系 二階堂雅人研究室](https://strdb.s.isct.ac.jp/html/100001795_ja.html)（二階堂雅人）｜比較ゲノム、分子進化、適応進化 <!-- search: genomics、comparative genomics、evolution、molecular evolution、ゲノミクス、ゲノム比較、進化生物学、進化分子生物学、genome、比較ゲノミクス -->
 - [生命理工学院 生命理工学系 二井手研究室](https://strdb.s.isct.ac.jp/html/100004956_ja.html)（二井手哲平）｜計算科学と進化分子工学による酵素設計、代謝工学 <!-- search: 計算タンパク質設計、分子進化工学、タンパク質工学、酵素工学、微生物、タンパク質科学、酵素改変、enzyme design、directed evolution、metabolic engineering -->
 - [生命理工学院 生命理工学系 平沢研究室](https://www.hirasawa-lab.life.isct.ac.jp/research.html)（平沢敬）｜オミクス解析と実験室進化を活用した微生物育種、人工代謝経路の設計 <!-- search: 代謝工学、合成生物学、微生物工学、代謝フラックス、コリネ型細菌、ストレス応答、グルタミン酸、実験進化、metabolic engineering、laboratory evolution -->
-- [総合研究院 難治疾患研究所 計算システム生物学分野](https://www.shimamlab.info/)（島村徹平・林周斗）｜数理モデリング、生命データ解析、AI <!-- search: 数理モデル、計算生物学、生物データ解析、生命情報科学、人工知能、bioinformatics、定量生物学、artificial intelligence、mathematical modeling、計算モデル -->
-- [総合研究院 難治疾患研究所 ロボット科学分野](https://rosci.org/ja/)（神田元紀）｜AI・ロボットによる生命科学実験の自動化、ロボット実験施設の開発 <!-- search: ラボオートメーション、実験ロボット、ロボティクス、自動実験、研究自動化、lab automation、robotics、自動化技術、artificial intelligence、人工知能 -->
-- [総合研究院 難治疾患研究所 計算創薬科学分野](https://cddlab.io/)（石谷隆一郎・森脇由隆）｜分子動力学、構造ベース創薬、機械学習 <!-- search: 量子化学計算、machine learning、structural bioinformatics、molecular dynamics、molecular simulation、drug discovery、CADD、ML、構造生物学、MDシミュレーション -->
-- [総合研究院 難治疾患研究所 ゲノム機能情報分野](https://www.nikaidolab.org/)（二階堂愛・笹川洋平）｜シングルセル解析、ゲノム科学 <!-- search: single cell genomics、ゲノム解析、single-cell analysis、ゲノム生物学、genomics、single cell、ゲノミクス、genome、ゲノム情報、細胞解析 -->
-- [総合研究院 難治疾患研究所 ゲノム機能多様性分野](https://www.tmd.ac.jp/mri/section/biological/gen/)（高地雄太）｜ゲノムワイド関連解析（GWAS）、eQTL・sQTL解析 <!-- search: エピゲノム、遺伝子多型、発現量的形質遺伝子座、スプライシング、genomics、genome wide association、ゲノミクス、発現制御、統計遺伝学、スプライシング量的形質遺伝子座 -->
+- [総合研究院 難治疾患研究所 未来生命科学研究部門 統合生理学分野](https://www.tmd.ac.jp/mri/section/visionary/ip/)（藤生克仁・杉田純一・瀬野宏）｜AIと数理モデルによる生理データ解析、循環器疾患予測アルゴリズム開発 <!-- search: 医療AI、心不全、高血圧、不整脈、シングルセル解析、心血管系、免疫系、神経系、臓器間相互作用、integrative physiology -->
+- [総合研究院 難治疾患研究所 バイオデータ科学研究部門 分子構造情報学分野](https://www.tmd.ac.jp/mri/section/biological/sb/)（伊藤暢聡・花園祐矢・菊地正樹）｜PDBjでのタンパク質立体構造データベースの高度化、創薬標的タンパク質とリガンドの複合体構造解析 <!-- search: 構造生物学、構造バイオインフォマティクス、X線結晶構造解析、タンパク質–リガンド相互作用、分子認識、キナーゼ、ビタミンD受容体、抗体、Protein Data Bank、structural biology -->
+- [総合研究院 難治疾患研究所 バイオデータ科学研究部門 ゲノム機能情報分野](https://www.nikaidolab.org/)（二階堂愛・笹川洋平・山根万里子）｜シングルセル解析技術と大規模トランスクリプトームデータを用いた基盤モデルの開発 <!-- search: scRNA-seq、Quartz-Seq2、CellFishing.jl、空間トランスクリプトーム、マルチオミクス、ロングリード、生成AI、Transformer、ゲノム科学、single cell genomics -->
+- [総合研究院 難治疾患研究所 バイオデータ科学研究部門 ゲノム機能多様性分野](https://www.tmd.ac.jp/gfd/)（高地雄太・上田真保子）｜多因子疾患のゲノムワイド関連解析（GWAS）、遺伝子発現・スプライシングに関わる多型の解析（eQTL・sQTL） <!-- search: 統計遺伝学、自己免疫疾患、エピゲノム、トランスクリプトーム、ロングリード、ゲノム基盤モデル、疾患リスク予測、発現量的形質遺伝子座、スプライシング量的形質遺伝子座、genomics -->
+- [総合研究院 難治疾患研究所 バイオデータ科学研究部門 ロボット科学分野](https://rosci.org/ja/)（神田元紀・椨康一・加藤月）｜AI・ロボットによる生命科学実験の自動化、細胞分化誘導条件の自律最適化 <!-- search: ラボオートメーション、実験ロボット、ロボティクス、自動実験、研究自動化、ロボット実験施設、細胞培養、lab automation、robotics、人工知能 -->
+- [総合研究院 難治疾患研究所 バイオデータ科学研究部門 計算創薬科学分野](https://cddlab.io/)（石谷隆一郎・森脇由隆）｜タンパク質・RNAの分子動力学シミュレーション、深層学習を用いた構造ベース創薬 <!-- search: 量子化学計算、機械学習、構造バイオインフォマティクス、タンパク質–リガンド相互作用、複合体構造予測、中分子創薬、実験自動化、構造生物学、MDシミュレーション、CADD -->
+- [総合研究院 難治疾患研究所 バイオデータ科学研究部門 計算システム生物学分野](https://www.shimamlab.info/)（島村徹平・林周斗・林康貴）｜シングルセル・空間オミクス解析、細胞間コミュニケーション予測、AIによるタンパク質・ペプチド設計 <!-- search: 数理モデリング、マルチオミクス、空間トランスクリプトーム、生体イメージング、深層学習、細胞間相互作用、分子動力学、分子ドッキング、タンパク質設計、ペプチド設計 -->
+- [総合研究院 化学生命科学研究所 分子創成化学領域 中村・岡田研究室](https://syn.res.titech.ac.jp/)（中村浩之・岡田智）｜タンパク質間相互作用を標的とするAI創薬、ペプチド模倣分子の三次元骨格生成 <!-- search: DeepCubist、分子生成、ケモインフォマティクス、低分子創薬、化合物設計、ケミカルスペース、構造活性相関、SMILES、ケミカルバイオロジー、peptidomimetics -->
+- [総合研究院 化学生命科学研究所 分子生命化学領域 北口研究室](https://kitaguchi.jimdofree.com/)（北口哲也・安田貴信）｜抗体配列からの蛍光免疫センサーの性能予測、NGSと大規模データ解析を用いた酵素探索 <!-- search: タンパク質言語モデル、深層学習、抗体工学、ナノボディ、酵素工学、進化分子工学、バイオセンサー、Q-body、NanoQ-model、ProtBert -->
+- [総合研究院 化学生命科学研究所 分子先駆化学領域 瀧ノ上研究室](https://takinoue-lab.jp/research/)（瀧ノ上正浩）｜粗視化モデルによるDNA液滴の相分離シミュレーション、分子コンピューティング、人工細胞の合成生物学 <!-- search: 生物物理学、分子プログラミング、DNAナノテクノロジー、液液相分離、分子ロボティクス、人工生命、実験自動化、oxDNA、DNA computing、Masahiro Takinoue -->
+- [総合研究院 生体材料工学研究所 医療工学研究部門 情報医工学分野（中島研究室）](https://www.lbb.iir.isct.ac.jp/bmi/)（中島義和・小野木真哉）｜異種医用画像の位置合わせと統合、MRIからの脳構造の抽出、内視鏡画像の三次元復元 <!-- search: 医療AI、医用画像解析、レジストレーション、セグメンテーション、超音波画像、病変検出、生体モデリング、手術支援、医療情報学、biomedical informatics -->
+- [総合研究院 未来産業技術研究所 知能化工学研究コア 小池研究室](https://www.first.iir.isct.ac.jp/member/core1/)（小池康晴）｜計算論的神経科学、筋骨格系のモデル化、強化学習による運動技能の獲得モデル <!-- search: 筋電信号、運動制御、脳機能、視覚情報処理、ブレインマシンインタフェース、筋電図、数理モデル、computational neuroscience、EMG、motor learning -->
+- [総合研究院 融合価値共創研究センター／未来産業技術研究所 AI情報融合研究コア 小尾研究室](https://www-obi.asist.iir.isct.ac.jp/?page_id=39)（小尾高史）｜内視鏡画像のAI判定、MRIによる腎腫瘍領域の抽出、医用画像の再構成 <!-- search: 医療AI、医用画像解析、セグメンテーション、マルチスペクトル画像、画像処理、医療情報学、腎臓、要介護度予測、PHR、medical imaging -->
+- [総合研究院 バイオメディカルAI研究ユニット／未来産業技術研究所 AI情報融合研究コア 鈴木研究室](https://suzukilab.first.iir.titech.ac.jp/ja/)（鈴木賢治）｜少数の症例で学習できる深層学習モデルの開発、医用画像解析による肺がんの診断支援 <!-- search: 医療AI、機械学習、画像認識、コンピュータ支援診断、CT、X線画像、病変検出、画像生成、スモールデータ、biomedical AI -->
 - [国際医工共創研究院 M&Dデータ科学センター 統合解析分野](https://dsc.bme.isct.ac.jp/department/integrated-analytics/)（宮野悟・長谷川嵩矩）｜マルチオミクス、細菌叢、疾患の統合解析 <!-- search: microbiome、microbiology、bacterial、omics、multiomics、disease、integration、マイクロバイオーム、微生物学、細菌学 -->
 - [国際医工共創研究院 M&Dデータ科学センター AI技術開発分野](https://dsc.bme.isct.ac.jp/department/ai-tech/)（Xin Zhu）｜電子カルテによる心疾患・大腸がんの予後予測、内視鏡・病理画像の解析 <!-- search: 医療AI、機械学習、深層学習、心不全、医用画像解析、CT、MRI、超音波画像、対照学習、個別化医療 -->
 - [国際医工共創研究院 M&Dデータ科学センター 生物統計学分野](https://dsc.bme.isct.ac.jp/department/biostatistics/)（髙橋邦彦・安齋達彦・書川侑子）｜空間疫学、医療リアルワールドデータの解析、メタアナリシスの統計手法開発 <!-- search: 医療統計、感染症サーベイランス、時空間解析、RWD、データ統合、動的モデリング、統計モデリング、biostatistics、spatial epidemiology、meta-analysis -->
