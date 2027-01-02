@@ -2,7 +2,7 @@
 
 国内の大学・高等専門学校・研究機関で、バイオインフォマティクス（生命情報科学・生物情報科学）、計算生物学、医療AIに取り組む研究室のリンク集です。進学先や共同研究先を探す際にご活用ください。
 
-140機関 ／ 研究室・研究グループ 493件 ／ 最終更新 2027-01-02
+147機関 ／ 研究室・研究グループ 535件 ／ 最終更新 2027-01-02
 
 [🗾 日本地図から研究室を探す](https://tonets.github.io/bioinfolabs/)
 
@@ -10,15 +10,15 @@
 
 | 分野・手法 | 検索キーワード |
 | --- | --- |
-| ゲノム・遺伝 | [ゲノム](https://tonets.github.io/bioinfolabs/?q=ゲノム) ・ [GWAS](https://tonets.github.io/bioinfolabs/?q=GWAS) ・ [メタゲノム](https://tonets.github.io/bioinfolabs/?q=メタゲノム) ・ [進化](https://tonets.github.io/bioinfolabs/?q=進化) |
+| ゲノム・遺伝 | [ゲノム](https://tonets.github.io/bioinfolabs/?q=ゲノム) ・ [GWAS](https://tonets.github.io/bioinfolabs/?q=GWAS) ・ [メタゲノム](https://tonets.github.io/bioinfolabs/?q=メタゲノム) ・ [進化](https://tonets.github.io/bioinfolabs/?q=進化) ・ [集団遺伝学](https://tonets.github.io/bioinfolabs/?q=集団遺伝学) |
 | 植物・作物 | [植物ゲノム](https://tonets.github.io/bioinfolabs/?q=植物ゲノム) ・ [イネ](https://tonets.github.io/bioinfolabs/?q=イネ) ・ [ゲノミックセレクション](https://tonets.github.io/bioinfolabs/?q=ゲノミックセレクション) |
 | 海洋・水産 | [海洋生物](https://tonets.github.io/bioinfolabs/?q=海洋生物) ・ [環境DNA](https://tonets.github.io/bioinfolabs/?q=環境DNA) ・ [水産](https://tonets.github.io/bioinfolabs/?q=水産) ・ [海藻](https://tonets.github.io/bioinfolabs/?q=海藻) ・ [サンゴ](https://tonets.github.io/bioinfolabs/?q=サンゴ) |
 | 分子・細胞 | [RNA](https://tonets.github.io/bioinfolabs/?q=RNA) ・ [タンパク質](https://tonets.github.io/bioinfolabs/?q=タンパク質) ・ [シングルセル](https://tonets.github.io/bioinfolabs/?q=シングルセル) ・ [オミクス](https://tonets.github.io/bioinfolabs/?q=オミクス) |
-| 構造・創薬 | [構造](https://tonets.github.io/bioinfolabs/?q=構造) ・ [分子動力学](https://tonets.github.io/bioinfolabs/?q=分子動力学) ・ [創薬](https://tonets.github.io/bioinfolabs/?q=創薬) |
+| 構造・創薬 | [構造](https://tonets.github.io/bioinfolabs/?q=構造) ・ [分子動力学](https://tonets.github.io/bioinfolabs/?q=分子動力学) ・ [創薬](https://tonets.github.io/bioinfolabs/?q=創薬) ・ [タンパク質設計](https://tonets.github.io/bioinfolabs/?q=タンパク質設計) |
 | 相互作用（細胞・タンパク質） | [細胞間](https://tonets.github.io/bioinfolabs/?q=cell-cell) ・ [タンパク質間（PPI）](https://tonets.github.io/bioinfolabs/?q=protein-protein) ・ [タンパク質–ペプチド](https://tonets.github.io/bioinfolabs/?q=protein-peptide) ・ [抗体–抗原](https://tonets.github.io/bioinfolabs/?q=antibody-antigen) |
 | 相互作用（核酸・脂質・低分子） | [タンパク質–RNA](https://tonets.github.io/bioinfolabs/?q=protein-RNA) ・ [タンパク質–DNA](https://tonets.github.io/bioinfolabs/?q=protein-DNA) ・ [タンパク質–脂質](https://tonets.github.io/bioinfolabs/?q=protein-lipid) ・ [タンパク質–リガンド](https://tonets.github.io/bioinfolabs/?q=protein-ligand) |
 | 生体分子の理論解析 | [粗視化](https://tonets.github.io/bioinfolabs/?q=粗視化) ・ [自由エネルギー計算](https://tonets.github.io/bioinfolabs/?q=自由エネルギー計算) ・ [QM/MM](https://tonets.github.io/bioinfolabs/?q=QM%2FMM) ・ [FMO](https://tonets.github.io/bioinfolabs/?q=FMO) ・ [溶液理論](https://tonets.github.io/bioinfolabs/?q=溶液理論) ・ [天然変性タンパク質](https://tonets.github.io/bioinfolabs/?q=天然変性タンパク質) |
-| 理論・システム | [理論生物学](https://tonets.github.io/bioinfolabs/?q=理論生物学) ・ [システム生物学](https://tonets.github.io/bioinfolabs/?q=システム生物学) |
+| 理論・システム | [理論生物学](https://tonets.github.io/bioinfolabs/?q=理論生物学) ・ [システム生物学](https://tonets.github.io/bioinfolabs/?q=システム生物学) ・ [合成生物学](https://tonets.github.io/bioinfolabs/?q=合成生物学) |
 | 医学・疾患 | [医療AI](https://tonets.github.io/bioinfolabs/?q=医療AI) ・ [がん](https://tonets.github.io/bioinfolabs/?q=がん) ・ [免疫](https://tonets.github.io/bioinfolabs/?q=免疫) |
 | 情報解析 | [機械学習](https://tonets.github.io/bioinfolabs/?q=機械学習) ・ [画像](https://tonets.github.io/bioinfolabs/?q=画像) ・ [データベース](https://tonets.github.io/bioinfolabs/?q=データベース) |
 
@@ -27,13 +27,13 @@
 
 〔あ行〕 [愛知県がんセンター](https://tonets.github.io/bioinfolabs/?org=愛知県がんセンター) ・ [青山学院大学](https://tonets.github.io/bioinfolabs/?org=青山学院大学) ・ [秋田大学](https://tonets.github.io/bioinfolabs/?org=秋田大学) ・ [旭川医科大学](https://tonets.github.io/bioinfolabs/?org=旭川医科大学) ・ [茨城大学](https://tonets.github.io/bioinfolabs/?org=茨城大学) ・ [医薬基盤・健康・栄養研究所](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人医薬基盤・健康・栄養研究所) ・ [岩手医科大学](https://tonets.github.io/bioinfolabs/?org=岩手医科大学) ・ [岩手生物工学研究センター](https://tonets.github.io/bioinfolabs/?org=公益財団法人岩手生物工学研究センター) ・ [岩手大学](https://tonets.github.io/bioinfolabs/?org=岩手大学) ・ [宇都宮大学](https://tonets.github.io/bioinfolabs/?org=宇都宮大学) ・ [愛媛大学](https://tonets.github.io/bioinfolabs/?org=愛媛大学) ・ [大分大学](https://tonets.github.io/bioinfolabs/?org=大分大学) ・ [大阪公立大学](https://tonets.github.io/bioinfolabs/?org=大阪公立大学) ・ [大阪大学](https://tonets.github.io/bioinfolabs/?org=大阪大学) ・ [岡山大学](https://tonets.github.io/bioinfolabs/?org=岡山大学) ・ [沖縄科学技術大学院大学](https://tonets.github.io/bioinfolabs/?org=沖縄科学技術大学院大学) ・ [沖縄工業高等専門学校](https://tonets.github.io/bioinfolabs/?org=沖縄工業高等専門学校) ・ [帯広畜産大学](https://tonets.github.io/bioinfolabs/?org=帯広畜産大学)
 
-〔か行〕 [海洋研究開発機構](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人海洋研究開発機構) ・ [香川大学](https://tonets.github.io/bioinfolabs/?org=香川大学) ・ [鹿児島大学](https://tonets.github.io/bioinfolabs/?org=鹿児島大学) ・ [かずさDNA研究所](https://tonets.github.io/bioinfolabs/?org=公益財団法人かずさDNA研究所) ・ [神奈川県立がんセンター](https://tonets.github.io/bioinfolabs/?org=神奈川県立がんセンター) ・ [神奈川県立保健福祉大学](https://tonets.github.io/bioinfolabs/?org=神奈川県立保健福祉大学) ・ [金沢大学](https://tonets.github.io/bioinfolabs/?org=金沢大学) ・ [がん研究会](https://tonets.github.io/bioinfolabs/?org=公益財団法人がん研究会) ・ [関西大学](https://tonets.github.io/bioinfolabs/?org=関西大学) ・ [関西学院大学](https://tonets.github.io/bioinfolabs/?org=関西学院大学) ・ [基礎生物学研究所](https://tonets.github.io/bioinfolabs/?org=大学共同利用機関法人自然科学研究機構%20基礎生物学研究所) ・ [北里大学](https://tonets.github.io/bioinfolabs/?org=北里大学) ・ [北見工業大学](https://tonets.github.io/bioinfolabs/?org=北見工業大学) ・ [岐阜大学](https://tonets.github.io/bioinfolabs/?org=岐阜大学) ・ [九州工業大学](https://tonets.github.io/bioinfolabs/?org=九州工業大学) ・ [九州大学](https://tonets.github.io/bioinfolabs/?org=九州大学) ・ [京都工芸繊維大学](https://tonets.github.io/bioinfolabs/?org=京都工芸繊維大学) ・ [京都大学](https://tonets.github.io/bioinfolabs/?org=京都大学) ・ [京都府立大学](https://tonets.github.io/bioinfolabs/?org=京都府立大学) ・ [近畿大学](https://tonets.github.io/bioinfolabs/?org=近畿大学) ・ [熊本大学](https://tonets.github.io/bioinfolabs/?org=熊本大学) ・ [久留米大学](https://tonets.github.io/bioinfolabs/?org=久留米大学) ・ [群馬大学](https://tonets.github.io/bioinfolabs/?org=群馬大学) ・ [競走馬理化学研究所](https://tonets.github.io/bioinfolabs/?org=公益財団法人競走馬理化学研究所) ・ [慶應義塾大学](https://tonets.github.io/bioinfolabs/?org=慶應義塾大学) ・ [高知大学](https://tonets.github.io/bioinfolabs/?org=高知大学) ・ [神戸大学](https://tonets.github.io/bioinfolabs/?org=神戸大学) ・ [国立遺伝学研究所](https://tonets.github.io/bioinfolabs/?org=大学共同利用機関法人情報・システム研究機構%20国立遺伝学研究所) ・ [国立医薬品食品衛生研究所](https://tonets.github.io/bioinfolabs/?org=国立医薬品食品衛生研究所) ・ [国立環境研究所](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人国立環境研究所) ・ [国立がん研究センター](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人国立がん研究センター) ・ [国立健康危機管理研究機構（JIHS）](https://tonets.github.io/bioinfolabs/?org=国立健康危機管理研究機構（JIHS）) ・ [国立循環器病研究センター](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人国立循環器病研究センター) ・ [国立情報学研究所](https://tonets.github.io/bioinfolabs/?org=大学共同利用機関法人情報・システム研究機構%20国立情報学研究所) ・ [国立成育医療研究センター](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人国立成育医療研究センター) ・ [国立精神・神経医療研究センター](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人国立精神・神経医療研究センター) ・ [国立長寿医療研究センター](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人国立長寿医療研究センター)
+〔か行〕 [海洋研究開発機構](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人海洋研究開発機構) ・ [香川大学](https://tonets.github.io/bioinfolabs/?org=香川大学) ・ [鹿児島大学](https://tonets.github.io/bioinfolabs/?org=鹿児島大学) ・ [かずさDNA研究所](https://tonets.github.io/bioinfolabs/?org=公益財団法人かずさDNA研究所) ・ [神奈川県立がんセンター](https://tonets.github.io/bioinfolabs/?org=神奈川県立がんセンター) ・ [神奈川県立保健福祉大学](https://tonets.github.io/bioinfolabs/?org=神奈川県立保健福祉大学) ・ [金沢大学](https://tonets.github.io/bioinfolabs/?org=金沢大学) ・ [がん研究会](https://tonets.github.io/bioinfolabs/?org=公益財団法人がん研究会) ・ [関西大学](https://tonets.github.io/bioinfolabs/?org=関西大学) ・ [関西学院大学](https://tonets.github.io/bioinfolabs/?org=関西学院大学) ・ [基礎生物学研究所](https://tonets.github.io/bioinfolabs/?org=大学共同利用機関法人自然科学研究機構%20基礎生物学研究所) ・ [北里大学](https://tonets.github.io/bioinfolabs/?org=北里大学) ・ [北見工業大学](https://tonets.github.io/bioinfolabs/?org=北見工業大学) ・ [岐阜大学](https://tonets.github.io/bioinfolabs/?org=岐阜大学) ・ [九州工業大学](https://tonets.github.io/bioinfolabs/?org=九州工業大学) ・ [九州大学](https://tonets.github.io/bioinfolabs/?org=九州大学) ・ [京都工芸繊維大学](https://tonets.github.io/bioinfolabs/?org=京都工芸繊維大学) ・ [京都大学](https://tonets.github.io/bioinfolabs/?org=京都大学) ・ [京都府立大学](https://tonets.github.io/bioinfolabs/?org=京都府立大学) ・ [近畿大学](https://tonets.github.io/bioinfolabs/?org=近畿大学) ・ [熊本大学](https://tonets.github.io/bioinfolabs/?org=熊本大学) ・ [久留米大学](https://tonets.github.io/bioinfolabs/?org=久留米大学) ・ [群馬大学](https://tonets.github.io/bioinfolabs/?org=群馬大学) ・ [競走馬理化学研究所](https://tonets.github.io/bioinfolabs/?org=公益財団法人競走馬理化学研究所) ・ [慶應義塾大学](https://tonets.github.io/bioinfolabs/?org=慶應義塾大学) ・ [高知大学](https://tonets.github.io/bioinfolabs/?org=高知大学) ・ [神戸大学](https://tonets.github.io/bioinfolabs/?org=神戸大学) ・ [国立遺伝学研究所](https://tonets.github.io/bioinfolabs/?org=大学共同利用機関法人情報・システム研究機構%20国立遺伝学研究所) ・ [国立医薬品食品衛生研究所](https://tonets.github.io/bioinfolabs/?org=国立医薬品食品衛生研究所) ・ [国立科学博物館](https://tonets.github.io/bioinfolabs/?org=独立行政法人国立科学博物館) ・ [国立環境研究所](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人国立環境研究所) ・ [国立がん研究センター](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人国立がん研究センター) ・ [国立健康危機管理研究機構（JIHS）](https://tonets.github.io/bioinfolabs/?org=国立健康危機管理研究機構（JIHS）) ・ [国立循環器病研究センター](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人国立循環器病研究センター) ・ [国立情報学研究所](https://tonets.github.io/bioinfolabs/?org=大学共同利用機関法人情報・システム研究機構%20国立情報学研究所) ・ [国立成育医療研究センター](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人国立成育医療研究センター) ・ [国立精神・神経医療研究センター](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人国立精神・神経医療研究センター) ・ [国立長寿医療研究センター](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人国立長寿医療研究センター)
 
-〔さ行〕 [埼玉大学](https://tonets.github.io/bioinfolabs/?org=埼玉大学) ・ [佐賀大学](https://tonets.github.io/bioinfolabs/?org=佐賀大学) ・ [札幌医科大学](https://tonets.github.io/bioinfolabs/?org=札幌医科大学) ・ [産業技術総合研究所](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人産業技術総合研究所) ・ [滋賀医科大学](https://tonets.github.io/bioinfolabs/?org=滋賀医科大学) ・ [静岡県立静岡がんセンター](https://tonets.github.io/bioinfolabs/?org=静岡県立静岡がんセンター) ・ [静岡大学](https://tonets.github.io/bioinfolabs/?org=静岡大学) ・ [実中研](https://tonets.github.io/bioinfolabs/?org=公益財団法人実中研（旧称：公益財団法人実験動物中央研究所）) ・ [島根大学](https://tonets.github.io/bioinfolabs/?org=島根大学) ・ [順天堂大学](https://tonets.github.io/bioinfolabs/?org=順天堂大学) ・ [城西大学](https://tonets.github.io/bioinfolabs/?org=城西大学) ・ [信州大学](https://tonets.github.io/bioinfolabs/?org=信州大学) ・ [森林研究・整備機構 森林総合研究所](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人森林研究・整備機構%20森林総合研究所) ・ [水産研究・教育機構 水産資源研究所](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人水産研究・教育機構%20水産資源研究所) ・ [生理学研究所](https://tonets.github.io/bioinfolabs/?org=大学共同利用機関法人自然科学研究機構%20生理学研究所) ・ [摂南大学](https://tonets.github.io/bioinfolabs/?org=摂南大学) ・ [創価大学](https://tonets.github.io/bioinfolabs/?org=創価大学)
+〔さ行〕 [埼玉大学](https://tonets.github.io/bioinfolabs/?org=埼玉大学) ・ [佐賀大学](https://tonets.github.io/bioinfolabs/?org=佐賀大学) ・ [札幌医科大学](https://tonets.github.io/bioinfolabs/?org=札幌医科大学) ・ [産業技術総合研究所](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人産業技術総合研究所) ・ [山陽小野田市立山口東京理科大学](https://tonets.github.io/bioinfolabs/?org=山陽小野田市立山口東京理科大学) ・ [滋賀医科大学](https://tonets.github.io/bioinfolabs/?org=滋賀医科大学) ・ [静岡県立静岡がんセンター](https://tonets.github.io/bioinfolabs/?org=静岡県立静岡がんセンター) ・ [静岡県立大学](https://tonets.github.io/bioinfolabs/?org=静岡県立大学) ・ [静岡大学](https://tonets.github.io/bioinfolabs/?org=静岡大学) ・ [実中研](https://tonets.github.io/bioinfolabs/?org=公益財団法人実中研（旧称：公益財団法人実験動物中央研究所）) ・ [島根大学](https://tonets.github.io/bioinfolabs/?org=島根大学) ・ [順天堂大学](https://tonets.github.io/bioinfolabs/?org=順天堂大学) ・ [城西大学](https://tonets.github.io/bioinfolabs/?org=城西大学) ・ [信州大学](https://tonets.github.io/bioinfolabs/?org=信州大学) ・ [森林研究・整備機構 森林総合研究所](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人森林研究・整備機構%20森林総合研究所) ・ [水産研究・教育機構 水産資源研究所](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人水産研究・教育機構%20水産資源研究所) ・ [生理学研究所](https://tonets.github.io/bioinfolabs/?org=大学共同利用機関法人自然科学研究機構%20生理学研究所) ・ [摂南大学](https://tonets.github.io/bioinfolabs/?org=摂南大学) ・ [創価大学](https://tonets.github.io/bioinfolabs/?org=創価大学) ・ [総合研究大学院大学](https://tonets.github.io/bioinfolabs/?org=総合研究大学院大学)
 
-〔た行〕 [千葉工業大学](https://tonets.github.io/bioinfolabs/?org=千葉工業大学) ・ [千葉大学](https://tonets.github.io/bioinfolabs/?org=千葉大学) ・ [中央大学](https://tonets.github.io/bioinfolabs/?org=中央大学) ・ [筑波大学](https://tonets.github.io/bioinfolabs/?org=筑波大学) ・ [データサイエンス共同利用基盤施設](https://tonets.github.io/bioinfolabs/?org=大学共同利用機関法人情報・システム研究機構%20データサイエンス共同利用基盤施設) ・ [東海大学](https://tonets.github.io/bioinfolabs/?org=東海大学) ・ [東京医科大学](https://tonets.github.io/bioinfolabs/?org=東京医科大学) ・ [東京海洋大学](https://tonets.github.io/bioinfolabs/?org=東京海洋大学) ・ [東京科学大学](https://tonets.github.io/bioinfolabs/?org=東京科学大学) ・ [東京情報大学](https://tonets.github.io/bioinfolabs/?org=東京情報大学) ・ [東京大学](https://tonets.github.io/bioinfolabs/?org=東京大学) ・ [東京電機大学](https://tonets.github.io/bioinfolabs/?org=東京電機大学) ・ [東京都医学総合研究所](https://tonets.github.io/bioinfolabs/?org=公益財団法人東京都医学総合研究所) ・ [東京都立大学](https://tonets.github.io/bioinfolabs/?org=東京都立大学) ・ [東京農業大学](https://tonets.github.io/bioinfolabs/?org=東京農業大学) ・ [東京農工大学](https://tonets.github.io/bioinfolabs/?org=東京農工大学) ・ [東京薬科大学](https://tonets.github.io/bioinfolabs/?org=東京薬科大学) ・ [東京理科大学](https://tonets.github.io/bioinfolabs/?org=東京理科大学) ・ [統計数理研究所](https://tonets.github.io/bioinfolabs/?org=大学共同利用機関法人情報・システム研究機構%20統計数理研究所) ・ [東邦大学](https://tonets.github.io/bioinfolabs/?org=東邦大学) ・ [東北医科薬科大学](https://tonets.github.io/bioinfolabs/?org=東北医科薬科大学) ・ [東北大学](https://tonets.github.io/bioinfolabs/?org=東北大学) ・ [徳島大学](https://tonets.github.io/bioinfolabs/?org=徳島大学) ・ [鳥取大学](https://tonets.github.io/bioinfolabs/?org=鳥取大学) ・ [富山大学](https://tonets.github.io/bioinfolabs/?org=富山大学) ・ [豊橋技術科学大学](https://tonets.github.io/bioinfolabs/?org=豊橋技術科学大学)
+〔た行〕 [千葉工業大学](https://tonets.github.io/bioinfolabs/?org=千葉工業大学) ・ [千葉大学](https://tonets.github.io/bioinfolabs/?org=千葉大学) ・ [中央大学](https://tonets.github.io/bioinfolabs/?org=中央大学) ・ [筑波大学](https://tonets.github.io/bioinfolabs/?org=筑波大学) ・ [データサイエンス共同利用基盤施設](https://tonets.github.io/bioinfolabs/?org=大学共同利用機関法人情報・システム研究機構%20データサイエンス共同利用基盤施設) ・ [東海大学](https://tonets.github.io/bioinfolabs/?org=東海大学) ・ [東京医科大学](https://tonets.github.io/bioinfolabs/?org=東京医科大学) ・ [東京海洋大学](https://tonets.github.io/bioinfolabs/?org=東京海洋大学) ・ [東京科学大学](https://tonets.github.io/bioinfolabs/?org=東京科学大学) ・ [東京工科大学](https://tonets.github.io/bioinfolabs/?org=東京工科大学) ・ [東京情報大学](https://tonets.github.io/bioinfolabs/?org=東京情報大学) ・ [東京大学](https://tonets.github.io/bioinfolabs/?org=東京大学) ・ [東京電機大学](https://tonets.github.io/bioinfolabs/?org=東京電機大学) ・ [東京都医学総合研究所](https://tonets.github.io/bioinfolabs/?org=公益財団法人東京都医学総合研究所) ・ [東京都立大学](https://tonets.github.io/bioinfolabs/?org=東京都立大学) ・ [東京農業大学](https://tonets.github.io/bioinfolabs/?org=東京農業大学) ・ [東京農工大学](https://tonets.github.io/bioinfolabs/?org=東京農工大学) ・ [東京薬科大学](https://tonets.github.io/bioinfolabs/?org=東京薬科大学) ・ [東京理科大学](https://tonets.github.io/bioinfolabs/?org=東京理科大学) ・ [統計数理研究所](https://tonets.github.io/bioinfolabs/?org=大学共同利用機関法人情報・システム研究機構%20統計数理研究所) ・ [同志社大学](https://tonets.github.io/bioinfolabs/?org=同志社大学) ・ [東邦大学](https://tonets.github.io/bioinfolabs/?org=東邦大学) ・ [東北医科薬科大学](https://tonets.github.io/bioinfolabs/?org=東北医科薬科大学) ・ [東北大学](https://tonets.github.io/bioinfolabs/?org=東北大学) ・ [徳島大学](https://tonets.github.io/bioinfolabs/?org=徳島大学) ・ [鳥取大学](https://tonets.github.io/bioinfolabs/?org=鳥取大学) ・ [富山大学](https://tonets.github.io/bioinfolabs/?org=富山大学) ・ [豊橋技術科学大学](https://tonets.github.io/bioinfolabs/?org=豊橋技術科学大学)
 
-〔な行〕 [長崎大学](https://tonets.github.io/bioinfolabs/?org=長崎大学) ・ [長浜バイオ大学](https://tonets.github.io/bioinfolabs/?org=長浜バイオ大学) ・ [名古屋工業大学](https://tonets.github.io/bioinfolabs/?org=名古屋工業大学) ・ [名古屋市立大学](https://tonets.github.io/bioinfolabs/?org=名古屋市立大学) ・ [名古屋大学](https://tonets.github.io/bioinfolabs/?org=名古屋大学) ・ [ナノ医療イノベーションセンター（iCONM）](https://tonets.github.io/bioinfolabs/?org=公益財団法人川崎市産業振興財団%20ナノ医療イノベーションセンター（iCONM）) ・ [奈良先端科学技術大学院大学](https://tonets.github.io/bioinfolabs/?org=奈良先端科学技術大学院大学) ・ [新潟大学](https://tonets.github.io/bioinfolabs/?org=新潟大学) ・ [日本大学](https://tonets.github.io/bioinfolabs/?org=日本大学) ・ [農業・食品産業技術総合研究機構（農研機構）](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人農業・食品産業技術総合研究機構（農研機構）)
+〔な行〕 [長崎大学](https://tonets.github.io/bioinfolabs/?org=長崎大学) ・ [長浜バイオ大学](https://tonets.github.io/bioinfolabs/?org=長浜バイオ大学) ・ [名古屋工業大学](https://tonets.github.io/bioinfolabs/?org=名古屋工業大学) ・ [名古屋市立大学](https://tonets.github.io/bioinfolabs/?org=名古屋市立大学) ・ [名古屋大学](https://tonets.github.io/bioinfolabs/?org=名古屋大学) ・ [ナノ医療イノベーションセンター（iCONM）](https://tonets.github.io/bioinfolabs/?org=公益財団法人川崎市産業振興財団%20ナノ医療イノベーションセンター（iCONM）) ・ [奈良女子大学](https://tonets.github.io/bioinfolabs/?org=奈良女子大学) ・ [奈良先端科学技術大学院大学](https://tonets.github.io/bioinfolabs/?org=奈良先端科学技術大学院大学) ・ [新潟大学](https://tonets.github.io/bioinfolabs/?org=新潟大学) ・ [日本大学](https://tonets.github.io/bioinfolabs/?org=日本大学) ・ [農業・食品産業技術総合研究機構（農研機構）](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人農業・食品産業技術総合研究機構（農研機構）)
 
 〔は行〕 [浜松医科大学](https://tonets.github.io/bioinfolabs/?org=浜松医科大学) ・ [兵庫県立大学](https://tonets.github.io/bioinfolabs/?org=兵庫県立大学) ・ [弘前大学](https://tonets.github.io/bioinfolabs/?org=弘前大学) ・ [広島大学](https://tonets.github.io/bioinfolabs/?org=広島大学) ・ [福井県立大学](https://tonets.github.io/bioinfolabs/?org=福井県立大学) ・ [福井大学](https://tonets.github.io/bioinfolabs/?org=福井大学) ・ [藤田医科大学](https://tonets.github.io/bioinfolabs/?org=藤田医科大学) ・ [物質・材料研究機構（NIMS）](https://tonets.github.io/bioinfolabs/?org=国立研究開発法人物質・材料研究機構（NIMS）) ・ [分子科学研究所](https://tonets.github.io/bioinfolabs/?org=大学共同利用機関法人自然科学研究機構%20分子科学研究所) ・ [放射線影響研究所](https://tonets.github.io/bioinfolabs/?org=公益財団法人放射線影響研究所) ・ [北陸先端科学技術大学院大学](https://tonets.github.io/bioinfolabs/?org=北陸先端科学技術大学院大学) ・ [星薬科大学](https://tonets.github.io/bioinfolabs/?org=星薬科大学) ・ [北海道大学](https://tonets.github.io/bioinfolabs/?org=北海道大学)
 
@@ -206,6 +206,7 @@
 
 - [融合研究域 融合科学系 バイオインフォマティクス研究室](https://ridb.kanazawa-u.ac.jp/public/detail.php?id=2076)（佐藤賢二）｜DNA配列解析、機械学習 <!-- search: 機能予測、データマイニング、sequence analysis、DNA sequence、machine learning、シーケンス解析、核酸配列、ML、生物配列、塩基配列解析 -->
 - [医薬保健研究域 医学系 革新ゲノム情報学分野](https://iyakukagaku.w3.kanazawa-u.ac.jp/news/content/course1-18/)（田嶋敦・岩淵禎弘）｜人類遺伝学、ゲノム多様性と疾患・形質の関連、オミクス統合解析 <!-- search: 精密医療、個別化医療、疾患感受性、形質関連解析、genomics、genetic diversity、omics、human genetics、disease、integration -->
+- [医薬保健研究域 薬学系 生体分子設計学講座](https://sites.google.com/view/kosugi-lab/home)（小杉貴洋・福吉修一）｜酵素のde novo設計、モータータンパク質の改変、構造・機能予測 <!-- search: 計算タンパク質設計、酵素設計、タンパク質工学、タンパク質構造予測、人工酵素、創薬、デノボ設計、生物物理学、enzyme design、motor protein -->
 
 ### 公益財団法人がん研究会
 
@@ -278,6 +279,7 @@
 - [化学研究所 生命知識工学研究領域](https://www.bic.kyoto-u.ac.jp/pathway/j/members.html)（馬見塚拓）｜機械学習、生命科学データの解析 <!-- search: 生命情報科学、バイオインフォマティクス、データ駆動型科学、グラフ深層学習、システム生物学、bioinformatics、知能情報学、machine learning、ML、人工知能 -->
 - [化学研究所 緒方研究室](https://cls.kuicr.kyoto-u.ac.jp/)（緒方博之）｜微生物生態進化学、ウイルスゲノム、メタゲノム <!-- search: genomics、evolution、metagenomics、microbiology、virology、ゲノミクス、進化生物学、環境ゲノム、微生物学、ウイルス学 -->
 - [iPS細胞研究所 藤渕研究室](https://www.stemcellinformatics.net/)（藤渕航）｜幹細胞情報学、シングルセル解析、細胞種同定 <!-- search: iPS細胞、細胞分類、幹細胞生物学、cell type annotation、細胞アノテーション、再生医学、single cell、cell biology、細胞生物学、stem cell informatics -->
+- [iPS細胞研究所 未来生命科学開拓部門 細胞制御システム工学分野](https://www.cira.kyoto-u.ac.jp/j/research/hsaito_summary.html)（齊藤博英）｜RNA合成生物学、人工RNA回路とRNAスイッチの設計、細胞運命制御 <!-- search: タンパク質–RNA相互作用、RNA設計、RNP、進化分子工学、AI、遺伝子発現制御、細胞プログラミング、RNAデバイス、RNA switch、RNA circuit -->
 - [情報学研究科 医療情報学講座（医学部附属病院 医療情報企画部）](https://www.soc.i.kyoto-u.ac.jp/course/medical_informatics/)（黒田知宏・森由希子・油谷暁）｜医療AI、臨床テキストマイニング、診療支援 <!-- search: 電子カルテ、医療情報学、臨床自然言語処理、診療支援システム、medical AI、medical informatics、NLP、clinical、artificial intelligence、clinical text mining -->
 - [白眉センター・医生物学研究所 セルメカニクスとシングルセルゲノミクスの統合](https://www.hakubi.kyoto-u.ac.jp/mem/shiomi/)（塩見晃史）｜細胞の力学特性と遺伝子発現を統合するシングルセル解析技術（ELASTomics）の開発 <!-- search: 細胞分化、細胞力学、メカノバイオロジー、gene expression、single cell、integration、cell biology、発現解析、データ統合、細胞生物学 -->
 - [医生物学研究所 ゲノム生物物理学分野](https://www.infront.kyoto-u.ac.jp/laboratory/)（寺川剛）｜クロマチン構造の動態、粗視化分子動力学、1分子イメージング <!-- search: タンパク質–DNA相互作用、単一分子イメージング、ゲノム立体構造、chromatin、single molecule imaging、molecular dynamics、molecular simulation、coarse grained、染色質、機械学習 -->
@@ -293,6 +295,8 @@
 - [薬学研究科 薬品機能解析学分野](https://systemsomicslab.github.io/)（津川裕司）｜質量分析情報科学、メタボロミクス・リピドミクスの解析手法開発 <!-- search: MS-DIAL、化学情報学、ケモインフォマティクス、メタボローム、リピドーム、脂質解析、天然物、mass spectrometry、metabolomics、lipidomics -->
 - [農学研究科 栽培植物起原学分野](https://www.crop-evolution.kais.kyoto-u.ac.jp/index.php/research/)（堺俊之・工藤葵）｜栽培植物と近縁野生種のゲノム配列解析、作物の起源と進化 <!-- search: ゲノムアセンブリ、GWAS、QTL、自然選択、作物進化、栽培化、genomics、evolution、plant science、breeding -->
 - [生態学研究センター 山内研究室](https://www.ecology.kyoto-u.ac.jp/~a-yama/yama_jp/index_jp.html)（山内淳）｜数理生態学、個体群動態と進化動態の相互作用 <!-- search: evolution、mathematical modeling、mathematical biology、進化生物学、数理モデル、数理生物学、evolutionary biology、モデリング、理論生物学、計算モデル -->
+- [ヒト行動進化研究センター ゲノム進化分野](https://www.ehub.kyoto-u.ac.jp/sections/molecular_biology/research/index.html)（今井啓雄）｜霊長類のゲノムと性染色体の進化、マカクのエクソーム解析 <!-- search: 進化生物学、比較ゲノム、分子進化、エピゲノム、分子発生生物学、iPS細胞、ゲノミクス、primates、exome、sex chromosome -->
+- [生命科学研究科 統合生命科学専攻 生態進化学分野](https://www.lif.kyoto-u.ac.jp/j/research/lab/23100/)（東樹宏和）｜植物・魚類の共生微生物叢の大規模DNA配列解析、機械学習とネットワーク解析 <!-- search: 微生物生態学、マイクロバイオーム、生態ネットワーク、種間相互作用、生物多様性、ネットワーク科学、微生物群集、microbiome、ecological networks、symbiosis -->
 
 ### 京都府立大学
 
@@ -329,6 +333,7 @@
 - [理工学部 生命情報学科 福永研究室](https://fukunagatsu.github.io/)（福永津嵩）｜機能性RNA、微生物ゲノム、配列解析 <!-- search: 比較ゲノム、深層学習、機械学習、アルゴリズム開発、genomics、microbiology、sequence analysis、RNA biology、RNA informatics、ゲノミクス -->
 - [理工学部 システムデザイン工学科 山本研究室](https://yamamoto.sd.keio.ac.jp/)（山本詠士）｜生体膜の分子動力学、タンパク質–脂質相互作用、結合親和性予測 <!-- search: タンパク質間相互作用、タンパク質–リガンド相互作用、膜生物物理、binding affinity、protein、molecular dynamics、molecular simulation、biomembrane、タンパク質科学、MDシミュレーション -->
 - [理工学部 生命情報学科 舟橋研究室](https://www.keio.ac.jp/ja/faculty/k_100011810/)（舟橋啓）｜システム生物学、細胞シミュレーション、数理モデリング <!-- search: 細胞モデル、mathematical modeling、systems biology、cell biology、simulation、数理モデル、cell simulation、細胞生物学、計算科学、計算モデル -->
+- [理工学部 物理情報工学科 堀研究室](https://www.hori.appi.keio.ac.jp/jp)（堀豊）｜合成生物学、フィードバック制御理論と数理最適化による生体分子回路の設計 <!-- search: 制御工学、遺伝子回路、分子ロボティクス、マイクロ流体デバイス、システム制御、反応動態シミュレーション、biocircuit、genetic circuit、feedback control、mathematical optimization -->
 - [政策・メディア研究科 河野研究室](https://www.nkono.org/)（河野暢明）｜細菌ゲノム、タンパク質材料、マルチオミクス <!-- search: genomics、microbiology、bacterial、omics、multiomics、protein、ゲノミクス、微生物学、細菌学、オミクス解析 -->
 - [先端生命科学研究所 荒川グループ](https://bioinformatician.org/glab/)・[SFC研究所 システムバイオロジー・ラボ（鈴木治夫・内藤泰宏）](https://www.kri.sfc.keio.ac.jp/ja/lab/sys_bio/)（荒川和晴）｜ゲノム比較解析、マルチオミクス、システム生物学、数理モデリング <!-- search: genomics、omics、multiomics、mathematical modeling、systems biology、ゲノミクス、オミクス解析、数理モデル、comparative genomics、genome -->
 - [ヒト生物学-微生物叢-量子計算研究センター（Bio2Q） 小嶋研究室](https://bio2q.keio.ac.jp/ja/news/new-member-kojima/)（小嶋将平）｜ヒトゲノムと微生物叢の統合解析、疾患関連変異の機能解析 <!-- search: バイオバンク、統計解析、マイクロバイオーム、genomics、microbiome、microbiology、variant、human genetics、disease、integration -->
@@ -344,6 +349,7 @@
 - [農学研究科 生物化学研究室 林グループ](https://www.lab.kobe-u.ac.jp/ans-biologicalchemistry/research_13.html)（林大輝）｜脂質関連タンパク質の機能解析、分子動力学シミュレーション <!-- search: タンパク質–脂質相互作用、ホスホリパーゼA2、phospholipase A2、protein、molecular dynamics、molecular simulation、lipid、lipid-associated proteins、タンパク質科学、MDシミュレーション -->
 - [人間発達環境学研究科 源研究室](https://www2.kobe-u.ac.jp/~minamoto/)（源利文）｜環境DNA分析手法の開発、海域・淡水域の生物多様性解析 <!-- search: 水域生態学、淡水生物、海洋生物、molecular ecology、生物多様性評価、aquatic ecology、biodiversity、environmental DNA、生物種多様性、生物多様性モニタリング -->
 - [システム情報学研究科 システム情報学専攻 知的データ処理研究室（大川研究室）](https://www.lab.kobe-u.ac.jp/csi-ohkawa/)（大川剛直・小松瑞果・中田柊也）｜タンパク質立体構造のデータマイニング、タンパク質–リガンド複合体構造予測、化学言語モデル <!-- search: 機械学習、生成モデル、構造バイオインフォマティクス、NLP、タンパク質–リガンド相互作用、protein、structural bioinformatics、protein structure、ligand、自然言語処理 -->
+- [統合研究拠点 統合バイオファウンドリ研究](https://www.ircpi.kobe-u.ac.jp/research/research-01.html)（蓮沼誠久・秀瀬涼太）｜計算科学による酵素の機能改変と代謝経路設計、実験の自動化 <!-- search: 合成生物学、代謝工学、酵素工学、バイオ生産、DBTLサイクル、ラボオートメーション、バイオプロセス、biofoundry、metabolic engineering、pathway design -->
 
 ### 大学共同利用機関法人情報・システム研究機構 国立遺伝学研究所
 
@@ -354,6 +360,7 @@
 - [情報研究系 系統情報研究室](https://www.nig.ac.jp/researchers/laboratories/kawamoto/)（川本祥子）｜バイオリソースデータベース、系統情報の統合 <!-- search: 生物遺伝資源、生物資源、系統データベース、bioresource、データ統合、生物資料、database、integration、生物資源情報、データ管理 -->
 - [情報研究系 大量遺伝情報研究室（中村研究室）](https://www.nig.ac.jp/researchers/laboratories/nakamura/)（中村保一）｜大規模塩基配列解析、ゲノムデータベース、解析の自動化 <!-- search: genomics、sequence analysis、DNA sequence、database、ゲノミクス、シーケンス解析、核酸配列、自動解析、genome、生物配列 -->
 - [ゲノム・進化研究系 進化遺伝研究室](https://www.nig.ac.jp/researchers/laboratories/akashi/)（明石裕）｜ゲノム進化、自然選択、集団遺伝学 <!-- search: 集団進化、自然淘汰、genomics、evolution、genome evolution、population genetics、ゲノミクス、進化生物学、進化ゲノミクス、genome -->
+- [ゲノム・進化研究系 生態遺伝学研究室](https://www.nig.ac.jp/researchers/laboratories/kitano/)（北野潤）｜トゲウオ・メダカの種分化と適応進化のゲノム解析 <!-- search: 進化生物学、進化ゲノミクス、魚類、遺伝的多様性、環境適応、speciation、adaptive evolution、stickleback、medaka、evolutionary genomics -->
 - [ゲノム・進化研究系 遺伝情報分析研究室](https://www.nig.ac.jp/researchers/laboratories/ikeo/)（池尾一穂）｜比較ゲノム、遺伝子発現解析、分子系統解析、メタゲノム <!-- search: genomics、comparative genomics、phylogenetics、metagenomics、gene expression、ゲノミクス、ゲノム比較、系統推定、分子系統学、発現プロファイル -->
 - [ゲノム・進化研究系 分子生命史研究室](https://www.nig.ac.jp/researchers/laboratories/kuraku/)（工樂樹洋）｜脊椎動物のゲノム進化、分子系統解析 <!-- search: genomics、evolution、genome evolution、phylogenetics、ゲノミクス、進化生物学、進化ゲノミクス、系統推定、genome、evolutionary biology -->
 - [ゲノム・進化研究系 比較ゲノム解析研究室](https://www.nig.ac.jp/researchers/laboratories/toyoda/)（豊田敦）｜ゲノムアセンブリ、比較ゲノム、マイクロバイオーム <!-- search: genomics、comparative genomics、microbiome、genome assembly、ゲノミクス、ゲノム比較、ゲノム配列構築、genome、比較ゲノミクス、microbiota -->
@@ -369,6 +376,10 @@
 - [医薬安全科学部 第二室](https://www.nihs.go.jp/mss/organization/second_section.html)（齊藤公亮）｜メタボローム解析、副作用バイオマーカー探索 <!-- search: omics、metabolomics、biomarker、pharmacology、adverse drug reaction、オミクス解析、メタボロミクス、生物学的指標、薬理学、薬剤安全性 -->
 - [医薬安全科学部 第三室](https://www.nihs.go.jp/mss/organization/third_section.html)（田中庸一）｜薬理ゲノミクス、重症薬疹に関連するHLA型の解析 <!-- search: 遺伝子多型、副作用、バイオマーカー、ファーマコゲノミクス、薬理ゲノム学、医薬品安全性、薬剤有害反応、pharmacogenomics、ヒト白血球抗原、薬物アレルギー -->
 - [医薬安全科学部 第四室](https://www.nihs.go.jp/mss/organization/fourth_section.html)（加納和彦）｜副作用報告データの解析基盤、医薬品の安全性評価手法の開発 <!-- search: 医薬品安全性監視、副作用情報、有害事象、pharmacovigilance、薬剤疫学、pharmacology、adverse drug reaction、薬理学、薬剤安全性、薬学 -->
+
+### 独立行政法人国立科学博物館
+
+- [生命史研究部 人類史研究グループ](https://www.kahaku.go.jp/kenkyu/kenkyusya/anthropo-paleontology/hkanzawa/)（神澤秀明）｜古人骨の核ゲノム・ミトコンドリアゲノム解析、東ユーラシアの人類集団史 <!-- search: 古代DNA、古代ゲノム、分子人類学、人類進化、ヒトゲノム、縄文人、古墳時代、mtDNA、ancient DNA、paleogenomics -->
 
 ### 国立研究開発法人国立環境研究所
 
@@ -441,6 +452,10 @@
 - [バイオものづくり研究センター バイオ情報工学研究チーム](https://bprc.aist.go.jp/bier)（平野悠）｜オミクス、細胞のモデル化、バイオものづくり <!-- search: バイオ生産、バイオプロダクション、細胞モデル、omics、mathematical modeling、cell biology、オミクス解析、数理モデル、細胞生物学、モデリング -->
 - [バイオものづくり研究センター 微生物システム創発研究チーム](https://unit.aist.go.jp/dlsbt/life_researcher/NISHIKAWA_Yohei.html)（西川洋平）｜微生物のシングルセルゲノム解析、環境ゲノム <!-- search: genomics、microbiology、single cell、ゲノミクス、微生物学、single cell genomics、microbes、1細胞解析、ゲノム情報、environmental genomics -->
 
+### 山陽小野田市立山口東京理科大学
+
+- [工学部 数理情報科学科 末永研究室](https://www.socu.ac.jp/informatics-data-science/labs.html)（末永敦）｜RNAアプタマーのデータベース構築と分子シミュレーション、創薬のための分子ドッキング <!-- search: タンパク質–RNA相互作用、タンパク質–リガンド相互作用、バイオインフォマティクス、計算化学、結合親和性、核酸医薬、統計解析、aptamer、molecular docking、drug discovery -->
+
 ### 滋賀医科大学
 
 - [医学部 病理学講座 人体病理学部門](https://www.shiga-med.ac.jp/~hqpatho1/research.html)（仲山貴永・景山裕介）｜医療AI、デジタル病理画像解析、消化管疾患の分子解析 <!-- search: 診断支援、深層学習、disease、medical AI、medical imaging、digital pathology、image analysis、artificial intelligence、疾患研究、消化器疾患 -->
@@ -449,6 +464,11 @@
 ### 静岡県立静岡がんセンター
 
 - [研究所 ゲノム解析研究部](https://www.scchr.jp/researchinstitute/dept_intro/%E3%82%B2%E3%83%8E%E3%83%A0%E8%A7%A3%E6%9E%90%E7%A0%94%E7%A9%B6%E9%83%A8.html)（畠山慶一）｜がん種横断ゲノム解析、マルチオミクスと臨床情報の統合、変異シグネチャー解析 <!-- search: パンキャンサー、pan-cancer、genomics、omics、multiomics、variant、cancer、medical informatics、integration、clinical -->
+
+### 静岡県立大学
+
+- [食品栄養科学部 食品生命科学科 食品生命情報科学研究室](https://dfns.u-shizuoka-ken.ac.jp/laboratory/899.html)（中野祥吾・千菅太一）｜配列解析に基づく人工タンパク質の設計、産業用酵素の構造・機能解析 <!-- search: 計算タンパク質設計、配列デザイン、タンパク質工学、酵素設計、計算化学、配列設計、DNA配列解析、sequence design、enzyme engineering、in silico -->
+- [食品栄養科学部 食品生命科学科 食品蛋白質工学研究室](https://dfns.u-shizuoka-ken.ac.jp/laboratory/92.html)（伊藤創平・藤浪大輔）｜AIとゲノムマイニングによる酵素探索、タンパク質の機能改変 <!-- search: 酵素工学、タンパク質改変、構造生物学、機能予測、酵素機能、ビッグデータ、genome mining、enzyme discovery、protein engineering、enzyme engineering -->
 
 ### 静岡大学
 
@@ -497,6 +517,16 @@
 ### 創価大学
 
 - [理工学研究科 木下研究室](https://www.soka.ac.jp/faculty-profiles/kiyoko-kinoshita/)（木下フローラ聖子）｜糖鎖インフォマティクス、データベース <!-- search: 糖鎖情報学、glycoinformatics、糖鎖科学、糖鎖データベース、glycan、糖質科学、糖鎖生物学、バイオインフォマティクス、database、glycan database -->
+
+### 総合研究大学院大学
+
+- [統合進化科学研究センター 印南研究室](https://rcies.soken.ac.jp/labs/innan/)（印南秀樹）｜集団遺伝学の理論とシミュレーション、ゲノム多様性の進化 <!-- search: 進化生物学、集団ゲノム、分子進化、自然選択、突然変異、遺伝的浮動、遺伝子重複、水平伝播、数理モデル、population genetics -->
+- [統合進化科学研究センター 発生進化学研究室](https://rcies.soken.ac.jp/labs/irie/index_j.html)（入江直樹）｜脊椎動物の胚発生における遺伝子発現の種間比較、発生砂時計モデル <!-- search: 進化生物学、進化発生学、進化発生ゲノミクス、発生生物学、トランスクリプトーム、比較発生学、発生拘束、形態進化、EvoDevo、developmental hourglass -->
+- [統合進化科学研究センター 分子進化学研究室](https://rcies.soken.ac.jp/labs/ota/)（大田竜也）｜脊椎動物の免疫関連遺伝子群の比較ゲノム解析、トランスクリプトーム解析 <!-- search: 進化生物学、分子系統、免疫グロブリン、T細胞受容体、MHC、硬骨魚類、NGS、ソバ、自家不和合性、molecular evolution -->
+- [統合進化科学研究センター 大槻研究室](https://rcies.soken.ac.jp/scientists/scientists_hisashi_ohtsuki.html)（大槻久）｜進化ゲーム理論、集団構造と協力行動の進化の数理モデル <!-- search: 進化生物学、理論生物学、数理生物学、行動生態学、間接互恵性、包括適応度、社会行動、利他行動、evolutionary game theory、cooperation -->
+- [統合進化科学研究センター 五條堀研究室](https://rcies.soken.ac.jp/labs/gojobori/)（五條堀淳）｜ヒトの種特異的形質と地理的拡散の分子進化学・集団遺伝学的解析 <!-- search: 進化生物学、人類進化、ヒトゲノム、集団史、遺伝的多様性、単一アミノ酸リピート、反復配列、分子人類学、human evolution、population genetics -->
+- [統合進化科学研究センター 颯田研究室](https://rcies.soken.ac.jp/scientists/scientists_yoko_satta.html)（颯田葉子）｜ゲノム集団遺伝学、免疫・感覚受容体遺伝子の多様性と発現量の種間比較 <!-- search: 進化生物学、生理進化学、分子進化、偽遺伝子、HLA、ヒトゲノム、比較ゲノム、遺伝子発現、population genetics、pseudogene -->
+- [統合進化科学研究センター 寺井研究室](https://rcies.soken.ac.jp/labs/terai/index.html)（寺井洋平）｜マカク・サンゴの種分化とイヌの環境適応のゲノム解析 <!-- search: 進化生物学、集団遺伝学、適応進化、集団ゲノム、霊長類、海洋生物、遺伝的多様性、speciation、adaptation、population genomics -->
 
 ## た行
 
@@ -555,6 +585,8 @@
 - [生命理工学院 山田研究室](https://comp.life.isct.ac.jp/)（山田拓司）｜腸内細菌叢、メタゲノム、データ可視化 <!-- search: data visualization、metagenomics、microbiome、gut microbiome、microbiology、bacterial、ゲノミクス、腸内微生物叢、マイクロバイオーム、腸内フローラ -->
 - [生命理工学院 北尾研究室](https://www.kitao.life.isct.ac.jp/)（北尾彰朗）｜分子動力学、構造バイオインフォマティクス <!-- search: bioinformatics、structural bioinformatics、molecular dynamics、molecular simulation、生命情報科学、構造生物学、MDシミュレーション、分子モデリング、生物情報学、分子シミュレーション -->
 - [生命理工学院 二階堂雅人研究室](https://strdb.s.isct.ac.jp/html/100001795_ja.html)（二階堂雅人）｜比較ゲノム、分子進化、適応進化 <!-- search: genomics、comparative genomics、evolution、molecular evolution、ゲノミクス、ゲノム比較、進化生物学、進化分子生物学、genome、比較ゲノミクス -->
+- [生命理工学院 生命理工学系 二井手研究室](https://strdb.s.isct.ac.jp/html/100004956_ja.html)（二井手哲平）｜計算科学と進化分子工学による酵素設計、代謝工学 <!-- search: 計算タンパク質設計、分子進化工学、タンパク質工学、酵素工学、微生物、タンパク質科学、酵素改変、enzyme design、directed evolution、metabolic engineering -->
+- [生命理工学院 生命理工学系 平沢研究室](https://www.hirasawa-lab.life.isct.ac.jp/research.html)（平沢敬）｜オミクス解析と実験室進化を活用した微生物育種、人工代謝経路の設計 <!-- search: 代謝工学、合成生物学、微生物工学、代謝フラックス、コリネ型細菌、ストレス応答、グルタミン酸、実験進化、metabolic engineering、laboratory evolution -->
 - [難治疾患研究所 計算システム生物学分野](https://www.shimamlab.info/)（島村徹平・林周斗）｜数理モデリング、生命データ解析、AI <!-- search: 数理モデル、計算生物学、生物データ解析、生命情報科学、人工知能、bioinformatics、定量生物学、artificial intelligence、mathematical modeling、計算モデル -->
 - [難治疾患研究所 ロボット科学分野](https://rosci.org/ja/)（神田元紀）｜AI・ロボットによる生命科学実験の自動化、ロボット実験施設の開発 <!-- search: ラボオートメーション、実験ロボット、ロボティクス、自動実験、研究自動化、lab automation、robotics、自動化技術、artificial intelligence、人工知能 -->
 - [難治疾患研究所 計算創薬科学分野](https://cddlab.io/)（石谷隆一郎・森脇由隆）｜分子動力学、構造ベース創薬、機械学習 <!-- search: 量子化学計算、machine learning、structural bioinformatics、molecular dynamics、molecular simulation、drug discovery、CADD、ML、構造生物学、MDシミュレーション -->
@@ -562,6 +594,11 @@
 - [難治疾患研究所 ゲノム機能多様性分野](https://www.tmd.ac.jp/mri/section/biological/gen/)（高地雄太）｜ゲノムワイド関連解析（GWAS）、eQTL・sQTL解析 <!-- search: エピゲノム、遺伝子多型、発現量的形質遺伝子座、スプライシング、genomics、genome wide association、ゲノミクス、発現制御、統計遺伝学、スプライシング量的形質遺伝子座 -->
 - [M&Dデータ科学センター 統合解析分野](https://dsc.bme.isct.ac.jp/department/integrated-analytics/)（宮野悟・長谷川嵩矩）｜マルチオミクス、細菌叢、疾患の統合解析 <!-- search: microbiome、microbiology、bacterial、omics、multiomics、disease、integration、マイクロバイオーム、微生物学、細菌学 -->
 - [M&Dデータ科学センター AIシステム医科学分野](https://dsc.bme.isct.ac.jp/department/health-intelligence/)（清水秀幸）｜AI創薬、システム医科学 <!-- search: システム医学、systems medicine、artificial intelligence、drug discovery、CADD、人工知能、創薬科学、in silico創薬、drug design、計算創薬 -->
+- [未来社会創成研究院 地球生命研究所（ELSI） 畠山研究室](https://hatakeyamalab.com/research/)（畠山哲央）｜代謝系の環境応答と細胞増殖則、概日時計の頑健性、酵母の細胞間通信の理論研究 <!-- search: 理論生物学、システム生物学、普遍生物学、複雑系、生物物理学、細胞間相互作用、概日リズム、可塑性、circadian clock、cell growth -->
+
+### 東京工科大学
+
+- [応用生物学部 バイオインフォマティクス研究室](https://www.teu.ac.jp/info/lab/project/bio/dep.html?id=41)（土井晃一郎）｜大規模ゲノム配列の解析アルゴリズム、データマイニング手法の開発 <!-- search: 生命情報科学、DNA配列、塩基配列解析、ゲノム情報学、生物情報学、配列情報、sequence analysis、genome informatics、data mining、algorithms -->
 
 ### 東京情報大学
 
@@ -596,19 +633,26 @@
 - [医科学研究所 機能解析イン・シリコ分野](https://fais.hgc.jp/)（中井謙太）｜ゲノム機能解析、遺伝子発現制御 <!-- search: genomics、gene expression、gene regulation、ゲノミクス、発現解析、遺伝子発現調節、genome、遺伝子発現量、遺伝子制御、ゲノム情報 -->
 - [医科学研究所 医療データ情報学分野](https://shibuyalab.hgc.jp/index-j.html)（渋谷哲朗）｜配列アルゴリズム、臨床ゲノム解析 <!-- search: genomics、sequence analysis、medical informatics、clinical、ゲノミクス、シーケンス解析、医療情報学、臨床情報、genome、生物配列 -->
 - [定量生命科学研究所 中戸研究室](https://nakatolab.iqb.u-tokyo.ac.jp/)（中戸隆一郎）｜エピゲノム、ゲノム立体構造、シングルセル解析 <!-- search: ChIP-seq、ATAC-seq、DNAメチル化、三次元ゲノム、クロマチン構造、single cell、epigenomics、3D genome、ゲノミクス、エピジェネティクス -->
+- [定量生命科学研究所 RNP生命工学研究分野](https://www.iqb.u-tokyo.ac.jp/hirohidesaito-tokyo/)（齊藤博英）｜合成生物学とAIによる機能性RNA・RNPの設計、細胞運命制御 <!-- search: タンパク質–RNA相互作用、RNA設計、RNA合成生物学、遺伝子発現制御、分子進化、RNA–タンパク質複合体、RNA結合タンパク質、細胞内局在、ribonucleoprotein、RNA design -->
 - [先端科学技術研究センター 石北研究室](https://www.protein.rcast.u-tokyo.ac.jp/)（石北央）｜光合成タンパク質の反応機構、QM/MM法、分子動力学、静電相互作用の計算 <!-- search: 光合成反応、protein、molecular dynamics、molecular simulation、quantum chemistry、タンパク質科学、MDシミュレーション、分子モデリング、量子化学、タンパク質解析 -->
 - [生産技術研究所 定量生物学研究室（小林研究室）](https://research.crmind.net/about_jp.html)（小林徹也）｜理論生物学、生体情報処理の情報理論、細胞のゆらぎと適応の数理解析 <!-- search: 情報生物学、細胞適応、mathematical modeling、mathematical biology、information theory、cell biology、数理モデル、数理生物学、情報科学、細胞生物学 -->
+- [生産技術研究所 物質・環境系部門 坪山研究室](https://www.chembio.t.u-tokyo.ac.jp/department/lab/tsuboyama.html)（坪山幸太郎）｜タンパク質安定性の大規模測定、機械学習による配列・構造・機能の解析と設計 <!-- search: 計算タンパク質設計、深層学習、人工タンパク質、de novo、フォールディング、変異効果、ハイスループット測定、protein stability、protein folding、mutational effects -->
 - [総合文化研究科 広域科学専攻 石原研究室](https://dbs.c.u-tokyo.ac.jp/laboratory/c_shuji_ishihara/)（石原秀至）｜理論生物学、細胞集団の自己組織化、極性形成と形態形成の非線形動力学、細胞間相互作用の力学解析 <!-- search: 統計力学、細胞力学、生物物理学、組織力学、morphogenesis、集団動態、mathematical biology、cell biology、数理生物学、細胞生物学 -->
 - [総合文化研究科 広域科学専攻 澤井研究室](https://www.bs.s.u-tokyo.ac.jp/labs/sawai/)（澤井哲）｜システム生物物理学、細胞遊走と集団ダイナミクスの定量解析 <!-- search: collective dynamics、細胞運動、細胞移動、cell migration、細胞性粘菌、細胞集団運動、極性形成、cell biology、biophysics、アクチン -->
 - [総合文化研究科 広域科学専攻 若本研究室](https://dbs.c.u-tokyo.ac.jp/laboratory/d1_yuichi_wakamoto/)（若本祐一）｜定量生物学、適応・分化・進化の一細胞計測、細胞系譜解析 <!-- search: 細胞分化、系譜追跡、single cell tracking、evolution、single cell、cell biology、進化生物学、細胞生物学、evolutionary biology、1細胞解析 -->
+- [総合文化研究科 広域科学専攻 生命環境科学系 新井研究室](https://folding.c.u-tokyo.ac.jp/)（新井宗仁）｜タンパク質の理論設計、フォールディング、AI創薬 <!-- search: 計算タンパク質設計、人工タンパク質、タンパク質工学、立体構造、構造形成、生物物理学、タンパク質安定性、protein folding、protein engineering、drug discovery -->
+- [総合文化研究科 広域科学専攻 生命環境科学系 市橋研究室](https://www.integrated.c.u-tokyo.ac.jp/introduction/bioresearch/ichihashi/)（市橋伯一）｜合成生物学、自己複製RNAの実験進化と複製ネットワークのシミュレーション <!-- search: 進化生物学、生命の起源、人工細胞、共進化、分子進化、寄生体、複雑性の進化、RNA replication、experimental evolution、origin of life -->
 - [理学系研究科 生物普遍性研究機構 古澤研究室](https://www.bs.s.u-tokyo.ac.jp/labs/furusawa_c/)（古澤力）｜理論生物学、細胞モデルによる発生・進化のシミュレーション、進化動態解析 <!-- search: evolution、mathematical modeling、mathematical biology、cell biology、simulation、進化生物学、数理モデル、数理生物学、細胞生物学、計算科学 -->
 - [理学系研究科 生物普遍性研究機構 伊藤研究室](https://www.s.u-tokyo.ac.jp/ja/people/ito_sosuke/)（伊藤創祐）｜生体情報処理の非平衡熱力学、情報幾何、確率過程 <!-- search: 情報熱力学、情報幾何学、確率論、非平衡統計力学、統計物理学、生物物理学、stochastic processes、information geometry、thermodynamics、生物情報処理 -->
 - [理学系研究科 生物科学専攻 システム生物学研究室（黒田研究室）](https://kurodalab.bs.s.u-tokyo.ac.jp/ja/top/)（黒田真也）｜シグナル伝達の情報符号化、トランスオミクス、代謝制御ネットワーク <!-- search: システム生物学、糖尿病、シグナリング、代謝ネットワーク、omics、multiomics、metabolism、network analysis、signal transduction、オミクス解析 -->
 - [理学系研究科 生物科学専攻 多細胞秩序形成学研究室（杉村研究室）](https://www.bs.s.u-tokyo.ac.jp/labs/sugimura/)（杉村薫）｜多細胞集団の力学推定、形態形成の理論モデリング、細胞間相互作用の力学解析 <!-- search: 細胞力学、組織力学、発生生物学、力学モデル、morphogenesis、mathematical biology、cell biology、数理生物学、細胞生物学、理論生物学 -->
 - [理学系研究科 生物科学専攻 豊島研究室](https://www.bs.s.u-tokyo.ac.jp/~toyoshimalab/index.html)（豊島有）｜線虫の神経回路のシステム生物学、全脳イメージングと数理シミュレーション <!-- search: 数理モデル、C.elegans、神経イメージング、neuro、computational neuroscience、image analysis、mathematical modeling、systems biology、simulation、脳科学 -->
 - [理学系研究科 生物科学専攻 進化人類学研究室（井原研究室）](https://www.bs.s.u-tokyo.ac.jp/labs/ihara/)（井原泰雄）｜ヒトの行動と文化の進化に関する数理モデル <!-- search: 集団遺伝学、文化進化、行動進化、人類進化、cultural evolution、evolution、mathematical modeling、進化生物学、evolutionary biology、モデリング -->
+- [理学系研究科 生物科学専攻 ヒトゲノム多様性研究室](https://www.bs.s.u-tokyo.ac.jp/labs/ohashi/)（大橋順）｜ヒトゲノム多様性と集団史の推定、感染症への遺伝的適応 <!-- search: 集団遺伝学、進化生物学、人類遺伝学、人類進化、正の自然選択、遺伝子多型、アジア人集団、population genetics、human genomics、positive selection -->
+- [理学系研究科 生物科学専攻 ゲノム人類学研究室](https://www.bs.s.u-tokyo.ac.jp/labs/oota/)（太田博樹）｜古人骨・糞石・遺跡土壌の古代ゲノム解析、人類の集団史と食性の復元 <!-- search: 古代DNA、環境DNA、人類進化、ヒトゲノム、縄文人、分子人類学、考古学、ancient DNA、paleogenomics、archaeogenetics -->
 - [大気海洋研究所 海洋生命科学部門 分子海洋生物学グループ](https://darwin.aori.u-tokyo.ac.jp/)（井上広滋・新里宙也・井上潤）｜サンゴのゲノム解析、サンゴ礁のマルチオミクス、海洋生物の分子進化 <!-- search: サンゴ礁生態学、genomics、evolution、molecular evolution、marine biology、omics、multiomics、ゲノミクス、進化生物学、進化分子生物学 -->
 - [大気海洋研究所 海洋生態系科学部門 吉澤グループ](https://genedynamics.aori.u-tokyo.ac.jp/vision/)（吉澤晋）｜海洋微生物・海洋ウイルスのメタゲノム解析、環境DNA解析 <!-- search: genomics、metagenomics、microbiology、marine biology、environmental DNA、virology、ゲノミクス、環境ゲノム、微生物学、海洋生物学 -->
+- [工学系研究科 化学システム工学専攻 酒井・西川研究室](https://orgbiosys.t.u-tokyo.ac.jp/index.php?category=4&lang=ja&page=research)（酒井康行・西川昌輝）｜肝細胞の代謝経路と細胞間相互作用の数理モデル、肝疾患のシミュレーション <!-- search: システム生物学、常微分方程式、ODE、エージェントベースモデル、ABM、肝臓、薬物代謝、MASLD、肝線維化、酸化ストレス -->
 
 ### 東京電機大学
 
@@ -622,6 +666,7 @@
 ### 東京都立大学
 
 - [理学部 生命科学科 数理計算生物学研究室](https://biol.fpark.tmu.ac.jp/labo/matcom.html)（田村浩一郎・立木佑弥）｜分子系統解析、祖先配列推定、進化ゲーム理論、個体群動態 <!-- search: 集団遺伝学、分子進化、数理生物学、祖先復元、evolution、phylogenetics、sequence analysis、mathematical biology、進化生物学、系統推定 -->
+- [理学部 生命科学科 進化遺伝学研究室](https://biol.fpark.tmu.ac.jp/labo/evogen.html)（高橋文・野澤昌文）｜ショウジョウバエの種分化と性染色体進化、集団遺伝解析 <!-- search: 進化生物学、集団遺伝学、分子進化、ゲノム進化、遺伝的多様性、適応進化、Drosophila、speciation、sex chromosome、population genetics -->
 
 ### 東京農業大学
 
@@ -630,6 +675,7 @@
 ### 東京農工大学
 
 - [工学研究院 田中・片岡研究室 田中グループ](https://web.tuat.ac.jp/~ttanaka/research/image-info/index.html)（田中剛）｜バイオイメージインフォマティクス、深層学習による画像解析 <!-- search: 機械学習、image analysis、bioimage informatics、machine learning、deep learning、画像処理、ML、biological imaging、imaging、生物画像解析 -->
+- [工学部 生命工学科 黒田研究室](https://web.tuat.ac.jp/~ykuroda/)（黒田裕）｜バイオインフォマティクスによる酵素・抗体の改変、タンパク質の安定性と溶解性の設計 <!-- search: タンパク質設計、タンパク質工学、生物物理学、生命分子情報科学、タンパク質安定性、抗体工学、酵素工学、protein stability、protein solubility、protein engineering -->
 
 ### 東京薬科大学
 
@@ -647,6 +693,10 @@
 - [学際統計数理研究系 生物・医学・環境科学研究グループ](https://www.ism.ac.jp/ism_info_j/theme_j.html)（足立淳・松井茂之・野間久史）｜分子系統樹推定、ゲノム構造の比較解析、分子データによる疾患予測、精密医療の統計手法 <!-- search: genomics、phylogenetics、disease、medical informatics、prediction、statistics、ゲノミクス、系統推定、疾患研究、医療情報学 -->
 - [マテリアルズインフォマティクス研究推進センター](https://mi.ism.ac.jp/)（吉田亮）｜バイオインフォマティクス、機械学習、マテリアルズインフォマティクス <!-- search: 材料情報学、データ駆動科学、materials informatics、情報科学、計算生物学、bioinformatics、machine learning、生命情報科学、ML、生物情報学 -->
 
+### 同志社大学
+
+- [理工学部 環境システム学科 生態情報解析研究室](https://se.doshisha.ac.jp/se/education/laboratory/environmental/Ecological_Information_Analysis.html)（伊藤公一）｜種内・種間相互作用の数理解析、ゲーム理論による社会行動の進化動態の研究 <!-- search: 進化生物学、数理生態学、進化ゲーム理論、理論生物学、行動生態学、数理モデル、協力行動、evolutionary dynamics、game theory、mathematical ecology -->
+
 ### 東邦大学
 
 - [理学部 情報科学科 システムバイオインフォマティクス研究室](https://www.toho-u.ac.jp/sci/lab/Sci-Inf-lab-13.html)（ホセ・ナチェル）｜生体ネットワーク解析、タンパク質間相互作用 <!-- search: 生体分子ネットワーク、PPIネットワーク、network analysis、protein、protein-protein interaction、タンパク質科学、ネットワーク科学、タンパク質解析、PPI、プロテイン -->
@@ -661,6 +711,7 @@
 - [情報科学研究科 木下・西研究室](https://www.sb.ecei.tohoku.ac.jp/lab/research/)（木下賢吾・西羽美・川端猛）｜ゲノム配列、遺伝子発現、タンパク質機能解析、立体構造からの相互作用分子予測 <!-- search: genomics、genome sequencing、sequence analysis、gene expression、prediction、protein、structural bioinformatics、protein structure、ゲノミクス、塩基配列解析 -->
 - [情報科学研究科 情報基礎科学専攻 計算機構論分野（青木・伊藤（康）研究室）](https://www.aoki.ecei.tohoku.ac.jp/research/bioinfo/)（青木孝文・伊藤康一）｜核酸アプタマーの探索、HT-SELEXデータの配列クラスタリング <!-- search: 核酸設計、結合配列、核酸医薬、分子センシング、配列解析、FSBC、aptamer、sequence clustering、oligonucleotide、バイオインフォマティクス -->
 - [工学研究科 応用物理学専攻 数理物理学分野](https://www.eng.tohoku.ac.jp/research/researchers/v-%2C-id%2C0cda96f1-4e61-4647-a98a-95f4ff5000f2.html)（吉留崇）｜深層学習によるタンパク質の水和分布推定、タンパク質–リガンド結合部位予測 <!-- search: 水和解析、machine learning、deep learning、タンパク質–リガンド相互作用、protein、ligand、ML、hydration、結合ポケット、タンパク質科学 -->
+- [工学研究科 バイオ工学専攻 梅津研究室](https://www.che.tohoku.ac.jp/~prn/)（梅津光央）｜機械学習と進化分子工学による酵素・抗体の機能設計 <!-- search: タンパク質設計、タンパク質工学、抗体設計、分子進化工学、配列空間、ドメイン組換え、分子標的薬、protein engineering、directed evolution、antibody engineering -->
 - [東北メディカル・メガバンク機構 ゲノム医科学情報学分野](https://www.igm.megabank.tohoku.ac.jp/)（荻島創一）｜ゲノム医療、システム生物学、医療情報 <!-- search: 機械学習、genomics、genomic medicine、medical informatics、systems biology、ゲノミクス、医学ゲノミクス、医療情報学、ゲノム情報学、genome -->
 - [東北メディカル・メガバンク機構 統合ゲノム予測医学分野](https://www.med.tohoku.ac.jp/lab/512/)（清水厚志）｜エピゲノム、DNAメチル化、生物学的年齢の推定 <!-- search: エピゲノム時計、加齢、老化、genomics、epigenomics、ゲノミクス、エピジェネティクス、genome、epigenetics、ゲノム情報 -->
 - [東北メディカル・メガバンク機構 ゲノム遺伝統計学分野](https://www.megabank.tohoku.ac.jp/tommo/member/member05)（田宮元）｜ゲノムワイド関連解析（GWAS）、全ゲノム配列に基づく疾患リスク予測 <!-- search: 遺伝子多型、発症リスク、genomics、genome sequencing、WGS、sequence analysis、genome wide association、disease、prediction、ゲノミクス -->
@@ -676,6 +727,7 @@
 - [生命科学研究科 海洋生物多様性分野 近藤研究室](https://www.lifesci.tohoku.ac.jp/research/teacher/detail.html?id=45574)（近藤倫生）｜環境DNAによる生物多様性解析、魚類の分布データベース（ANEMONE DB） <!-- search: 魚類分布、biodiversity、fish、environmental DNA、database、生物種多様性、水産学、生物多様性モニタリング、魚類多様性、水産生物 -->
 - [生命科学研究科 進化ゲノミクス分野 牧野研究室](https://www.lifesci.tohoku.ac.jp/research/fields/laboratory---id-45408.html)（牧野能士）｜比較ゲノム解析、遺伝子重複と進化、疾患リスク予測 <!-- search: genomics、comparative genomics、evolution、disease、prediction、ゲノミクス、ゲノム比較、進化生物学、疾患研究、予測モデル -->
 - [農学研究科 水産資源生態学分野](https://www.agri.tohoku.ac.jp/jp/laboratory/lfbe/)（片山知史・村上弘章）｜環境DNAによる海産魚の資源量推定、回遊生態の解析 <!-- search: 水産資源評価、魚類生態学、marine biology、fish、environmental DNA、海洋生物学、水産学、生物多様性モニタリング、海洋生物、水産生物 -->
+- [多元物質科学研究所 生体分子デノボデザイン研究分野](https://www2.tagen.tohoku.ac.jp/lab/degrado/)（William DeGrado・曽宮正晴）｜膜タンパク質・人工酵素のde novo設計、薬物送達への応用 <!-- search: 計算タンパク質設計、人工タンパク質、酵素設計、ドラッグデリバリー、DDS、創薬、タンパク質工学、membrane protein、de novo protein design、enzyme design -->
 
 ### 徳島大学
 
@@ -735,12 +787,17 @@
 
 - [一木ラボ](https://iconm.kawasaki-net.ne.jp/ichiki-lab/research/)（一木隆範）｜生体高分子の機能データの定量解析、進化分子工学、細胞外小胞の特性解析 <!-- search: miRNA、バイオマーカー、進化工学、分子進化工学、extracellular vesicles、生物物理、biopolymer、EVs、directed evolution、生体分子計測 -->
 
+### 奈良女子大学
+
+- [理学部 化学生物環境学科 環境科学コース 数理生命システム分野](https://www.es.nara-wu.ac.jp/research/002/index.html)（高須夫悟・高橋智）｜宿主と寄生者の共進化、魚類の左右性、パターン形成の数理モデル <!-- search: 数理生物学、理論生物学、進化生物学、数理生態学、シミュレーション、チューリングパターン、左右非対称、coevolution、mathematical biology、pattern formation -->
+
 ### 奈良先端科学技術大学院大学
 
 - [先端科学技術研究科 情報科学領域 ソーシャル・コンピューティング研究室](https://isw3.naist.ac.jp/Research/mi-sociocom-ja.html)（荒牧英治・若宮翔子）｜医療AI、電子カルテの自然言語処理、医療テキストマイニング <!-- search: medical AI、medical informatics、EHR、NLP、artificial intelligence、clinical text mining、医療情報学、electronic health records、人工知能、医療データ解析 -->
 - [先端科学技術研究科 情報科学領域 計算システムズ生物学研究室](https://isw3.naist.jp/Research/ai-csb-ja.html)（金谷重彦）｜天然物・二次代謝物データベース（KNApSAcK）、ケモインフォマティクス <!-- search: システム生物学、植物代謝、化学情報学、天然化合物、バイオインフォマティクス、natural products、secondary metabolites、cheminformatics、database、systems biology -->
 - [先端科学技術研究科 バイオサイエンス領域 脳神経機能再生学研究室](https://bsw3.naist.jp/matsuda/)（松田泰斗）｜神経細胞への分化転換、シングルセル解析（scRNA-seq・scATAC-seq） <!-- search: リプログラミング、ミクログリア、神経再生、ChIP-seq、遺伝子発現、クロマチンアクセス性、神経科学、single cell、reprogramming、microglia -->
 - [先端科学技術研究科 情報科学領域 生体医用画像研究室](https://isw3.naist.jp/Research/ai-icb-ja.html)（佐藤嘉伸）｜医療AI、3次元医用画像解析、手術データサイエンス <!-- search: 画像認識、画像処理、深層学習、機械学習、手術支援、medical AI、medical imaging、image analysis、artificial intelligence、surgical data science -->
+- [先端科学技術研究科 物質創成科学領域 機能超分子化学研究室](https://mswebs.naist.jp/LABs/hirota/gaiyou3.html)（廣田俊）｜AIを用いた人工タンパク質の立体構造設計、タンパク質超分子の計算設計 <!-- search: 計算タンパク質設計、超分子構造、分子デザイン、タンパク質集合体、人工金属酵素、生体触媒、タンパク質工学、protein assembly、artificial protein、metalloenzyme -->
 
 ### 新潟大学
 
@@ -793,6 +850,7 @@
 ### 福井大学
 
 - [子どものこころの発達研究センター 情動認知発達学領域](https://rccmd.med.u-fukui.ac.jp/ugscd/research/)（水野賀史）｜脳MRI・遺伝子情報の統合解析、神経発達症のバイオマーカー探索 <!-- search: 脳画像、自閉スペクトラム症、画像解析、発達障害、神経発達障害、biomarker、neuro、medical imaging、integration、生物学的指標 -->
+- [学術研究院 工学系部門 生物応用化学講座 生物プロセス工学研究室 梶田グループ](https://acbio2.acbio.u-fukui.ac.jp/bioeng/kajita/ja/)（梶田真司）｜免疫細胞の分子識別とミトコンドリア配置の数理モデル、臨床時系列からの治療応答予測 <!-- search: 理論免疫学、数理生物学、システム生物学、生物物理学、時系列解析、神経細胞、軸索、データ解析、theoretical immunology、time series -->
 
 ### 藤田医科大学
 
@@ -835,6 +893,7 @@
 - [北海道大学病院 医療AI研究開発センター](https://ai.huhp.hokudai.ac.jp/overview/)（工藤與亮・小笠原克彦）｜医療AI、ゲノム医療、画像診断支援、手術支援 <!-- search: genomics、genomic medicine、medical AI、medical imaging、computer aided diagnosis、image analysis、artificial intelligence、ゲノミクス、医学ゲノミクス、surgical assistance -->
 - [生命科学院 生命科学専攻 数理生物学研究室](https://life.sci.hokudai.ac.jp/tl/lab/mathematical-biology)（中岡慎治）｜システム生物学、微生物生態系の数理モデリング、マルチオミクス解析 <!-- search: 微生物叢、数理生物学、microbiology、omics、multiomics、mathematical modeling、systems biology、微生物学、数理モデル、microbial ecology -->
 - [水産科学研究院 海洋生物資源科学部門 海洋共生学講座](https://www2.fish.hokudai.ac.jp/faculty-member/akita-shingo/)（秋田晋吾）｜海藻の集団遺伝解析、褐藻類の種多様性、コンブの分子系統分類 <!-- search: 海藻遺伝学、population genetics、phylogenetics、marine biology、集団遺伝学、系統推定、海洋生物学、phylogeny、海洋生物、系統解析 -->
+- [地球環境科学研究院 環境生物科学部門 生態遺伝学分野 早川研究室](https://noah.ees.hokudai.ac.jp/hayakawa/)（早川卓志）｜野生哺乳類の行動と適応進化のゲノム・メタゲノム解析 <!-- search: 進化生物学、分子進化、味覚受容体、腸内細菌叢、鯨類、霊長類、行動生態学、マイクロバイオーム、metagenomics、gut microbiome -->
 
 ## ま行
 
@@ -863,6 +922,7 @@
 
 - [理工学部 電気電子生命学科 生命情報科学研究室](https://www.meijilsilab.com/)（池田（向井）有理）｜膜タンパク質、細胞内局在予測 <!-- search: membrane protein、タンパク質局在、subcellular localization、prediction、cell biology、protein、予測モデル、細胞生物学、タンパク質科学、タンパク質解析 -->
 - [理工学部 物理学科 生物物理第一研究室](https://www.isc.meiji.ac.jp/~physics/research/mitsutake.html)（光武亜代理）｜分子動力学シミュレーション、タンパク質の構造変化と機能の解析 <!-- search: 分子シミュレーション、conformational change、protein、structural bioinformatics、protein structure、molecular dynamics、molecular simulation、protein function、構造ダイナミクス、タンパク質科学 -->
+- [総合数理学部 現象数理統計学科 若野研究室](https://www.meiji.ac.jp/ims/faculty/mkmht0000009ttvl.html)（若野友一郎）｜進化ゲーム理論、行動生態の数理モデル、遺伝子と文化の共進化 <!-- search: 進化生物学、数理生物学、理論生物学、数理生態学、文化進化、シミュレーション、社会行動、evolutionary game theory、cultural evolution、behavioral ecology -->
 
 ### 明治薬科大学
 
@@ -931,6 +991,7 @@
 - [生命医科学研究センター がんゲノム研究チーム](https://www.riken.jp/research/labs/ims/genome_seq_anl/index.html)（中川英刀）｜がんゲノム、体細胞変異 <!-- search: 個別化医療、genomics、variant、somatic mutation、がんゲノミクス、cancer genomics、腫瘍ゲノム、ゲノミクス、遺伝的変異、体細胞バリアント -->
 - [生命医科学研究センター トランスクリプトーム研究チーム](https://www.riken.jp/research/labs/ims/transcript_tech/)（Piero Carninci）｜転写開始点、プロモーター、エンハンサー <!-- search: シングルセル、ノンコーディングRNA、lncRNA、mRNA、転写開始部位、TSS、遺伝子発現制御、調節配列、転写調節領域、transcription -->
 - [生命医科学研究センター 共生微生物叢研究チーム](https://www.riken.jp/research/labs/ims/symb_microbiome/index.html)（須田亙）｜腸内細菌叢、メタゲノム <!-- search: 微生物叢、マイクロバイオーム、腸内微生物叢、metagenomics、microbiome、gut microbiome、microbiology、bacterial、ゲノミクス、腸内フローラ -->
+- [生命医科学研究センター 生体分子動態デザイン研究チーム](https://www.riken.jp/research/labs/ims/dyn_biomol_des/)（新津藍）｜膜タンパク質・ペプチドの構造動態の設計、分子シミュレーション <!-- search: 計算タンパク質設計、合成生物学、構造ダイナミクス、バイオセンサー、ペプチド設計、イメージング、membrane protein、peptide design、molecular simulation、biosensor -->
 - [生命医科学研究センター メタボローム研究チーム](https://www.riken.jp/research/labs/ims/metabolom/)（有田誠）｜リピドミクス解析技術の開発、脂質の分布・局在を収録するリピドームアトラスの構築 <!-- search: 脂質代謝、脂質多様性、脂質修飾、リポクオリティ、メタボロミクス、lipidomics、lipidome、lipid metabolism、lipid diversity、metabolomics -->
 - [生命医科学研究センター AI駆動実験医学研究チーム](https://www.riken.jp/research/labs/ims/ai-exp-med/)（清田純）｜強化学習、世界モデル、生命医科学実験の自動化 <!-- search: 深層学習、実験自動化、lab automation、強化学習モデル、環境モデル、reinforcement learning、machine learning、ML、人工知能、AI -->
 - [生命医科学研究センター 生命医科学大容量データ技術研究チーム](https://www.riken.jp/research/labs/ims/large_scale_data/index.html)（粕川雄也）｜大規模シーケンスデータ解析、データセットの比較・検索 <!-- search: データ検索、配列データ、シーケンシングデータ、バイオデータ、配列情報、大規模データ解析、データセット検索、NGS、next generation sequencing、シークエンス -->
@@ -985,6 +1046,8 @@
 - [理工学術院 基幹理工学部 情報理工学科 清水研究室](https://www.cbio.cs.waseda.ac.jp/)（清水佳奈）｜生命情報の検索、アルゴリズムとデータ構造、プライバシー保護 <!-- search: 情報検索、データベース検索、高速検索、索引構造、個人情報保護、privacy preserving、情報セキュリティ、bioinformatics、生命情報科学、生物情報学 -->
 - [理工学術院 先進理工学部 物理学科 高野研究室](https://www.phys.waseda.ac.jp/staff/takano-mitsunori/)（高野光則）｜分子動力学による分子機械の動作・制御機構の解析、天然変性タンパク質の結合と構造ゆらぎ <!-- search: GPU、protein、protein structure、molecular dynamics、molecular simulation、intrinsically disordered protein、タンパク質科学、タンパク質立体構造、MDシミュレーション、分子モデリング -->
 - [理工学術院 先進理工学部 電気・情報生命工学科 バイオインフォマティクス研究室](https://www.hamadalab.com/)（浜田道昭）｜RNA、ゲノム、トランスクリプトーム、タンパク質–RNA相互作用予測 <!-- search: RNA修飾、genomics、transcriptomics、omics、RNA biology、prediction、protein、ゲノミクス、トランスクリプトミクス、オミクス解析 -->
+- [先進理工学部 電気・情報生命工学科 合成生物学研究室](https://kigalab.w.waseda.jp/research/)（木賀大介）｜深層学習によるタンパク質の配列設計と構造予測、人工遺伝子回路の自動生成 <!-- search: 計算タンパク質設計、タンパク質構造予測、人工進化、機械学習、AI、数理モデル、遺伝子回路設計、タンパク質工学、sequence design、genetic circuit -->
+- [先進理工学部 電気・情報生命工学科 生命システム研究室](https://sem-takamatsu.w.waseda.jp/)（高松敦子）｜細胞の形態と運動の数理モデル、粘菌の輸送管ネットワークの環境適応と記憶 <!-- search: 数理生物学、理論生物学、生物物理学、細胞運動、真正粘菌、ネットワーク解析、細胞形態、slime mold、cell motility、transport network -->
 
 ## 掲載基準
 
